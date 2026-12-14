@@ -2,9 +2,10 @@
 
 Every gold answer must be derivable from the corpus text itself, every stale
 (superseded) value must really be absent from the revision the question targets,
-and no question may contain its own answer. These are the deterministic parts of
-the DolphinBench-style certification; the with-corpus / closed-book model runs
-(see docs in the Thegram spec) are performed separately and recorded in runs/.
+and no question may contain its own answer. Added document text is checked for
+length floors, copied sentences, particle slips, invented identifiers and values
+that only a later revision introduces. These checks are deterministic; they do not
+replace running models with and without the corpus (see docs/CONSTRUCTION.md).
 """
 from __future__ import annotations
 

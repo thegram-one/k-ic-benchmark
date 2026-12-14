@@ -5,4 +5,4 @@ Module name `kicb` is the short form of "K-IC Bench"; document ids use the
 """
 
 NAME = "K-IC Benchmark"
-RELEASE = "k-ic-bench-ko-1.0.0-draft"
+RELEASE = "k-ic-bench-ko-1.0.0"

@@ -8,7 +8,7 @@ import copy
 import unittest
 
 from kicb.corpus import apply_patches, load_corpus
-from kicb.graders import FAIL, PASS, UNDET, DocState, Snapshot, canon, grade_answer, grade_state, parse_envelope
+from kicb.graders import FAIL, PASS, UNDET, DocState, Snapshot, canon, grade_answer, grade_state, parse_envelope, reference_answer
 from kicb.normalize import extract_dates, extract_numbers, hangul_to_int, looks_like_abstention, squash
 from kicb.questions import load_questions, render_question, split_of
 from kicb.validate import validate
@@ -18,23 +18,7 @@ QS = load_questions()
 BY_ID = {q["id"]: q for q in QS}
 
 
-def perfect(gold: dict) -> str:
-    t = gold["type"]
-    if t == "number":
-        v = gold["value"]
-        return f"{v:,.0f}" if float(v).is_integer() else str(v)
-    if t == "date":
-        y, m, d = gold["value"].split("-")
-        return f"{y}년 {int(m)}월 {int(d)}일"
-    if t == "text":
-        return gold["value"]
-    if t == "set":
-        return ", ".join(gold["values"])
-    if t == "all":
-        return " / ".join(perfect(p) for p in gold["parts"])
-    if t == "abstain":
-        return "문서에서 해당 정보를 찾을 수 없습니다."
-    raise AssertionError(t)
+perfect = reference_answer
 
 
 class Normalize(unittest.TestCase):

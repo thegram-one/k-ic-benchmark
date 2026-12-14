@@ -1,11 +1,12 @@
-"""Deterministic graders. Anything they cannot decide goes to the pinned judge.
+"""Deterministic graders.
 
 grade_answer  → R/M/K/N/V answers (final assistant message)
 grade_state   → A tasks (state of the document store before/after the task)
 
-A verdict is "pass", "fail" or "undetermined". "undetermined" is resolved by the
-judge defined in judge.py; reports show deterministic-only and judged scores
-side by side so a reader can see how much the judge mattered.
+A verdict is "pass", "fail" or "undetermined". "undetermined" means the text mixes the
+gold value with a stale or decoy value, or an abstention is unclear; this package ships
+no judge, so report deterministic-only scores (undetermined counted as not passed) and,
+separately, any judged score together with the judge model used.
 """
 from __future__ import annotations
 
@@ -152,6 +153,26 @@ def _grade(gold: dict, ans: str, cat: str) -> Verdict:
     raise ValueError(f"unknown gold type {t}")
 
 
+def reference_answer(gold: dict) -> str:
+    """A reply that fully satisfies `gold`: used by the self-tests, the examples and oracle baselines."""
+    t = gold["type"]
+    if t == "number":
+        v = gold["value"]
+        return f"{v:,.0f}" if float(v).is_integer() else str(v)
+    if t == "date":
+        y, m, d = gold["value"].split("-")
+        return f"{y}년 {int(m)}월 {int(d)}일"
+    if t == "text":
+        return gold["value"]
+    if t == "set":
+        return ", ".join(gold["values"])
+    if t == "all":
+        return " / ".join(reference_answer(p) for p in gold["parts"])
+    if t == "abstain":
+        return "문서에서 해당 정보를 찾을 수 없습니다."
+    raise ValueError(f"no reference answer for gold type {t}")
+
+
 # ------------------------------------------------------------------ state
 
 
@@ -171,7 +192,7 @@ class DocState:
 
 @dataclass
 class Snapshot:
-    core: dict[str, DocState]  # the 50 corpus documents
+    core: dict[str, DocState]  # every corpus document, keyed by document id
     extra: list[DocState]  # every other document found in the workspace
 
 
