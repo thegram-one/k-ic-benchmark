@@ -62,6 +62,7 @@ class Doc:
     kind: str
     title: str
     revisions: list[Revision] = field(default_factory=list)
+    core: str = ""  # revision 1 before extension blocks were inserted
 
     @property
     def latest(self) -> Revision:
@@ -112,6 +113,71 @@ def apply_patches(body: str, patches: list[dict], where: str) -> str:
     return body
 
 
+_EXT_RE = re.compile(r'^<!-- kicb:ext (pre|post|after="([^"]+)") -->$', re.MULTILINE)
+
+
+def _heading_level(line: str) -> int:
+    m = re.match(r"(#{1,6}) ", line)
+    return len(m[1]) if m else 0
+
+
+def apply_extension(doc_id: str, core: str, text: str) -> str:
+    """Insert the blocks of a corpus/extend/<id>.md file into the core body of a document.
+
+    The core lines always survive unchanged and in order. A block is placed before the
+    first `## ` heading (pre), at the end (post), or at the end of the section whose
+    heading line is quoted in `after="..."`.
+    """
+    marks = list(_EXT_RE.finditer(text))
+    if not marks or text[: marks[0].start()].strip():
+        raise ValueError(f"{doc_id}: extension must start with a <!-- kicb:ext ... --> marker")
+    lines = core.rstrip("\n").split("\n")
+    inserts: list[tuple[int, int, str]] = []
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        block = text[m.end() : end].strip("\n")
+        if not block.strip():
+            raise ValueError(f"{doc_id}: empty extension block {m.group(1)}")
+        if "<!--" in block:
+            raise ValueError(f"{doc_id}: extension text must not contain HTML comments")
+        if unicodedata.normalize("NFC", block) != block:
+            raise ValueError(f"{doc_id}: extension text is not NFC")
+        if m.group(1) == "pre":
+            pos = next((k for k, ln in enumerate(lines) if ln.startswith("## ")), len(lines))
+        elif m.group(1) == "post":
+            pos = len(lines)
+        else:
+            heading = m.group(2)
+            hits = [k for k, ln in enumerate(lines) if ln.rstrip() == heading]
+            if len(hits) != 1:
+                raise ValueError(f"{doc_id}: heading {heading!r} occurs {len(hits)} times in the core text")
+            level = _heading_level(heading)
+            pos = next(
+                (k for k in range(hits[0] + 1, len(lines)) if 0 < _heading_level(lines[k]) <= level),
+                len(lines),
+            )
+        inserts.append((pos, i, block))
+    out: list[str] = []
+    cursor = 0
+    for pos, _, block in sorted(inserts):
+        out.extend(lines[cursor:pos])
+        cursor = pos
+        while out and not out[-1].strip():
+            out.pop()
+        out.append("")
+        out.extend(block.split("\n"))
+        if cursor < len(lines):
+            out.append("")
+    out.extend(lines[cursor:])
+    return "\n".join(out).strip("\n") + "\n"
+
+
+def _load_extensions(root: Path) -> dict[str, str]:
+    return {
+        p.stem: p.read_text(encoding="utf-8") for p in sorted((root / "corpus" / "extend").glob("KIC-*.md"))
+    }
+
+
 def _load_revisions(root: Path) -> dict[str, list[dict]]:
     merged: dict[str, list[dict]] = {}
     for path in sorted((root / "corpus").glob("revisions*.py")):
@@ -140,6 +206,14 @@ def load_corpus(root: Path = ROOT) -> Corpus:
             doc = Doc(id=doc_id, domain=attrs["domain"], kind=attrs["kind"], title=_title(body))
             doc.revisions.append(Revision(1, "create", "최초 작성", body, sha256(body)))
             docs[doc_id] = doc
+    extensions = _load_extensions(root)
+    for doc_id, text in extensions.items():
+        if doc_id not in docs:
+            raise ValueError(f"extension for unknown doc {doc_id}")
+        core = docs[doc_id].revisions[0].body
+        body = apply_extension(doc_id, core, text)
+        docs[doc_id].core = core
+        docs[doc_id].revisions[0] = Revision(1, "create", "최초 작성", body, sha256(body))
     for doc_id, items in _load_revisions(root).items():
         if doc_id not in docs:
             raise ValueError(f"revisions for unknown doc {doc_id}")

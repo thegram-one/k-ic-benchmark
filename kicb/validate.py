@@ -399,30 +399,246 @@ def check_ledgers(c: Corpus, rep: Report) -> None:
                     rep.err(where, f"가온식품㈜ row {users}명/{row[4]} disagrees with KIC-CUS-001@{r.rev} {cu}명/{cf:,}원")
 
 
+# Minimum length of the latest revision, in characters, by document kind. The corpus is only
+# a useful retrieval benchmark when documents look like real working documents.
+LONG_KINDS = {
+    "런북", "API명세", "취업규칙", "규정", "정책", "가이드", "지침", "절차", "기준", "사업계획", "교육자료",
+    "보안점검", "규약", "방침", "강령", "제도", "체크리스트", "SLA", "가격정책",
+}
+SHORT_KINDS = {"회의록", "미팅기록", "견적서", "계약요약"}
+FLOORS = {"long": 5000, "mid": 4000, "short": 3500}
+
+
+def floor_for(kind: str) -> int:
+    return FLOORS["long" if kind in LONG_KINDS else "short" if kind in SHORT_KINDS else "mid"]
+
+
+def check_lengths(c: Corpus, rep: Report) -> None:
+    for d in c.docs.values():
+        need = floor_for(d.kind)
+        for r in d.revisions:
+            if r.chars < need:
+                rep.err(f"{d.id}@{r.rev}", f"{r.chars} chars, floor for {d.kind} is {need}")
+
+
+_REF_ID = re.compile(r"(?<![\w-])(?:INC-\d{4}-\d{4}|ADR-\d{3}|DEP-\d{3}|Q-\d{4}-\d{3}|v\d+\.\d+\.\d+)(?![\w-])")
+
+
+def check_extensions(c: Corpus, rep: Report, root: Path = ROOT) -> None:
+    """Extension text may only mention identifiers and versions the core corpus already defines."""
+    from .corpus import _load_extensions, _load_revisions
+
+    exts = _load_extensions(root)
+    known: set[str] = set()
+    for d in c.docs.values():
+        known.update(_REF_ID.findall(d.core or d.revisions[0].body))
+    for items in _load_revisions(root).values():
+        for it in items:
+            for p in it["patches"]:
+                known.update(_REF_ID.findall(p["replace"]))
+    label = re.compile(r"^\s*[-*] ([^:\n|]{1,24}):", re.MULTILINE)
+    for doc_id, text in exts.items():
+        for ref in sorted(set(_REF_ID.findall(text)) - known):
+            rep.err(doc_id, f"extension mentions {ref}, which the core corpus never defines")
+        core = c.docs[doc_id].core
+        clash = sorted(set(label.findall(text)) & set(label.findall(core)))
+        if clash:
+            rep.err(doc_id, f"extension reuses list labels of the core text (a second value for the same field): {clash}")
+        heads = [ln.rstrip() for ln in c.docs[doc_id].revisions[0].body.splitlines() if ln.startswith("#")]
+        dup = sorted({h for h in heads if heads.count(h) > 1})
+        if dup:
+            rep.err(doc_id, f"duplicate headings after extension: {dup}")
+    check_diversity(exts, rep)
+    for doc_id, text in exts.items():
+        for bad in _particle_slips(text):
+            rep.err(doc_id, f"particle does not agree with the preceding noun: {bad!r}")
+
+
+_SENT_SPLIT = re.compile(r"(?<=\.)\s+|\n")
+
+
+def check_diversity(exts: dict[str, str], rep: Report, limit: float = 0.12) -> None:
+    """Added text must be written for its document, not copied between documents."""
+    seen: dict[str, set[str]] = {}
+    per_doc: dict[str, list[str]] = {}
+    for doc_id, text in exts.items():
+        sents = [s.strip() for s in _SENT_SPLIT.split(text) if len(s.strip()) >= 30 and not s.startswith("<!--")]
+        per_doc[doc_id] = sents
+        for s in set(sents):
+            seen.setdefault(s, set()).add(doc_id)
+    for doc_id, text in exts.items():
+        shared = sum(len(s) for s in per_doc[doc_id] if len(seen[s]) >= 3)
+        if shared > limit * max(len(text), 1):
+            rep.err(doc_id, f"{shared / len(text):.0%} of the added text is sentences copied into 3+ extension files (limit {limit:.0%})")
+
+
+def _has_batchim(ch: str) -> bool:
+    return (ord(ch) - 0xAC00) % 28 != 0
+
+
+_PARTICLE = re.compile(r"([가-힣])(가|를|와|을|은)(?=[\s,.)\]]|$)")
+_GA_NOUNS = ("증가", "평가", "정가", "상가", "병가", "공가", "특가", "성가", "영가", "장가", "방가", "감가", "가가", "참가", "출가", "염가", "입가")
+
+
+def _particle_slips(text: str) -> list[str]:
+    """Obvious 받침 disagreement: 담당가, 반응를, 담당와, 서비스을, 서비스은. Verb endings are not touched."""
+    out = []
+    for m in _PARTICLE.finditer(text):
+        prev, p = m.group(1), m.group(2)
+        jong = (ord(prev) - 0xAC00) % 28
+        word = re.split(r"\s", text[max(0, m.start() - 12) : m.end()])[-1]
+        bad = (
+            (p == "가" and jong not in (0, 4, 8) and not word.endswith(_GA_NOUNS))  # 인가·할가 end in ㄴ/ㄹ
+            or (p in ("를", "와") and jong != 0)
+            or (p in ("을", "은") and jong == 0)
+        )
+        if bad:
+            out.append(text[max(0, m.start() - 6) : m.end()])
+    return out
+
+
+def check_patches_fresh(c: Corpus, rep: Report, root: Path = ROOT) -> None:
+    """A revision may only introduce text the previous revision did not already carry."""
+    from .corpus import _load_revisions
+
+    for doc_id, items in _load_revisions(root).items():
+        d = c.docs[doc_id]
+        for it in items:
+            prev = d.body(it["rev"] - 1)
+            for p in it["patches"]:
+                if p["replace"] in p["find"]:
+                    continue  # a pure deletion or shortening introduces nothing
+                new = p["replace"].replace(p["find"], "").strip() if p["find"] in p["replace"] else p["replace"].strip()
+                if len(new) >= 6 and new in prev:
+                    rep.err(f"{doc_id}@{it['rev']}", f"patch inserts text already present before: {new[:50]!r}")
+
+
+def _gold_values(g: dict, acc: dict | None = None) -> dict:
+    acc = acc if acc is not None else {"texts": [], "numbers": [], "dates": []}
+    t = g["type"]
+    if t == "text":
+        acc["texts"] += [g["value"], *g.get("aliases", [])]
+    elif t == "set":
+        acc["texts"] += g["values"]
+    elif t == "number":
+        acc["numbers"].append(g["value"])
+    elif t == "date":
+        acc["dates"].append(g["value"])
+    elif t == "all":
+        for p in g["parts"]:
+            _gold_values(p, acc)
+    acc["texts"] = [x for x in acc["texts"] if len(x) >= 2]
+    return acc
+
+
+_NUM_TOKEN = re.compile(r"(?<![\d.])\d[\d,]*(?:\.\d+)?")
+_DATE_TOKEN = re.compile(r"\d{4}\. ?\d{1,2}\. ?\d{1,2}\.|\d{1,2}월 ?\d{1,2}일")
+_NUM_RX, _DATE_RX = r"(\d[\d,]*(?:\.\d+)?)", r"(\d{4}\. ?\d{1,2}\. ?\d{1,2}\.|\d{1,2}월 ?\d{1,2}일)"
+_TEXT_RX = r"([^\s|]+(?: [^\s|]+){0,2})"
+
+
+def _quote_pattern(quote: str, gold: dict):
+    """Regex that matches the quote with only the answer-bearing tokens left open."""
+    vals = _gold_values(gold)
+    spans: list[tuple[int, int, str]] = []
+    free = lambda i: not any(s <= i < e for s, e, _ in spans)
+    for t in sorted(vals["texts"], key=len, reverse=True):
+        i = quote.find(t)
+        if i >= 0 and free(i):
+            spans.append((i, i + len(t), "text"))
+    for m in _DATE_TOKEN.finditer(quote):
+        if extract_dates(m.group(0)) & set(vals["dates"]) and free(m.start()):
+            spans.append((m.start(), m.end(), "date"))
+    for m in _NUM_TOKEN.finditer(quote):
+        if free(m.start()) and any(same_number(float(m.group(0).replace(",", "")), v) for v in vals["numbers"]):
+            spans.append((m.start(), m.end(), "number"))
+    if not spans:
+        return None
+    spans.sort()
+    pieces, kinds, literal, pos = [], [], "", 0
+    for s, e, kind in spans:
+        if s < pos:
+            return None
+        pieces += [re.escape(quote[pos:s]), {"text": _TEXT_RX, "number": _NUM_RX, "date": _DATE_RX}[kind]]
+        literal += quote[pos:s]
+        kinds.append(kind)
+        pos = e
+    pieces.append(re.escape(quote[pos:]))
+    literal += quote[pos:]
+    if len(re.sub(r"[\s|\-:()\[\].,#*`]", "", literal)) < 4:
+        return None
+    return re.compile("".join(pieces)), kinds
+
+
+def check_competing(c: Corpus, qs: list[dict], rep: Report) -> None:
+    """The sentence a gold answer rests on must not have a same-shaped sibling with another value
+    in the same revision (the usual way a long document makes a question ambiguous)."""
+    for q in qs:
+        if q["gold"]["type"] in ("abstain", "state"):
+            continue
+        vals = _gold_values(q["gold"])
+        for doc, rev, quote in q.get("ev", []):
+            built = _quote_pattern(quote, q["gold"])
+            if built is None:
+                continue
+            pat, kinds = built
+            targets = [(f"{doc}@{rev}", c.body(doc, rev))]
+            for where, text in targets:
+                for m in pat.finditer(text):
+                    if m.group(0) == quote or m.group(0) in q.get("rivals_ok", []):
+                        continue
+                    for kind, got in zip(kinds, m.groups()):
+                        if kind == "number":
+                            bad = not any(same_number(float(got.replace(",", "")), v) for v in vals["numbers"])
+                        elif kind == "date":
+                            bad = not (extract_dates(got) & set(vals["dates"]))
+                        else:
+                            bad = not any(squash(got) in squash(t) or squash(t) in squash(got) for t in vals["texts"])
+                        if bad:
+                            rep.err(q["id"], f"{where} holds a competing statement for {quote[:40]!r} ({doc}@{rev}): {m.group(0)[:70]!r}")
+                            break
+
+
 def validate(root: Path = ROOT) -> Report:
     rep = Report()
     c = load_corpus(root)
     check_corpus(c, rep)
+    check_lengths(c, rep)
+    check_extensions(c, rep, root)
+    check_patches_fresh(c, rep, root)
     check_ledgers(c, rep)
     qs = load_questions(root)
     check_questions(c, qs, rep)
+    check_competing(c, qs, rep)
     return rep
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    argv = sys.argv[2:] if argv is None else argv
+    only = [a for a in argv if a.startswith("KIC-")]
     rep = validate()
     c = load_corpus()
     qs = load_questions()
+    short = [d for d in c.docs.values() if d.latest.chars < floor_for(d.kind)]
+    sizes = sorted(d.latest.chars for d in c.docs.values())
     print(f"docs={len(c.docs)} revisions={c.total_revisions()} waves={c.waves()} questions={len(qs)}")
-    print("by category:", dict(Counter(q['cat'] for q in qs)))
-    print("by split:", dict(Counter(q['split'] for q in qs)))
-    cited = {d for q in qs for d, _, _ in q.get("ev", [])}
-    print(f"documents cited as evidence: {len(cited)} of {len(c.docs)} (the rest are distractors)")
-    for w in rep.warnings:
+    print(f"latest chars: median={sizes[len(sizes) // 2]} min={sizes[0]} max={sizes[-1]} total={sum(sizes)}; below floor: {len(short)}")
+    if only:
+        for i in only:
+            d = c.docs[i]
+            print(f"  {i} {d.kind} latest={d.latest.chars} floor={floor_for(d.kind)}")
+        show = lambda msgs: [m for m in msgs if any(i in m for i in only)]
+    else:
+        print("by category:", dict(Counter(q['cat'] for q in qs)))
+        print("by split:", dict(Counter(q['split'] for q in qs)))
+        cited = {d for q in qs for d, _, _ in q.get("ev", [])}
+        print(f"documents cited as evidence: {len(cited)} of {len(c.docs)} (the rest are distractors)")
+        show = lambda msgs: msgs
+    for w in show(rep.warnings):
         print("WARN ", w)
-    for e in rep.errors:
+    for e in show(rep.errors):
         print("ERROR", e)
-    print(f"{len(rep.errors)} errors, {len(rep.warnings)} warnings")
+    print(f"{len(rep.errors)} errors, {len(rep.warnings)} warnings" + (" (all docs)" if only else ""))
     return 1 if rep.errors else 0
 
 
