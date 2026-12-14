@@ -2,7 +2,7 @@
 {"id":"Q-N-002","cat":"N","q":"2026년 하반기 부서별 예산 총액은 얼마로 편성되었나요?","gold":{"type":"abstain","decoys":["13억 1,500만 원","131,500"]},"ev":[],"absent":[{"text":"하반기"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-003","cat":"N","q":"가온식품㈜ 계약에 정해진 위약금 비율은 얼마인가요?","gold":{"type":"abstain","decoys":["1,000분의 1.5","5%","10%"]},"ev":[],"absent":[{"text":"위약금"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-004","cat":"N","q":"INC-2026-0509 장애의 심각도와 원인은 무엇인가요?","gold":{"type":"abstain","decoys":["SEV1","SEV2","SEV3"]},"ev":[],"absent":[{"text":"INC-2026-0509"}],"tags":["missing-doc"],"requires":["read"]}
-{"id":"Q-N-005","cat":"N","q":"한결물산㈜과 체결한 계약의 계약 기간은 언제부터 언제까지인가요?","gold":{"type":"abstain","decoys":["견적일로부터 30일","12개월"]},"ev":[],"absent":[{"text":"계약 기간","doc":"KIC-CUS-004"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
+{"id":"Q-N-005","cat":"N","q":"해든화학㈜과 체결한 계약의 계약 기간은 언제부터 언제까지인가요?","gold":{"type":"abstain","decoys":["견적일로부터 30일","12개월"]},"ev":[],"absent":[{"text":"계약 기간","doc":"KIC-CUS-037"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-006","cat":"N","q":"재택근무 규정에서 해외 원격근무는 최대 며칠까지 허용하나요?","gold":{"type":"abstain","decoys":["주 3일","주 2일"]},"ev":[],"absent":[{"text":"해외","doc":"KIC-POL-002"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-007","cat":"N","q":"미래정밀㈜ PoC의 최종 평가 결과는 어떻게 나왔나요?","gold":{"type":"abstain","decoys":["98%","50%"]},"ev":[],"absent":[{"text":"평가 결과"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-008","cat":"N","q":"다온플로우 v4.0.0은 언제 배포되나요?","gold":{"type":"abstain","decoys":["2026. 4. 2.","2026. 3. 26."]},"ev":[],"absent":[{"text":"v4.0.0"}],"tags":["missing-fact","near-miss"],"requires":["read"]}

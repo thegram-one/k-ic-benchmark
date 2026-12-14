@@ -1,31 +1,31 @@
 {
  "release": "k-ic-bench-ko-1.0.0-draft",
- "documents": 104,
- "revisions": 230,
+ "documents": 200,
+ "revisions": 400,
  "waves": 5,
- "questions": 428,
+ "questions": 500,
  "questions_by_category": {
-  "A": 50,
-  "K": 44,
-  "M": 58,
-  "N": 31,
-  "R": 95,
-  "V": 150
+  "A": 56,
+  "K": 54,
+  "M": 70,
+  "N": 37,
+  "R": 115,
+  "V": 168
  },
  "questions_by_split": {
-  "dev": 88,
-  "test": 340
+  "dev": 101,
+  "test": 399
  },
  "documents_by_domain": {
-  "biz": 29,
-  "cus": 23,
-  "dev": 30,
-  "pol": 22
+  "biz": 53,
+  "cus": 47,
+  "dev": 58,
+  "pol": 42
  },
  "sha256": {
-  "corpus.json": "cb6d79dca15ea830f38ffa0e225d55a8f3878137c60141bef8e0b17aa3e9bc6e",
-  "waves.json": "4a96979ec0a85c2b15381f9faf3d77b452de21ddd4e2cb703acbeddf32c5588b",
-  "questions.jsonl": "bc81e23086dfe0f40dfbbf6922704da34c6ba5f2f544b9c742a138df976c0523"
+  "corpus.json": "8c596c4180cf4cf081d5eda91f9fda230128017d03f69d3ecf3a120887e4c414",
+  "waves.json": "8ecd829b1566441c2ed5b70013e510698d8eac5e035a1470e58195d89e4ee842",
+  "questions.jsonl": "e8b03324b81c47a758d6b862e94048869b402e3ad6b5c38b99f8145af7bb5189"
  },
- "dataset_sha256": "3954dffc0e12eb7d23ae80d3be20ba66e86f2991dd580044ebfafdabbe458671"
+ "dataset_sha256": "4ccadc3564b6b8533e40580c681618b7c2c38a16f0d8c09814e708090805a604"
 }

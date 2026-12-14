@@ -712,6 +712,510 @@
   ]
  },
  {
+  "id": "KIC-BIZ-030",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 1. 6.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 498,
+    "sha256": "0e3b36af417da5250d6b3d9f2a0924d0f1a097e2d12b025d8d79bee3065d788e",
+    "path": "corpus/KIC-BIZ-030/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-031",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 1. 13.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 523,
+    "sha256": "1114da552b3acdf610f72d299bd92ab02249f16fe21eb96657e59ba4d07b4a99",
+    "path": "corpus/KIC-BIZ-031/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "액션 아이템 기한 연장",
+    "chars": 523,
+    "sha256": "bf4737eaded9904660459683237a88efc9641e6ce96bdfc02d654265e7f5389e",
+    "path": "corpus/KIC-BIZ-031/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-032",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 1. 20.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 510,
+    "sha256": "151c6bb783e7472ee3aaa10ff423cc1a57576f18e28031b28a8ecbfa865b1941",
+    "path": "corpus/KIC-BIZ-032/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-033",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 1. 27.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 488,
+    "sha256": "a9988af0ab9c7d3e43880e8ab071c6a377c54f4b2cf129508914bcb584e87a39",
+    "path": "corpus/KIC-BIZ-033/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "완료 스토리 포인트 정정",
+    "chars": 488,
+    "sha256": "4aaf98f8fc600f658f9d195a92e4fce8ecfaae8a35b92275f86ea77145a0446e",
+    "path": "corpus/KIC-BIZ-033/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-034",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 2. 3.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 506,
+    "sha256": "f767fc2fa16ee5e2d0c857aaa02310e7004712c88e9a09ba0c9165d6838247b5",
+    "path": "corpus/KIC-BIZ-034/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-035",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 2. 10.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 533,
+    "sha256": "f0b0091fbd668f04dbd7a3f59204e30828cb8ca3a1ce9c1f4086d7535197f58c",
+    "path": "corpus/KIC-BIZ-035/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "액션 아이템 담당자 변경",
+    "chars": 533,
+    "sha256": "8c0536d321937204b15c2b6f8b69e8f482cb2aa903a34207bb82cf94d547dac2",
+    "path": "corpus/KIC-BIZ-035/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-036",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 2. 17.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 501,
+    "sha256": "7de1abfab181e02172fb355eb68411acd0d1c578eeb1b61dd1a12d1c77eaf691",
+    "path": "corpus/KIC-BIZ-036/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-037",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 2. 24.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 518,
+    "sha256": "29ad82e8e21c717b2bb0a697f89c33e68be307c8be7451bee12a58ff02cd3243",
+    "path": "corpus/KIC-BIZ-037/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "완료 스토리 포인트 정정",
+    "chars": 518,
+    "sha256": "71c72d687ecbbb851319ecc4759940fd1d6feef8d20f1a5a68fe8fda59c54960",
+    "path": "corpus/KIC-BIZ-037/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-038",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 3. 24.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 553,
+    "sha256": "fa261041c2b65cd503c01798b1bdf07f746f3c9c8f947e8f888507a3723e7fc7",
+    "path": "corpus/KIC-BIZ-038/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "릴리스 연기에 맞춰 코드 프리즈 문구를 정정함",
+    "chars": 576,
+    "sha256": "da25c352cf0469c8ca2d8bcfffe18b28c5040f499f1e311723e807f509504c77",
+    "path": "corpus/KIC-BIZ-038/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-039",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 3. 31.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 586,
+    "sha256": "2253c9414d6f9f2194b24e0836e925442d6b366855f89475a6bbe57e70156739",
+    "path": "corpus/KIC-BIZ-039/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-040",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 4. 7.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 548,
+    "sha256": "533389a18c407031cfcfc88b5203e494e344b843cfeae31e0eedd89e709078b2",
+    "path": "corpus/KIC-BIZ-040/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "액션 아이템 기한 연장",
+    "chars": 548,
+    "sha256": "8a0039367f61717cd045f6942cc6055b29688392d9f3fc35d7cf60d8dedba60c",
+    "path": "corpus/KIC-BIZ-040/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-041",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 플랫폼개발팀 주간 회의 (2026. 4. 14.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 504,
+    "sha256": "b7912d11e0eececf1bdad7e379dfe963b199794a59e21ef0244be819338f1785",
+    "path": "corpus/KIC-BIZ-041/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-042",
+  "domain": "biz",
+  "kind": "업무보고",
+  "title": "[월간 업무보고] 2026년 2월 제품팀",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 488,
+    "sha256": "7156bab8c31ffc0947f5efa5b59adeafbd03d2ca125bf6ff9dfd2f49adf8c830",
+    "path": "corpus/KIC-BIZ-042/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "typo_fix",
+    "note": "오탈자 수정(완료됬음 → 완료됐음)",
+    "chars": 488,
+    "sha256": "aa6c3ca211750abab2167969165bdf04fd79b78fcff36acde16b19529ecf0030",
+    "path": "corpus/KIC-BIZ-042/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-043",
+  "domain": "biz",
+  "kind": "업무보고",
+  "title": "[월간 업무보고] 2026년 3월 제품팀",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 444,
+    "sha256": "2982b23dd5667a1b004d80f48926149e7324cd2a5fda9a99e5019c70fff9874f",
+    "path": "corpus/KIC-BIZ-043/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "모바일 v2 개발 진행률 재산정",
+    "chars": 444,
+    "sha256": "673a73adf4165811814bd10dcf59657f6abe995ac7672f2e64ae8b0ecf3fb648",
+    "path": "corpus/KIC-BIZ-043/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-044",
+  "domain": "biz",
+  "kind": "업무보고",
+  "title": "[월간 업무보고] 2026년 3월 고객성공팀",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 437,
+    "sha256": "51cbb1944e080f64897961bde2a3d976dfed196947a1d6857edcd330be4e748f",
+    "path": "corpus/KIC-BIZ-044/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-045",
+  "domain": "biz",
+  "kind": "업무보고",
+  "title": "[월간 영업 현황] 2026년 3월 영업팀 파이프라인",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 437,
+    "sha256": "5ffd73f7c681bb708c93bb3d465b755f68f56c29671be3575ba8955a832c161e",
+    "path": "corpus/KIC-BIZ-045/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "웨비나 상담 요청 실적 정정",
+    "chars": 437,
+    "sha256": "26a2b9bf11f485ba21793393ec79472a10f8f9a609744e7516138d25c5ca0e88",
+    "path": "corpus/KIC-BIZ-045/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-046",
+  "domain": "biz",
+  "kind": "보고서",
+  "title": "[보고서] 2026년 1분기 정보보안 운영 현황",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 416,
+    "sha256": "89b22b00b998ac858c7ba0bea9f349723f7447d592f6aefe2eb4c8fb5bc7904d",
+    "path": "corpus/KIC-BIZ-046/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "낮음 등급 조치 완료 건수 갱신",
+    "chars": 416,
+    "sha256": "98e1bda917c6494cb0f164c1df0ca226749eed0fd09bfc78b0ac989eea61caf1",
+    "path": "corpus/KIC-BIZ-046/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-047",
+  "domain": "biz",
+  "kind": "출장보고",
+  "title": "[출장 결과보고서] 청솔유통㈜ 평택 현장 방문",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 410,
+    "sha256": "cf6e7f774fe66f524446ce87008b4da6986b2716025efa067cd0e9c7df4eb110",
+    "path": "corpus/KIC-BIZ-047/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-048",
+  "domain": "biz",
+  "kind": "OKR",
+  "title": "[OKR] 2026년 1분기 플랫폼개발팀 OKR",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 369,
+    "sha256": "133b60464e988013b4fdade1c8bea96f87e59faae28c8ca11993cb5996a24723",
+    "path": "corpus/KIC-BIZ-048/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "clause_add",
+    "note": "분기 종료 결과 추가",
+    "chars": 536,
+    "sha256": "751635b5c48933d1f5dfc621a6ad81096068f178be3bd25156362ce1f282e17e",
+    "path": "corpus/KIC-BIZ-048/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-049",
+  "domain": "biz",
+  "kind": "보고서",
+  "title": "[보고서] 2026년 1분기 필수 교육 이수 현황",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 291,
+    "sha256": "e38c8049b400a5eb96f915431949e48d35687532c42e4e4b72ba98469a6139f1",
+    "path": "corpus/KIC-BIZ-049/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "미이수자 보완 이수 반영",
+    "chars": 291,
+    "sha256": "3d390075020532b67b2c15cce27139a064cd1869576cb8fe29ec057b31e8c930",
+    "path": "corpus/KIC-BIZ-049/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-050",
+  "domain": "biz",
+  "kind": "보고서",
+  "title": "[보고서] 2026년 1분기 법인카드 사용 현황",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 464,
+    "sha256": "2dfd4932dfe2c7279dd9ffceee0b969849584a94a12926d4895c1918a19824d9",
+    "path": "corpus/KIC-BIZ-050/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "3월 말 청구분 반영",
+    "chars": 464,
+    "sha256": "2e83a0ddbdd289e3f7baefacc31b076a12fb7e051e03b4e494cea83d720f8325",
+    "path": "corpus/KIC-BIZ-050/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-051",
+  "domain": "biz",
+  "kind": "직무기술서",
+  "title": "[직무기술서] 백엔드 개발자 (경력 3년 이상)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 284,
+    "sha256": "8aa1542a6f4185df2195452bacac3f9892ea85e3c68377b0cc96c7aad8f168c6",
+    "path": "corpus/KIC-BIZ-051/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "백엔드 채용 인원 확대 반영",
+    "chars": 284,
+    "sha256": "6ca7141b15a8c81cdac0bb926d1502d4e39de6c7897f247c6776540e17997da5",
+    "path": "corpus/KIC-BIZ-051/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-052",
+  "domain": "biz",
+  "kind": "직무기술서",
+  "title": "[직무기술서] 고객성공 매니저 (경력 1년 이상)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 251,
+    "sha256": "86b6d6cb98b6ae7bac943945cd2f1f0570ce104304ea90043beb45dff15b7e90",
+    "path": "corpus/KIC-BIZ-052/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-BIZ-053",
+  "domain": "biz",
+  "kind": "회의록",
+  "title": "[회의록] 영업 전략 회의 (2026. 3. 13.)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 425,
+    "sha256": "b09a5f28c9641285aad95eb24e05fe372d1d72245e0d92a401a9591c576e2bde",
+    "path": "corpus/KIC-BIZ-053/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "프로모션 적용 기간 연장",
+    "chars": 425,
+    "sha256": "ff871ee32789553e56ff08927cd9dc2ae0297abbc036a3747fd1a58ab6096937",
+    "path": "corpus/KIC-BIZ-053/r2.md"
+   }
+  ]
+ },
+ {
   "id": "KIC-CUS-001",
   "domain": "cus",
   "kind": "계약요약",
@@ -1260,6 +1764,486 @@
     "chars": 2256,
     "sha256": "6d825aa847b21ef8d27afcee4180c1e13affb04e4e7b6bfa7b0a5e9e4c68d2d8",
     "path": "corpus/KIC-CUS-023/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-024",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 나래메디칼㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 274,
+    "sha256": "3914fd43763016418ad7049a292993bdec675eedba557dae07c5468ef9f838a6",
+    "path": "corpus/KIC-CUS-024/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "담당 CS 변경",
+    "chars": 274,
+    "sha256": "c71aa00bf044057cceee6ddac80a620fe1306730f0d6c96d6c1bec60eb73a838",
+    "path": "corpus/KIC-CUS-024/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-025",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 나래푸드㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 268,
+    "sha256": "070cb6f17227566eebd6f509014106fffd745a5ae5002e45a67355c4bfbc97d6",
+    "path": "corpus/KIC-CUS-025/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-026",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 누리식품㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 265,
+    "sha256": "320677c3f8a2d166d52300552ba1ad4f21e00eb32d3934d62c59182a4d7f9581",
+    "path": "corpus/KIC-CUS-026/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-027",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 다솜상사㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 268,
+    "sha256": "208a786767c5ffdb2bdfa1651389fabfaa4adccacda675fad47dd50c0468dd09",
+    "path": "corpus/KIC-CUS-027/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "담당 CS 변경",
+    "chars": 268,
+    "sha256": "9c344ceb78b32938bad62a88f623f1799ab67e9449b6f386accca59f78bd8b6b",
+    "path": "corpus/KIC-CUS-027/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-028",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 대한식품㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 265,
+    "sha256": "cbd46e775f572fbef9cce4e5fa1d03604871706b052c4eac43e076a2503fb112",
+    "path": "corpus/KIC-CUS-028/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-029",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 동명로지스㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 268,
+    "sha256": "5096de71a84df07e21d2f4f83e7999e0f3a34799b9c0d7a711ed676840ba1aec",
+    "path": "corpus/KIC-CUS-029/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-030",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 동명정밀㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 268,
+    "sha256": "3906f8e94896918d3fb657585e0d7381ab0bb815ed42e5b68511da6d1a0e3a3e",
+    "path": "corpus/KIC-CUS-030/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "담당 CS 변경",
+    "chars": 268,
+    "sha256": "8ff07f38ec7f5dd2a279446351eda5aadec75043afe74ad1470e6c39518aa581",
+    "path": "corpus/KIC-CUS-030/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-031",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 동명화학㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 270,
+    "sha256": "dde3cb7aa181d5b0dedd1401b951ad938c6919b0bfa975511d5a9e829fa94969",
+    "path": "corpus/KIC-CUS-031/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-032",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 세진전자㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 270,
+    "sha256": "ee68b6e71037202d7c435db42b8f0d56e2d081406999345aad0bb22d26f33879",
+    "path": "corpus/KIC-CUS-032/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "status_change",
+    "note": "계약 만료 후 갱신하지 않아 해지 처리",
+    "chars": 306,
+    "sha256": "1fbd02822122bfbda7adfd800922a0a0c4684dedb1f3cbf162ad8ac9f5e91781",
+    "path": "corpus/KIC-CUS-032/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-033",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 아람유통㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 272,
+    "sha256": "42d2e0ff337649161d2415dbc2ddc6306447aa2b11825805fec4cc6f95946cd3",
+    "path": "corpus/KIC-CUS-033/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "담당 CS 변경",
+    "chars": 272,
+    "sha256": "ad97b0884fe24aafbdb38fc6b1a1e699149cbdfb11291bb5a5720c2fa4fcb646",
+    "path": "corpus/KIC-CUS-033/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-034",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 아람푸드㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 274,
+    "sha256": "590dd8433ac65b325acd123b76743d1c27dffc98340e566dbd8ec9234f850610",
+    "path": "corpus/KIC-CUS-034/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-035",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 진성상사㈜ 다온플로우 이용 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 269,
+    "sha256": "dc6b6ef1fdf41536b167fcac07c5c448cca09d85c1d2baa98b711c2ca1e121ad",
+    "path": "corpus/KIC-CUS-035/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-036",
+  "domain": "cus",
+  "kind": "견적서",
+  "title": "[견적서] Q-2026-027 서린전자㈜",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 427,
+    "sha256": "7efc3598b6ed014346c13aebe0d9cd5836ba007313387b739afe431ed55a3c44",
+    "path": "corpus/KIC-CUS-036/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "할인율을 5%에서 8%로 상향하여 금액 재산정",
+    "chars": 427,
+    "sha256": "3d1de8c6efea696e9c773519ab5e030fade8ecaf91b168703e4fd3e53353c7c7",
+    "path": "corpus/KIC-CUS-036/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-037",
+  "domain": "cus",
+  "kind": "견적서",
+  "title": "[견적서] Q-2026-029 해든화학㈜",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 357,
+    "sha256": "45f29e38a01b945c3205b75e3ddfead9346507e4370286592a7865aca8512d08",
+    "path": "corpus/KIC-CUS-037/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-038",
+  "domain": "cus",
+  "kind": "견적서",
+  "title": "[견적서] Q-2026-061 백송물산㈜",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 378,
+    "sha256": "68f0cd51a4440ffb2dd6cc84bab6ead60385aa9d49256f300c9c39c704b63963",
+    "path": "corpus/KIC-CUS-038/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "할인율을 5%에서 10%로 상향하여 금액 재산정",
+    "chars": 379,
+    "sha256": "da512d303db0c7b53bc33397a724ce369e0bdf5bd02aff27a39998b42c32c6fc",
+    "path": "corpus/KIC-CUS-038/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-039",
+  "domain": "cus",
+  "kind": "견적서",
+  "title": "[견적서] Q-2026-064 하나로지스㈜",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 405,
+    "sha256": "94eaf749f39c5e7fbc2888bbf8f1dcac8536562e244e977f52834b8c3e4184af",
+    "path": "corpus/KIC-CUS-039/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "파트너 API 연동 지원 금액 조정",
+    "chars": 405,
+    "sha256": "6d549a99e00a70732bc1e192ccb7ada67ee688c31f5855f6ffaf35d55c0fd73b",
+    "path": "corpus/KIC-CUS-039/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-040",
+  "domain": "cus",
+  "kind": "미팅기록",
+  "title": "[미팅 기록] 한결물산㈜ 도입 킥오프",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 383,
+    "sha256": "4936ba46de24c1aca7f44c9f46ddeaab1182907348ada756d7791e311e18ece5",
+    "path": "corpus/KIC-CUS-040/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-041",
+  "domain": "cus",
+  "kind": "미팅기록",
+  "title": "[미팅 기록] 서린전자㈜ 도입 협의",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 280,
+    "sha256": "6ca61d4845751a98ebc4e94760f8e321e6e568a3aa51d452148c5e85e9ceec41",
+    "path": "corpus/KIC-CUS-041/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-042",
+  "domain": "cus",
+  "kind": "미팅기록",
+  "title": "[미팅 기록] 새벽물류㈜ 요구사항 워크숍",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 376,
+    "sha256": "40916e1b7b5a1f61a8213766065ff7b754676205f565aa29a5f26b1ab37c5f8d",
+    "path": "corpus/KIC-CUS-042/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "파일럿 시작 시기 연기",
+    "chars": 376,
+    "sha256": "138b5689872b361324e7b4ede134ade09d55e5cf547c88ec3cd31131e058fdbb",
+    "path": "corpus/KIC-CUS-042/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-043",
+  "domain": "cus",
+  "kind": "가이드",
+  "title": "[가이드] 재고 수량 불일치 원인 점검 FAQ",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 301,
+    "sha256": "25f97787eca525f6b5324e915a5d208121956c5e30e6ee7417319dba1219fb21",
+    "path": "corpus/KIC-CUS-043/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-044",
+  "domain": "cus",
+  "kind": "가이드",
+  "title": "[가이드] 엑셀·CSV 업로드 가이드",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 301,
+    "sha256": "4c9e97e272e32dd9af653ad04850cddd111a1fb9851c94bc6a357822c3269fcd",
+    "path": "corpus/KIC-CUS-044/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "업로드 최대 행 수 확대",
+    "chars": 301,
+    "sha256": "44d5aa78c3619bb52d125ffcca2fd3f8af08dafa197161b52dcbd25029986780",
+    "path": "corpus/KIC-CUS-044/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-045",
+  "domain": "cus",
+  "kind": "월간요약",
+  "title": "[월간 요약] 2025년 12월 고객 지원 현황",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 337,
+    "sha256": "99e7ebb7ae5cd209d2f29699ff6b0d63ea45cccc3aafa452e05c19ed1f5f264c",
+    "path": "corpus/KIC-CUS-045/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-046",
+  "domain": "cus",
+  "kind": "계약요약",
+  "title": "[계약 요약] 로지솔루션㈜ 채널 파트너 계약",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 220,
+    "sha256": "b507be2078b06e0b2eab89f4feb18b2d854f3c7168455e2070bfc1033d41820d",
+    "path": "corpus/KIC-CUS-046/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "수수료율 조정",
+    "chars": 220,
+    "sha256": "237d12a937a2081ef3c6b405e7edfa90b96bd965a8eb32f6e44f4802a5f6ddc2",
+    "path": "corpus/KIC-CUS-046/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-CUS-047",
+  "domain": "cus",
+  "kind": "교육자료",
+  "title": "[교육] 고객 관리자 교육 커리큘럼",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 259,
+    "sha256": "5275e5e6d14c60f1c47b0b3a2078e8c714b1d1579448a1600f805f0e0cfa71db",
+    "path": "corpus/KIC-CUS-047/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "교육 시간을 2시간에서 3시간으로 확대",
+    "chars": 259,
+    "sha256": "b2455747af2368e74dadfa58e62bc4b909102f89964e576396ffd820bd864256",
+    "path": "corpus/KIC-CUS-047/r2.md"
    }
   ]
  },
@@ -2088,6 +3072,710 @@
   ]
  },
  {
+  "id": "KIC-DEV-031",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2026-0203 파일 업로드 지연",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 399,
+    "sha256": "e8df3df4280ccc61a71fbb161ca4298d6d50a67342b5835c6a027d1153d42e5e",
+    "path": "corpus/KIC-DEV-031/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "재발 방지 기한 연장",
+    "chars": 399,
+    "sha256": "1dca2d89701fece74c39a887576f141005abc62259971cbbf593e8a183f07c36",
+    "path": "corpus/KIC-DEV-031/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "value_update",
+    "note": "재발 방지 담당자 변경",
+    "chars": 399,
+    "sha256": "e573225e7370c73a922292d9bd576d3221e269b1bf7314d1d52f64b0f378d1e1",
+    "path": "corpus/KIC-DEV-031/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-032",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2026-0218 대시보드 위젯 로딩 지연",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 411,
+    "sha256": "341ccedd4731890448f74304e8d124eef107458fee6188a0a76535c46bbbef78",
+    "path": "corpus/KIC-DEV-032/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "재발 방지 기한 연장",
+    "chars": 412,
+    "sha256": "81f93cdb4b7624af28c666ef7e5de6fddfe8aa833c0242acc69c4a91db66acc2",
+    "path": "corpus/KIC-DEV-032/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-033",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2025-1209 알림 이메일 발송 지연",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 376,
+    "sha256": "947d3708d017a77e2db92a3f41f20aafee979a9e96cc4f4fe1ae847b13999c50",
+    "path": "corpus/KIC-DEV-033/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "재발 방지 기한 연장",
+    "chars": 374,
+    "sha256": "9dbddf2c486b1c1d884abcc926c8c249e0adc214886bfac9b4ed7657087f01d6",
+    "path": "corpus/KIC-DEV-033/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-034",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2025-1126 정산 배치 실패",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 401,
+    "sha256": "dc520e8b66ebcb4f076d1cd5df0e3a20e41e7e6dee1064c43745de260050bc55",
+    "path": "corpus/KIC-DEV-034/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "status_change",
+    "note": "원인 확정, 기한 변경, 종결",
+    "chars": 447,
+    "sha256": "dba81b2f489d95e1798751140fd1f5fc6252b4f6cd637f5461c324a57148f833",
+    "path": "corpus/KIC-DEV-034/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-035",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2025-1103 로그인 실패율 상승",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 391,
+    "sha256": "6ab2ab9edc8c00d29530e4a25464a0275c052a64428d14134d4b004eef30105b",
+    "path": "corpus/KIC-DEV-035/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "재발 방지 담당자 변경",
+    "chars": 391,
+    "sha256": "e581d9100cbdb5153845b872b40817cc0f848a0a9b9e57aefb092e978a5551fd",
+    "path": "corpus/KIC-DEV-035/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-036",
+  "domain": "dev",
+  "kind": "장애보고",
+  "title": "[장애 보고서] INC-2025-1008 주문 API 응답 지연",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 396,
+    "sha256": "f4f8e0ebed63067003495c6c9bda291d10b126765322f9af00bddb7c88980ff0",
+    "path": "corpus/KIC-DEV-036/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "재발 방지 기한 연장",
+    "chars": 396,
+    "sha256": "a421131279f4314803cae2f5b7f1a054f47c8402054660ab7310294cd6b603cc",
+    "path": "corpus/KIC-DEV-036/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-037",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.6.1",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 218,
+    "sha256": "38dbfed6c8978ad084a8f32d728fec8f7c2f2b54ca72802acca6feea99db8850",
+    "path": "corpus/KIC-DEV-037/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "알려진 이슈 해결 반영",
+    "chars": 231,
+    "sha256": "eb4396b02325609f5c622bbd3607cbade749e9d0fd87096a52a134d7ac1f6c4e",
+    "path": "corpus/KIC-DEV-037/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-038",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.7.0",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 295,
+    "sha256": "dad6274b63788f264e965c1683866ee2e48d1c347cd4c6ccc40e10ab2b68c3c1",
+    "path": "corpus/KIC-DEV-038/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "알려진 이슈 수정 완료 반영",
+    "chars": 293,
+    "sha256": "12f01a8dbd7ff4894d27497b1ffa058075ab6e5f231e293f4ce2bbf4fcb69fd2",
+    "path": "corpus/KIC-DEV-038/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-039",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.7.1",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 202,
+    "sha256": "05b8345a0c1a0bc8f75b9aba27870981c0bbbd024635e373b055ac4a69506765",
+    "path": "corpus/KIC-DEV-039/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-040",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.7.2",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 214,
+    "sha256": "a1fd090ed31e6b9d44b9e0b1bbfbeed4c59d16647b2f3fe21fa0bd94462c8fb6",
+    "path": "corpus/KIC-DEV-040/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "알려진 이슈 해결 반영",
+    "chars": 221,
+    "sha256": "06ca97882457860b78abd4584a4a12c41f339b5b3a30523264a10e364978ac25",
+    "path": "corpus/KIC-DEV-040/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-041",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.7.3",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 197,
+    "sha256": "68c9d61d1e215c6638e96e35fb70096e18d58b7d8276376d2d9716cd7f4ac6b0",
+    "path": "corpus/KIC-DEV-041/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-042",
+  "domain": "dev",
+  "kind": "릴리스노트",
+  "title": "[릴리스 노트] 다온플로우 v3.7.4",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 180,
+    "sha256": "c3503cbcd10b9a5ad12f0c2464bccbb1717ca3b82531eee766ffc9ccce75f917",
+    "path": "corpus/KIC-DEV-042/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "clause_add",
+    "note": "롤백 사실 추가",
+    "chars": 227,
+    "sha256": "40ed5317134208e010784738ef87365ab59a73efb05d4b0319f5b58b4d5e7c41",
+    "path": "corpus/KIC-DEV-042/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "value_update",
+    "note": "재반영 내용 추가",
+    "chars": 250,
+    "sha256": "ec4625a6721959b7de4dfd0a47d7e2a5b31a1d56650fd7c9575f0f508ef78dd2",
+    "path": "corpus/KIC-DEV-042/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-043",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-001] 서비스 저장소 구조: 멀티레포 유지",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 304,
+    "sha256": "314b6085233ad5b178face0405f67411f486cbf0dbe7811656811709b956678a",
+    "path": "corpus/KIC-DEV-043/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "clause_add",
+    "note": "저장소 수 추가",
+    "chars": 332,
+    "sha256": "36cdbe4d08051a8c289dff93325b938341e354274765f046f658595525cfea55",
+    "path": "corpus/KIC-DEV-043/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-044",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-003] 운영 DB로 PostgreSQL 채택",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 283,
+    "sha256": "fa84bebad4fe9244748782bc43c4cf9d654e7070d7a8634aeef0f9648422ffbd",
+    "path": "corpus/KIC-DEV-044/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "DB 버전 표기 변경",
+    "chars": 320,
+    "sha256": "717ebbbd893b4859c76bb256e234d9b98d281cdd7cf71e7bf582932ed2abb5e0",
+    "path": "corpus/KIC-DEV-044/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-045",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-005] 오픈API 인증 방식: OAuth 2.0 Client Credentials",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 336,
+    "sha256": "7989619bb4846fcf10928191c08dac7d8d5fbef9342ff5b85781a09a50997082",
+    "path": "corpus/KIC-DEV-045/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "clause_add",
+    "note": "시크릿 재발급 절차 추가",
+    "chars": 359,
+    "sha256": "ff0d6fdb9da8819e79fae260c471a4a5deb6aa1078e647b69241ab84a80bbf43",
+    "path": "corpus/KIC-DEV-045/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-046",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-006] API 버전 정책",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 282,
+    "sha256": "ad7e5ec09eb48adb310c817f6a41fdf07ae05c6451fb6771a6da699a8f13528e",
+    "path": "corpus/KIC-DEV-046/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "이전 버전 지원 기간 연장",
+    "chars": 282,
+    "sha256": "458a1122725deccd504d99f9d4f7dfeecdd1117cb9927c0fbb9f8414d2a0f183",
+    "path": "corpus/KIC-DEV-046/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "value_update",
+    "note": "폐기 예고 시점 앞당김",
+    "chars": 282,
+    "sha256": "74c0108b54fc9d347ae1514bdba1ed1f1499932253028662f75e319c04501211",
+    "path": "corpus/KIC-DEV-046/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-047",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-008] CI/CD 도구로 GitHub Actions 채택",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 315,
+    "sha256": "0355c8a4fb0e59fd61eb764731df51f4ef9e00afed329b174f18b49ac5956f88",
+    "path": "corpus/KIC-DEV-047/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "절감액 실측치 반영",
+    "chars": 320,
+    "sha256": "cd83fa123aa413fafb5a94d89df1a6f519eb525a3a11ddcb0ebac1f75f4a56aa",
+    "path": "corpus/KIC-DEV-047/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-048",
+  "domain": "dev",
+  "kind": "ADR",
+  "title": "[ADR-010] 모바일 앱 프레임워크: React Native",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 309,
+    "sha256": "6e01c79bf3502ea80eef5903429c3aeadc6b194d5da7165545df60e70e606db3",
+    "path": "corpus/KIC-DEV-048/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "참여 인력 갱신",
+    "chars": 317,
+    "sha256": "b0e416dada3a3577ea7eb37a03f55333e608191aedaaaa2fd8e04ef19b34b33b",
+    "path": "corpus/KIC-DEV-048/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-049",
+  "domain": "dev",
+  "kind": "API명세",
+  "title": "[API 명세] 주문 생성 POST /v2/orders",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 405,
+    "sha256": "ffb628cf15d300d611211da607dd468fc22fac67286b1fa7b2656d6306a66a14",
+    "path": "corpus/KIC-DEV-049/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "레이트 리밋 상향",
+    "chars": 405,
+    "sha256": "8cbad24164dd742a690e05ee7af81ff4a5bba32875ba1f97ff9bb650c81d22b6",
+    "path": "corpus/KIC-DEV-049/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "clause_add",
+    "note": "429 응답 추가",
+    "chars": 440,
+    "sha256": "5dff5eacb4978c387dc44516d44de4d535ba497b7636b3c542ee27d009d58dd4",
+    "path": "corpus/KIC-DEV-049/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-050",
+  "domain": "dev",
+  "kind": "API명세",
+  "title": "[API 명세] 주문 상태 변경 PATCH /v2/orders/{order_id}",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 286,
+    "sha256": "fc883fdf56882048cca70b28e2ce904e0d9b2d12ee70f5fedc9ce77afcdb0de1",
+    "path": "corpus/KIC-DEV-050/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "취소 사유 최대 길이 확대",
+    "chars": 286,
+    "sha256": "00e98cb22009faa89496889a0a86710b83c19c40ecc0dd461e40308702bf69a0",
+    "path": "corpus/KIC-DEV-050/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-051",
+  "domain": "dev",
+  "kind": "API명세",
+  "title": "[API 명세] 창고 목록 조회 GET /v2/warehouses",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 225,
+    "sha256": "fb1d4c3f081c763ab7143d55687b8dd1efbace3e629d24a9bf8c8cd72dd8384c",
+    "path": "corpus/KIC-DEV-051/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "최대 페이지 크기 확대",
+    "chars": 225,
+    "sha256": "a116ed77d07d3331e8b5309c3e39e6529c68bbb75c65ed940eaf5c91806a6bf6",
+    "path": "corpus/KIC-DEV-051/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-052",
+  "domain": "dev",
+  "kind": "API명세",
+  "title": "[API 명세] 창고 간 재고 이동 POST /v2/inventory/transfer (베타)",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 354,
+    "sha256": "a38ad5c919f2a352397a2f6ddff69671d4bff801e52df12292aedef2b6b880c4",
+    "path": "corpus/KIC-DEV-052/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "레이트 리밋 상향",
+    "chars": 355,
+    "sha256": "ece7e71670653fccb3b4714c576a71edb7fb204a157948eeabab463dd061bc2e",
+    "path": "corpus/KIC-DEV-052/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "status_change",
+    "note": "베타 종료",
+    "chars": 355,
+    "sha256": "cb741a45a7799ce5242fce67edbba095b18890ca08aceb0d2d7ce4a0ae08f537",
+    "path": "corpus/KIC-DEV-052/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-053",
+  "domain": "dev",
+  "kind": "API명세",
+  "title": "[API 명세] 일일 리포트 조회 GET /v2/reports/daily",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 291,
+    "sha256": "a939122dcc99d8f4375406a0099dd285791a7f15dfa6b4661dc7a9b68cc099ed",
+    "path": "corpus/KIC-DEV-053/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "캐시 시간과 조회 가능 기간 확대",
+    "chars": 293,
+    "sha256": "2a37fb49337f57fc76619e42fa94a1d21a72671cf7c59473fb408a662f4d927f",
+    "path": "corpus/KIC-DEV-053/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-054",
+  "domain": "dev",
+  "kind": "런북",
+  "title": "[런북] 알림 큐 적체 대응 절차",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 330,
+    "sha256": "86e869043517b2a3d94431ca82ef8b2eefb2598a5463882845c96805e5a958f0",
+    "path": "corpus/KIC-DEV-054/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "증설 워커 수 상향",
+    "chars": 330,
+    "sha256": "a7e13a0fed75c8ec0a87b4769b27720db4027fbc925a7a9e6ef063a0be2ff570",
+    "path": "corpus/KIC-DEV-054/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-055",
+  "domain": "dev",
+  "kind": "런북",
+  "title": "[런북] 프로덕션 배포 롤백 절차",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 321,
+    "sha256": "d7585eb3bf63a2630bb73c32c42fe7dff6a253f289256b3a0bc8cc77a367833f",
+    "path": "corpus/KIC-DEV-055/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "롤백 후 확인 시간 연장",
+    "chars": 321,
+    "sha256": "818a15bc2497c8eef447ea07e261f245b28713620151407a4f956b0a83a773bf",
+    "path": "corpus/KIC-DEV-055/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-056",
+  "domain": "dev",
+  "kind": "런북",
+  "title": "[런북] 세션 캐시(Redis) 재시작 절차",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 251,
+    "sha256": "ce5510fa9bd1ff0ed52aec40a9e6406121c5599b20491f2c116ab3e8dd0deff3",
+    "path": "corpus/KIC-DEV-056/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "영향 시간 단축과 수행 권한 확대",
+    "chars": 251,
+    "sha256": "8ec259c3692842fdf1f18a60b4d4048ec9b7676e55eace7c68a709999729a7e3",
+    "path": "corpus/KIC-DEV-056/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-057",
+  "domain": "dev",
+  "kind": "가이드",
+  "title": "[가이드] 로컬 개발 환경 설정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 268,
+    "sha256": "145e02c76a352bb9aa66829c29959a68286a7d52fa46925599dd4a47c4c94149",
+    "path": "corpus/KIC-DEV-057/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "PostgreSQL 클라이언트 버전 상향",
+    "chars": 268,
+    "sha256": "13e29ae2cd3d1341291c32c8b752791c6443abb3629699a9d75051f9679fb6f9",
+    "path": "corpus/KIC-DEV-057/r2.md"
+   },
+   {
+    "rev": 3,
+    "kind": "value_update",
+    "note": "Docker 최소 버전 상향",
+    "chars": 268,
+    "sha256": "aa45ba330938b3155d4a7cb51364990a8d9b30a83d068d1e825445172ef5e4f7",
+    "path": "corpus/KIC-DEV-057/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-DEV-058",
+  "domain": "dev",
+  "kind": "체크리스트",
+  "title": "[체크리스트] 코드 리뷰 체크리스트",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 274,
+    "sha256": "3217eaa4a7de10e6f1f1e8e7c6e176e9f9022dd60fa5e5341f1a50818e8d8ae8",
+    "path": "corpus/KIC-DEV-058/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "clause_add",
+    "note": "마스킹 확인 항목 추가",
+    "chars": 296,
+    "sha256": "c4f66f223802baad0d9dab092de402997b44727694c7f5fe734c9f9571dc97ed",
+    "path": "corpus/KIC-DEV-058/r2.md"
+   }
+  ]
+ },
+ {
   "id": "KIC-POL-001",
   "domain": "pol",
   "kind": "취업규칙",
@@ -2668,6 +4356,446 @@
     "chars": 330,
     "sha256": "9d4dbdb4dab0934f7cdb7b7c149838c796ad873c9e08147039e40a3492a57dc9",
     "path": "corpus/KIC-POL-022/r3.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-023",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제1장 총칙",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 232,
+    "sha256": "dda4af7b3bc760421736054563eef977f525882f36157b892f0c757e56413368",
+    "path": "corpus/KIC-POL-023/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-024",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제2장 채용과 수습",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 291,
+    "sha256": "467157df1a41320d635da0a6d33c88eaea8bd7c5455e52bfe546d2dcdabf9bcb",
+    "path": "corpus/KIC-POL-024/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "서류 제출 기한 연장",
+    "chars": 292,
+    "sha256": "94622372f6e7732ce548db97e1d6c3a2b5602a555618f8cbec1fddca1da9a551",
+    "path": "corpus/KIC-POL-024/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-025",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제3장 근로시간과 휴일",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 265,
+    "sha256": "55614cc7649e53d854862b8bc979f38695b878ca97d8ee622121f6ba0cec8381",
+    "path": "corpus/KIC-POL-025/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-026",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제6장 복무규율",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 225,
+    "sha256": "0a65ca4a68ef4dc1d65907047d30fbc0ba6974471036a07eac899a4f3b338632",
+    "path": "corpus/KIC-POL-026/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-027",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제7장 징계",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 238,
+    "sha256": "79c425d3eb15e2ddcc834ea66d3eb60a91dc28b58a7e8a4566356865dfe21dd8",
+    "path": "corpus/KIC-POL-027/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "소명 기간 연장",
+    "chars": 239,
+    "sha256": "5f7db1b57e057d91469f16ee18d9a0ff82732432eddaaec262581a2d88a37175",
+    "path": "corpus/KIC-POL-027/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-028",
+  "domain": "pol",
+  "kind": "취업규칙",
+  "title": "[취업규칙] 제8장 퇴직",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 236,
+    "sha256": "61337b37f203391d3868516fd73cf233b95b38554958e64e1d39318107b01929",
+    "path": "corpus/KIC-POL-028/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "인수인계 기간 단축",
+    "chars": 236,
+    "sha256": "8c043a6e24b714708b30b9d58f235f28209fde91aad5bf7eb70a76d350f8dfdf",
+    "path": "corpus/KIC-POL-028/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-029",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 출산전후휴가 및 육아휴직 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 235,
+    "sha256": "13ce34121b8497d521fa4ef3b07b0935ae457d09ce4beda120b281120c408e78",
+    "path": "corpus/KIC-POL-029/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "육아휴직 신청 기한 단축",
+    "chars": 235,
+    "sha256": "0cfaf20767e4133dede4cec7ef0ddf92cb329a80bebb03e4e9251d883b5caaa2",
+    "path": "corpus/KIC-POL-029/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-030",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 가족돌봄휴가 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 196,
+    "sha256": "a6c2c8d6e6b393e82a2995b845b1df367e7d939082a123f4ceadf1d70c2af759",
+    "path": "corpus/KIC-POL-030/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "일부 유급 전환",
+    "chars": 204,
+    "sha256": "cb7aea83faa7faa93e35848c5b84786fb90619faa762f9b1d02194b5f009ae4f",
+    "path": "corpus/KIC-POL-030/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-031",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 안전보건 관리 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 173,
+    "sha256": "d2a467991961900f710d67a4e81c5dc3762dcee66d6f8368c2ac677c35ab450f",
+    "path": "corpus/KIC-POL-031/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "비상 대피 훈련 횟수 확대",
+    "chars": 173,
+    "sha256": "7a2bbc6b480212acbb17dbba6f3ef5dafafee4ce5f687af1e488ecb2c519bca6",
+    "path": "corpus/KIC-POL-031/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-032",
+  "domain": "pol",
+  "kind": "강령",
+  "title": "[강령] 윤리강령",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 174,
+    "sha256": "e4b4ab297d42d06976b05b52466d7d995dcc170b541e30349fcb3ea4799e60d9",
+    "path": "corpus/KIC-POL-032/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "선물 수수 한도 하향",
+    "chars": 174,
+    "sha256": "111b114bd20e55ed9314a073de1c0d61378b45f8a024200af55394435f2361ee",
+    "path": "corpus/KIC-POL-032/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-033",
+  "domain": "pol",
+  "kind": "지침",
+  "title": "[지침] 문서 보안 등급 표기 지침",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 229,
+    "sha256": "2c48a3e1e6087a1e081c2d27481a04ee11ff1e709c0856e7dc6272f08adceb1b",
+    "path": "corpus/KIC-POL-033/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-034",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 문서 관리 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 227,
+    "sha256": "05f036bdb21d6b563e117a995c1fa5a8c227cb097f88b1f414700877e085c7a2",
+    "path": "corpus/KIC-POL-034/r1.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-035",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 소프트웨어 자산 관리 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 220,
+    "sha256": "a49620543b635df6cb2db9450e7fb73b2632dff2a028a1baaa2ec72bea712b0c",
+    "path": "corpus/KIC-POL-035/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "자산 점검 횟수 확대",
+    "chars": 220,
+    "sha256": "ff4ba178f784639f681b828247d146ed0d583bb773023f1b3b6d93a063b15db5",
+    "path": "corpus/KIC-POL-035/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-036",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 업무용 장비 관리 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 172,
+    "sha256": "89093f55135d8f37e31ddafcdd28224e8d60ac22c664ece3a075f4371b01f959",
+    "path": "corpus/KIC-POL-036/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "노트북 교체 주기 단축",
+    "chars": 172,
+    "sha256": "2604cde91aa85ba40ce55a931cbe5c99c2b331af8ee2495c8120dfb33cb9d5c1",
+    "path": "corpus/KIC-POL-036/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-037",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 비품 구매 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 167,
+    "sha256": "c554a97cf219d5ee9db21d7ecf74d4beea9f12c86a6d081f773f8417078a2995",
+    "path": "corpus/KIC-POL-037/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "소액 비품 한도 상향",
+    "chars": 167,
+    "sha256": "c4357da5dab9df55d11bfc1112ea096ac4606b317873f27567fe525efe59be9e",
+    "path": "corpus/KIC-POL-037/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-038",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 회의실 사용 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 184,
+    "sha256": "c978c17a10fc2d39faeba2cf91a41f1e6e4958f1d406a0e57767165fed933690",
+    "path": "corpus/KIC-POL-038/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "대회의실 수용 인원 변경",
+    "chars": 184,
+    "sha256": "ee65cec920222971b64bcd7760b263388f5cf0c2197213f37b8ff2f3cff2ed2e",
+    "path": "corpus/KIC-POL-038/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-039",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 법인 차량 운행 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 166,
+    "sha256": "c3d0fb05fcafb392f33ebb3d0450a9ff5a6a7b52d4e48f264f971c16d3e1923e",
+    "path": "corpus/KIC-POL-039/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "유류비 한도 상향",
+    "chars": 166,
+    "sha256": "693e0a831bfd555944a931b06ff3a08e970e931e14ffab2b56ab6ebfb1388ed8",
+    "path": "corpus/KIC-POL-039/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-040",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 사내 강사 운영 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 152,
+    "sha256": "fba13ea4ef19ea0907e297ca7d8e3be285b202c43375fcce3f6a793af20ff15e",
+    "path": "corpus/KIC-POL-040/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "사내 강사 수당 인상",
+    "chars": 152,
+    "sha256": "439aa12defa7de4b9f271b191b91a7ba284de7d4860478791ce9b8499df0d3c4",
+    "path": "corpus/KIC-POL-040/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-041",
+  "domain": "pol",
+  "kind": "제도",
+  "title": "[제도] 내부 신고 제도",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 197,
+    "sha256": "4b2534e9c73ba9563f2731e1f68df537a61735c651cbbfccbd196de0f614b2e6",
+    "path": "corpus/KIC-POL-041/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "조사 개시 기한 단축",
+    "chars": 197,
+    "sha256": "e0b5e4fb9017dbba3b22de06e0a68519dfd9b50a13a80a599df153920106f7fc",
+    "path": "corpus/KIC-POL-041/r2.md"
+   }
+  ]
+ },
+ {
+  "id": "KIC-POL-042",
+  "domain": "pol",
+  "kind": "규정",
+  "title": "[규정] 정보시스템 변경 관리 규정",
+  "revisions": [
+   {
+    "rev": 1,
+    "kind": "create",
+    "note": "최초 작성",
+    "chars": 228,
+    "sha256": "cccc6cb65cb485d5dc9d79c31b8d28eb64fbac07fa817c50f8b5998b30cc4fe8",
+    "path": "corpus/KIC-POL-042/r1.md"
+   },
+   {
+    "rev": 2,
+    "kind": "value_update",
+    "note": "일반 변경 사전 제출 기한 연장",
+    "chars": 228,
+    "sha256": "d707425322bb0a7bf05ae96bd2602185ed11724684a98b34e613c50aa9cf0163",
+    "path": "corpus/KIC-POL-042/r2.md"
    }
   ]
  }

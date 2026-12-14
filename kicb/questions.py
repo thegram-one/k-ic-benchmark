@@ -10,7 +10,7 @@ from pathlib import Path
 from .corpus import ROOT
 
 CATEGORIES = ("R", "M", "K", "N", "V", "A")
-EXPECTED_COUNTS = {"R": 95, "M": 58, "K": 44, "N": 31, "V": 150, "A": 50}
+EXPECTED_COUNTS = {"R": 115, "M": 70, "K": 54, "N": 37, "V": 168, "A": 56}
 CATEGORY_NAMES = {
     "R": "단일 문서 읽기",
     "M": "다문서 종합",

@@ -299,9 +299,6 @@ def check_questions(c: Corpus, qs: list[dict], rep: Report) -> None:
         for f in gold.get("forbid_numbers", []):
             if not any(same_number(n, f) for n in extract_numbers(all_text)):
                 rep.warn(qid, f"forbid_numbers {f} never appears in corpus")
-    unref = sorted(set(c.docs) - set(referenced))
-    if unref:
-        rep.warn("coverage", f"documents never used as evidence: {unref}")
 
 
 def _leaks(q: dict, gold: dict) -> str | None:
@@ -362,6 +359,25 @@ def check_ledgers(c: Corpus, rep: Report) -> None:
                 rep.err(where, f"{mo}월 summary {stated and stated[1]} != {months[mo]} rows")
             if reports[mo] and int(reports[mo][1]) != months[mo]:
                 rep.err(where, f"{mo}월 monthly report says {reports[mo][1]}, ledger has {months[mo]} rows")
+    ledger1 = {r[1]: r for r in next(t for t in _tables(cus_doc.revisions[0].body) if t[0][0] == "번호")[1:-1]} if (cus_doc := c.docs["KIC-CUS-023"]) else {}
+    matched = 0
+    for d in c.docs.values():
+        if d.kind != "계약요약":
+            continue
+        m = re.match(r"\[계약 요약\] (\S+) ", d.title)
+        row = ledger1.get(m[1]) if m else None
+        if not row:
+            continue
+        matched += 1
+        b = d.revisions[0].body
+        plan = re.search(r"- 플랜: (\S+)", b)[1]
+        users = re.search(r"- 사용자 수: (\d+)명", b)[1] + "명"
+        fee_ = re.search(r"- 월 이용료: ([\d,]+원)", b)[1]
+        end = re.search(r"~ (\d{4}\. \d{1,2}\. \d{1,2}\.)", b)[1]
+        if (plan, users, fee_, end) != (row[2], row[3], row[4], row[5]):
+            rep.err(f"{d.id}@1", f"{m[1]} contract {(plan, users, fee_, end)} disagrees with ledger row {tuple(row[2:])}")
+    if matched < 14:
+        rep.err("KIC-CUS-023", f"only {matched} contract summaries match ledger customers")
     cus = c.docs["KIC-CUS-023"]
     for r in cus.revisions:
         where = f"KIC-CUS-023@{r.rev}"
@@ -400,6 +416,8 @@ def main() -> int:
     print(f"docs={len(c.docs)} revisions={c.total_revisions()} waves={c.waves()} questions={len(qs)}")
     print("by category:", dict(Counter(q['cat'] for q in qs)))
     print("by split:", dict(Counter(q['split'] for q in qs)))
+    cited = {d for q in qs for d, _, _ in q.get("ev", [])}
+    print(f"documents cited as evidence: {len(cited)} of {len(c.docs)} (the rest are distractors)")
     for w in rep.warnings:
         print("WARN ", w)
     for e in rep.errors:

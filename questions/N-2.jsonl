@@ -1,4 +1,4 @@
-{"id":"Q-N-011","cat":"N","q":"KIC-POL-023 문서의 제목은 무엇인가요?","gold":{"type":"abstain","decoys":[]},"ev":[],"absent":[{"text":"KIC-POL-023"}],"tags":["missing-doc"],"requires":["read"]}
+{"id":"Q-N-011","cat":"N","q":"KIC-POL-099 문서의 제목은 무엇인가요?","gold":{"type":"abstain","decoys":[]},"ev":[],"absent":[{"text":"KIC-POL-099"}],"tags":["missing-doc"],"requires":["read"]}
 {"id":"Q-N-012","cat":"N","q":"2026년 4월 플랫폼개발팀 월간 업무보고에서 4월 서비스 가용률은 얼마였나요?","gold":{"type":"abstain","decoys":["99.95%","99.81%","99.93%"]},"ev":[],"absent":[{"text":"2026년 4월 플랫폼개발팀"}],"tags":["missing-doc","near-miss"],"requires":["read"]}
 {"id":"Q-N-013","cat":"N","q":"새벽물류㈜ 계약 요약에 적힌 인천 센터의 재고 정확도 목표는 얼마인가요?","gold":{"type":"abstain","decoys":["98%","97.2%"]},"ev":[],"absent":[{"text":"정확도","doc":"KIC-CUS-010"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-014","cat":"N","q":"우리메디칼㈜ 계약 요약에 적힌 SLA 미달 시 서비스 크레딧 비율은 얼마인가요?","gold":{"type":"abstain","decoys":["5%","10%"]},"ev":[],"absent":[{"text":"크레딧","doc":"KIC-CUS-013"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
@@ -13,7 +13,7 @@
 {"id":"Q-N-023","cat":"N","q":"2026년 상반기 인사평가에서 S등급을 받은 인원은 몇 명인가요?","gold":{"type":"abstain","decoys":["10%"]},"ev":[],"absent":[{"text":"받은 인원","doc":"KIC-BIZ-022"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-024","cat":"N","q":"생성형 AI 도구 사용 지침에서 사내 승인 목록에 등재된 도구의 이름은 무엇인가요?","gold":{"type":"abstain","decoys":[]},"ev":[],"absent":[{"text":"Copilot"}],"tags":["missing-fact"],"requires":["read"]}
 {"id":"Q-N-025","cat":"N","q":"고객 지원 운영 정책에서 엔터프라이즈 고객의 전화 지원은 몇 시부터 몇 시까지 가능한가요?","gold":{"type":"abstain","decoys":["09:00~18:00"]},"ev":[],"absent":[{"text":"전화 지원 시간","doc":"KIC-CUS-022"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
-{"id":"Q-N-026","cat":"N","q":"KIC-CUS-030 문서의 월 이용료는 얼마인가요?","gold":{"type":"abstain","decoys":[]},"ev":[],"absent":[{"text":"KIC-CUS-030"}],"tags":["missing-doc"],"requires":["read"]}
+{"id":"Q-N-026","cat":"N","q":"KIC-CUS-099 문서의 월 이용료는 얼마인가요?","gold":{"type":"abstain","decoys":[]},"ev":[],"absent":[{"text":"KIC-CUS-099"}],"tags":["missing-doc"],"requires":["read"]}
 {"id":"Q-N-027","cat":"N","q":"다온플로우 v3.9.1의 배포일은 언제인가요?","gold":{"type":"abstain","decoys":["2026. 4. 2.","2026. 2. 26."]},"ev":[],"absent":[{"text":"v3.9.1"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-028","cat":"N","q":"미래정밀㈜의 정식 계약 월 이용료는 얼마인가요?","gold":{"type":"abstain","decoys":["3,600만 원"]},"ev":[],"absent":[{"text":"월 이용료","doc":"KIC-CUS-003"}],"tags":["missing-fact","near-miss"],"requires":["read"]}
 {"id":"Q-N-029","cat":"N","q":"2월 24일 경영진 회의에서 보안 엔지니어의 연봉은 얼마로 결정했나요?","gold":{"type":"abstain","decoys":["9,000만 원"]},"ev":[],"absent":[{"text":"연봉","doc":"KIC-BIZ-024"}],"tags":["missing-fact","near-miss"],"requires":["read"]}

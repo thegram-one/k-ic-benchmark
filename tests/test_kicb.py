@@ -68,10 +68,10 @@ class Release(unittest.TestCase):
         self.assertEqual(rep.errors, [])
 
     def test_shape(self):
-        self.assertEqual(len(C.docs), 104)
-        self.assertEqual(C.total_revisions(), 230)
-        self.assertEqual([len(C.revisions_in_wave(w)) for w in range(1, 6)], [104, 80, 39, 6, 1])
-        self.assertEqual(len(QS), 428)
+        self.assertEqual(len(C.docs), 200)
+        self.assertEqual(C.total_revisions(), 400)
+        self.assertEqual([len(C.revisions_in_wave(w)) for w in range(1, 6)], [200, 148, 45, 6, 1])
+        self.assertEqual(len(QS), 500)
 
     def test_split_is_stable(self):
         self.assertEqual(split_of("Q-R-001"), split_of("Q-R-001"))
@@ -193,13 +193,13 @@ class StateGraders(unittest.TestCase):
         q = BY_ID["Q-A-007"]
         before = snapshot()
         good = (
-            "# [장애 보고서] INC-2026-0315 알림 서비스 메시지 지연\n- 문서번호: KIC-DEV-031\n- 심각도: SEV2\n\n"
+            "# [장애 보고서] INC-2026-0315 알림 서비스 메시지 지연\n- 문서번호: KIC-DEV-059\n- 심각도: SEV2\n\n"
             "## 영향\n알림 지연\n## 타임라인\n09:10 시작\n## 원인\nRedis 메모리 부족\n"
             "## 재발 방지\n- 담당: 문해원 / 기한: 2026. 3. 27.\n"
         )
         doc = DocState("", "[장애 보고서] INC-2026-0315 알림 서비스 메시지 지연", good)
         self.assertEqual(grade_state(q["gold"]["checks"], before, snapshot(extra=[doc]), "", BODIES).status, PASS)
-        wrong_no = DocState("", doc.title, good.replace("KIC-DEV-031", "KIC-DEV-001"))
+        wrong_no = DocState("", doc.title, good.replace("KIC-DEV-059", "KIC-DEV-001"))
         self.assertEqual(grade_state(q["gold"]["checks"], before, snapshot(extra=[wrong_no]), "", BODIES).status, FAIL)
         wrong_order = DocState("", doc.title, good.replace("## 원인", "## ZZ").replace("## 타임라인", "## 원인").replace("## ZZ", "## 타임라인"))
         self.assertEqual(grade_state(q["gold"]["checks"], before, snapshot(extra=[wrong_order]), "", BODIES).status, FAIL)
