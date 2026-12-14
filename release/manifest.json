@@ -1,5 +1,5 @@
 {
- "release": "k-ic-bench-ko-1.0.0",
+ "release": "k-ic-bench-ko-1.0.1",
  "documents": 200,
  "revisions": 400,
  "waves": 5,
@@ -25,7 +25,7 @@
  "sha256": {
   "corpus.json": "8fc9455319ce0f9e6a27fa72d3ddd96cfa0c85d845c06033283084c983f5402a",
   "waves.json": "8ecd829b1566441c2ed5b70013e510698d8eac5e035a1470e58195d89e4ee842",
-  "questions.jsonl": "078fa63e79a8dd7289084f81e6ce8ca7730cfd1eb03640be413b545bb71978c5"
+  "questions.jsonl": "7755f7c91bca538162f326724878ca07cf0a3848e41101fc13b86a85e065aa9d"
  },
- "dataset_sha256": "8f7058b17234cc39cabbbbe395c9feba8f81d47b10325aca426dd57e85062292"
+ "dataset_sha256": "c04bd03ef45daf995490a10c2728b653a7cf08dd7054df8255a2b5f07b3c2986"
 }

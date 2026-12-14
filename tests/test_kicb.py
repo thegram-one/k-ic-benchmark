@@ -11,7 +11,7 @@ from kicb.corpus import apply_patches, load_corpus
 from kicb.graders import FAIL, PASS, UNDET, DocState, Snapshot, canon, grade_answer, grade_state, parse_envelope, reference_answer
 from kicb.normalize import extract_dates, extract_numbers, hangul_to_int, looks_like_abstention, squash
 from kicb.questions import load_questions, render_question, split_of
-from kicb.validate import validate
+from kicb.validate import Report, check_questions, validate
 
 C = load_corpus()
 QS = load_questions()
@@ -108,6 +108,28 @@ class AnswerGraders(unittest.TestCase):
         self.assertEqual(grade_answer(q, "영향 고객사는 112곳입니다.").status, PASS)
         q = BY_ID["Q-V-006"]  # gold 1
         self.assertEqual(grade_answer(q, "KIC-DEV-015 기준 2026. 3. 4.부터 2명입니다.").status, FAIL)
+
+    def test_other_quantities_in_the_evidence_are_not_stale(self):
+        # The current line reads "최대 7회 (1분, 5분, …)": its interval 5분 is not the stale count 5회.
+        q = BY_ID["Q-K-039"]
+        self.assertEqual(grade_answer(q, "최대 7회 재전송합니다(1분, 5분, 30분, 2시간, 6시간, 12시간, 24시간 간격).").status, PASS)
+        self.assertEqual(grade_answer(q, "7회입니다. 예전에는 5 회였습니다.").status, UNDET)
+        q = BY_ID["Q-M-070"]
+        self.assertEqual(grade_answer(q, "경력 3년 이상 백엔드 개발자 4명입니다.").status, PASS)
+        self.assertEqual(grade_answer(q, "4명입니다(이전 계획은 3명).").status, UNDET)
+        q = BY_ID["Q-R-008"]
+        self.assertEqual(grade_answer(q, "영향 고객사 112곳, 실패 주문 약 2,300건입니다.").status, PASS)
+
+    def test_validator_refuses_a_stale_number_the_evidence_states_otherwise(self):
+        q = copy.deepcopy(BY_ID["Q-K-039"])
+        q["gold"] = {"type": "number", "value": 7, "forbid_numbers": [5]}
+        rep = Report()
+        check_questions(C, [q], rep)
+        self.assertTrue(any("forbid_numbers 5 stands in the evidence as 5분" in e for e in rep.errors), rep.errors)
+        q = copy.deepcopy(BY_ID["Q-R-001"])  # 99.93% beside 99.81%: the same quantity, a real decoy
+        rep = Report()
+        check_questions(C, [q], rep)
+        self.assertFalse(any("stands in the evidence" in e for e in rep.errors), rep.errors)
 
     def test_envelope(self):
         ans, src = parse_envelope('생각 중...\n{"answer": "99.81%", "sources": ["KIC-BIZ-003@1"]}')

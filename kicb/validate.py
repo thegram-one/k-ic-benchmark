@@ -20,7 +20,7 @@ from datetime import date
 from pathlib import Path
 
 from .corpus import ROOT, Corpus, load_corpus, sha256
-from .graders import DOC_ID
+from .graders import DOC_ID, strip_noise
 from .normalize import extract_dates, extract_numbers, same_number, squash
 from .questions import EXPECTED_COUNTS, WAVE_RE, load_questions
 
@@ -28,6 +28,7 @@ WEEKDAYS = "월화수목금토일"
 LATEST_TAGS = {"v:latest", "v:status", "v:supersede", "v:revert"}
 _WD1 = re.compile(r"(20\d{2})\.\s*(\d{1,2})\.\s*(\d{1,2})\.\s*\((월|화|수|목|금|토|일)\)")
 _WD2 = re.compile(r"(?<![\d.])(\d{1,2})월\s*(\d{1,2})일\s*\((월|화|수|목|금|토|일)\)")
+_QUANTITY = re.compile(r"(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*([%가-힣A-Za-z]?)")
 
 _OPS = {
     ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
@@ -300,6 +301,27 @@ def check_questions(c: Corpus, qs: list[dict], rep: Report) -> None:
         for f in gold.get("forbid_numbers", []):
             if not any(same_number(n, f) for n in extract_numbers(all_text)):
                 rep.warn(qid, f"forbid_numbers {f} never appears in corpus")
+        for g in _number_golds(gold):
+            want = _units(ev_quotes, g["value"])
+            for f in g.get("forbid_numbers", []) if want else []:
+                stray = _units(ev_quotes, f) - want
+                if stray:
+                    rep.err(qid, f"forbid_numbers {f} stands in the evidence as {f}{sorted(stray)[0]}, a different quantity than the answer: "
+                            "a faithful answer quoting it is not stale; forbid the stale phrase in 'forbid' instead")
+
+
+def _number_golds(gold: dict):
+    if gold["type"] == "all":
+        for part in gold["parts"]:
+            yield from _number_golds(part)
+    elif gold["type"] == "number":
+        yield gold
+
+
+def _units(quotes: list[str], value: float) -> set[str]:
+    """The first character of the word after each place the quotes state `value`: its unit, or "" for a bare number."""
+    return {m.group(3) for q in quotes for m in _QUANTITY.finditer(strip_noise(q))
+            if same_number(float(m.group(1).replace(",", "") + (m.group(2) or "")), value)}
 
 
 def _leaks(q: dict, gold: dict) -> str | None:
