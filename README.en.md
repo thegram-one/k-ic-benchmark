@@ -34,12 +34,23 @@ Revisions are exact find-and-replace patches, so every system receives byte-iden
 
 ## How a run works
 
-1. Write waves 1–5 (`release/waves.json`) into the system in order and record the end time of each wave.
-2. Ask each question in a fresh session with only the question text (`kicb.questions.render_question` fills the as-of placeholders).
-3. Grade final answers with `kicb.graders.grade_answer` (R, M, K, N, V) and document snapshots taken before and after the task with `kicb.graders.grade_state` (A). Verdicts are `pass`, `fail` or `undetermined`.
-4. Report scores per category with system and model versions, cost, latency and the wave ledger. See [docs/RUN_PROTOCOL.md](docs/RUN_PROTOCOL.md).
+1. The runner sends waves 1–5 (`release/waves.json`) to your agent, which stores the documents in the system; the end time of each wave is recorded.
+2. Each question is asked in a fresh conversation with only the question text (`kicb.questions.render_question` fills the as-of placeholders).
+3. Final answers are graded with `kicb.graders.grade_answer` (R, M, K, N, V), and document states read from the system before and after each task with `kicb.graders.grade_state` (A). Verdicts are `pass`, `fail` or `undetermined`.
+4. `package` bundles scores per category, settings, cost, the wave ledger and the full conversation records into `submission.zip`. See [docs/RUN_PROTOCOL.md](docs/RUN_PROTOCOL.md).
 
-This repository ships the data, graders and validator. It does not ship a runner; build one for your agent and system by following the protocol.
+The structure follows DolphinBench: the runner in `harness/` iterates the data, presents questions, grades and packages; you implement only the adapter methods that connect your agent and document system ([docs/DRIVER_CONTRACT.md](docs/DRIVER_CONTRACT.md)). `snapshot()` and `restore()` (read the system back, reset it between A tasks) are additions of this repository.
+
+```bash
+python3 -m harness.runner init                          # creates my_harness.py and run.json
+# implement the TODO methods in my_harness.py
+python3 -m harness.runner prepare
+python3 -m harness.runner ingest --confirm-paid-calls   # 400 writes in 5 waves
+python3 -m harness.runner evaluate --confirm-paid-calls # 444 questions and 56 A tasks
+python3 -m harness.runner package                       # tmp/my-agent/submission.zip
+```
+
+`examples/offline_adapter.py` runs the whole pipeline with no model, which only shows that the pipeline works.
 
 ## Quick start
 
