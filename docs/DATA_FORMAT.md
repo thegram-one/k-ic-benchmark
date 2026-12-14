@@ -68,7 +68,7 @@ release/
 
 | `type` | 필드 | 채점 |
 |---|---|---|
-| `number` | `value`, `forbid_numbers[]`, `hangul`, `keep_noise` | 답변에서 문서번호·날짜·시각 등을 뺀 뒤 숫자를 뽑아 `value`와 비교. 단위·한글 수사·쉼표를 정규화 |
+| `number` | `value`, `forbid_numbers[]`, `forbid[]`, `hangul`, `keep_noise` | 답변에서 문서번호·날짜·시각 등을 뺀 뒤 숫자를 뽑아 `value`와 비교. 단위·한글 수사·쉼표를 정규화. `forbid`는 단위를 붙인 옛 값(`5회`)이고, 근거에 같은 수가 다른 단위로 있을 때 `forbid_numbers` 대신 씀 |
 | `date` | `value`(YYYY-MM-DD), `forbid_dates[]` | 답변의 날짜 표기를 정규화해 비교 |
 | `text` | `value`, `aliases[]`, `forbid[]` | 공백·구두점을 뺀 포함 검사 |
 | `set` | `values[]`, `forbid[]` | 모든 값이 답변에 있어야 함 |

@@ -108,6 +108,7 @@ def _grade(gold: dict, ans: str, cat: str) -> Verdict:
         nums = _numbers(ans, gold, cat)
         hit = _has(nums, gold["value"])
         bad = [f for f in gold.get("forbid_numbers", []) if _has(nums, f)]
+        bad += [f for f in gold.get("forbid", []) if squash(f) in s]
         if hit and bad:
             return Verdict(UNDET, f"gold and stale value {bad} both present")
         if hit:
