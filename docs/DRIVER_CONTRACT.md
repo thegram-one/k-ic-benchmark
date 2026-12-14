@@ -120,3 +120,20 @@ python3 -m harness.runner package                        # <output>/submission.z
 `package`는 저장된 증거만 읽고 모델을 호출하지 않으며, 만든 뒤 릴리스와 대조해 다시 검증하고, 기존 ZIP을 덮어쓰지 않습니다. 결과 공유 방법은 [실행 규약](RUN_PROTOCOL.md#6-결과-보고)을 보세요.
 
 모델, 시스템, 코드, 설정을 바꿀 때는 새 `output` 디렉터리를 쓰세요. 같은 디렉터리에서 입력이 바뀌면 러너가 거부합니다.
+
+## 6. 예: MCP 도구만 가진 에이전트 (omp)
+
+[`examples/omp_adapter.py`](../examples/omp_adapter.py)는 대화마다 헤드리스 `omp`를 새로 띄워 한 MCP 서버의 도구만 주는 어댑터입니다. 응답별 `usage`와 비용이 `--mode json` 출력에서 그대로 들어와서 기록 형식을 채울 수 있습니다.
+
+- 내장 도구(bash, read, write, 웹 검색)는 `--tools`에 MCP 도구 이름만 넣어 끕니다. 질문(`questions`)에는 `read_tools`만, 주입과 과업에는 `write_tools`도 줍니다.
+- 시스템마다 바뀌는 것은 `server`(`--only-mcp`), 도구 이름 두 목록, `location`(전용 폴더·페이지·슬러그 접두사를 설명하는 문장)뿐입니다. 모델, 사고 수준, 시스템 프롬프트 틀, 비용·시간 상한은 모든 시스템에 같게 둡니다.
+- 에이전트가 파일을 보지 못하도록 빈 디렉터리에서 실행하고, `omp`의 대화 압축을 꺼서 기록이 덧붙이기만 하게 합니다.
+- `freeze`, `verify_checkpoint`, `restore`, `snapshot`은 시스템을 어떻게 읽을 수 있는지에 달려 있습니다. 기본 구현은 기다리기만 하고 `snapshot`·`restore`는 `NotImplementedError`입니다. 읽을 수 있는 시스템이면 클래스를 상속해 `checkpoint_identity`, `restore`, `snapshot`을 구현하세요.
+
+전체 실행 전에 비용과 지연을 보려면 작은 릴리스를 만들어 `run.json`의 `release`에 지정합니다.
+
+```bash
+python3 -m kicb mini --docs 12 --per-cat 8 --out tmp/mini   # 문서 12개, 질문 약 34개, 자체 dataset_sha256
+```
+
+작은 릴리스의 점수는 전체 릴리스와 비교할 수 없습니다. 연결과 비용·지연을 확인하는 용도입니다.
