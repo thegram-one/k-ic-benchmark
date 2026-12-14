@@ -448,6 +448,20 @@ def check_extensions(c: Corpus, rep: Report, root: Path = ROOT) -> None:
         dup = sorted({h for h in heads if heads.count(h) > 1})
         if dup:
             rep.err(doc_id, f"duplicate headings after extension: {dup}")
+    revs = _load_revisions(root)
+    tok = re.compile(r"[A-Za-z_][A-Za-z0-9_.\-]{3,}|\d{4}\. ?\d{1,2}\. ?\d{1,2}\.|\d[\d,]{3,}")
+    for doc_id, text in exts.items():
+        have = set(tok.findall(c.docs[doc_id].core))
+        for it in revs.get(doc_id, []):
+            for p in it["patches"]:
+                fresh = set(tok.findall(p["replace"])) - set(tok.findall(p["find"])) - have
+                gone = set(tok.findall(p["find"])) - set(tok.findall(p["replace"]))
+                for t in sorted(fresh):
+                    if not t.startswith("KIC-") and re.search(rf"(?<![\w-]){re.escape(t)}(?![\w-])", text):
+                        rep.err(doc_id, f"extension mentions {t!r}, which only revision {it['rev']} introduces")
+                for t in sorted(gone):
+                    if not t.startswith("KIC-") and re.search(rf"(?<![\w-]){re.escape(t)}(?![\w-])", text):
+                        rep.err(doc_id, f"extension repeats {t!r}, which revision {it['rev']} rewrites")
     check_diversity(exts, rep)
     for doc_id, text in exts.items():
         for bad in _particle_slips(text):
@@ -478,23 +492,29 @@ def _has_batchim(ch: str) -> bool:
 
 _PARTICLE = re.compile(r"([가-힣])(가|를|와|을|은)(?=[\s,.)\]]|$)")
 _GA_NOUNS = ("증가", "평가", "정가", "상가", "병가", "공가", "특가", "성가", "영가", "장가", "방가", "감가", "가가", "참가", "출가", "염가", "입가")
+_EUN_OK = ("나은", "모은", "보은", "고은")  # 더 나은, 모은 돈: verb forms, not particles
+_FIX = {"가": "이", "를": "을", "와": "과", "을": "를", "은": "는"}
+
+
+def _particle_bad(text: str, m: re.Match) -> bool:
+    prev, p = m.group(1), m.group(2)
+    jong = (ord(prev) - 0xAC00) % 28
+    word = re.split(r"\s", text[max(0, m.start() - 12) : m.end()])[-1]
+    return (
+        (p == "가" and jong not in (0, 4, 8) and not word.endswith(_GA_NOUNS))  # 인가·할가 end in ㄴ/ㄹ
+        or (p in ("를", "와") and jong != 0)
+        or (p in ("을", "은") and jong == 0 and not word.endswith(_EUN_OK))
+    )
 
 
 def _particle_slips(text: str) -> list[str]:
     """Obvious 받침 disagreement: 담당가, 반응를, 담당와, 서비스을, 서비스은. Verb endings are not touched."""
-    out = []
-    for m in _PARTICLE.finditer(text):
-        prev, p = m.group(1), m.group(2)
-        jong = (ord(prev) - 0xAC00) % 28
-        word = re.split(r"\s", text[max(0, m.start() - 12) : m.end()])[-1]
-        bad = (
-            (p == "가" and jong not in (0, 4, 8) and not word.endswith(_GA_NOUNS))  # 인가·할가 end in ㄴ/ㄹ
-            or (p in ("를", "와") and jong != 0)
-            or (p in ("을", "은") and jong == 0)
-        )
-        if bad:
-            out.append(text[max(0, m.start() - 6) : m.end()])
-    return out
+    return [text[max(0, m.start() - 6) : m.end()] for m in _PARTICLE.finditer(text) if _particle_bad(text, m)]
+
+
+def fix_particles(text: str) -> str:
+    """Rewrite the particles `_particle_slips` reports (담당가 → 담당이, 반응를 → 반응을)."""
+    return _PARTICLE.sub(lambda m: m.group(1) + (_FIX[m.group(2)] if _particle_bad(text, m) else m.group(2)), text)
 
 
 def check_patches_fresh(c: Corpus, rep: Report, root: Path = ROOT) -> None:

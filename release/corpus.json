@@ -9,16 +9,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 530,
-    "sha256": "f5efcf0f47ffe64f9969c2b8490b1752373826a7936b407ca52c781ee4ec2d13",
+    "chars": 4932,
+    "sha256": "65c6cec1190dff80792262812e67dbcc65e09993bfe7e6a1f077658b4bd40777",
     "path": "corpus/KIC-BIZ-001/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "구매 수량을 12대에서 15대로 늘리고 납기를 연장함",
-    "chars": 531,
-    "sha256": "793546e5a2a9baecb5e6bbd83e2eee6e2aed3dc45a49f502b8112588b86cefc2",
+    "chars": 4933,
+    "sha256": "e4ffbfb0380386e8c3e970c685d22170d345429200b07fd0edea797a9462fabd",
     "path": "corpus/KIC-BIZ-001/r2.md"
    }
   ]
@@ -33,16 +33,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 486,
-    "sha256": "730ee9174e73eb2480f145decec5b7aa706aaf4801cc73e499bfa30d86a80d3b",
+    "chars": 4016,
+    "sha256": "d613ef46bc8b38e4d51855f528591ce3516e3d0092cded4579ecb587f2dd9670",
     "path": "corpus/KIC-BIZ-002/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "오픈API v3 설계안 확정 기한 연기 및 담당자 변경",
-    "chars": 488,
-    "sha256": "d4cc284886c2d834362b697d75d370e867bf3d4f13d884b419c3ba5954f7c2b1",
+    "chars": 4018,
+    "sha256": "65bbe096ee09662b95b2cef5eea1f3923fc04e68d5f77050e2e3f8c0fccf7daf",
     "path": "corpus/KIC-BIZ-002/r2.md"
    }
   ]
@@ -57,8 +57,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 520,
-    "sha256": "4ef76e4743f496a9cb425906dd967d2fa5d500d3ed8a674526ad2ab2393c08cc",
+    "chars": 4618,
+    "sha256": "1391a609962d4079e43e2b38e7d76482d51c7dff3208f87670b33aebb8cc1078",
     "path": "corpus/KIC-BIZ-003/r1.md"
    }
   ]
@@ -73,32 +73,32 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 412,
-    "sha256": "16005184ab899064055954d5fc9bff8cd14fcd593db592a943f438f313d8a907",
+    "chars": 4970,
+    "sha256": "f2b46cabd1afb12b45d395def9b39fcf8ea14a6887ce813d0ee92f26a4e40119",
     "path": "corpus/KIC-BIZ-004/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "베타 배포와 정식 출시 일정 연기",
-    "chars": 412,
-    "sha256": "f2dc843819c0477c9a454a7d869a32d2c4713b83220772a6fcf4fe053a5b7ceb",
+    "chars": 4970,
+    "sha256": "7a80b705af0ca66bd9b0ac1abcf4d358e7d6bd136ed80cb913ce6a1bcdfa46c2",
     "path": "corpus/KIC-BIZ-004/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "예산 증액 및 백엔드 인력 1명 추가",
-    "chars": 412,
-    "sha256": "66b7aa899ce8ba4a4fead133e97da8141b160ba8a168341610856f19d38e7d3d",
+    "chars": 4970,
+    "sha256": "c14e2c712efa517f2b7c3e52f082ed20781ca78e48a416ad8e284923a9e7059c",
     "path": "corpus/KIC-BIZ-004/r3.md"
    },
    {
     "rev": 4,
     "kind": "clause_remove",
     "note": "다국어 지원을 범위에서 제외",
-    "chars": 402,
-    "sha256": "d357a6205b0e2243c0d670d71f2016373efc2634ddcac14725c8b1b62d71210b",
+    "chars": 4960,
+    "sha256": "bd70b189b3cc92b18e355a18e1e74d999fdc9f3d65469349d0b3b76ad32ae3a5",
     "path": "corpus/KIC-BIZ-004/r4.md"
    }
   ]
@@ -113,24 +113,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 423,
-    "sha256": "0b8751ab2c5dd726756237daad145ce567583ebd18359cdf1b3ac94375ff4f93",
+    "chars": 4736,
+    "sha256": "6bf99a4e287b7b815b2edf041d01e0ec630642a5dc76bb99b27d29ab0711c153",
     "path": "corpus/KIC-BIZ-005/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "영업팀 운영비 증액(웨비나·캠페인) 반영",
-    "chars": 423,
-    "sha256": "c9de118a78ef0e3183ae7540a09cff2d6e22364c18ff47f665eb89bcc24ac7d5",
+    "chars": 4736,
+    "sha256": "d013fb929a9591270ea6964526f8b8f6b263c2323b001b29cd0ed08a912d6cdf",
     "path": "corpus/KIC-BIZ-005/r2.md"
    },
    {
     "rev": 3,
     "kind": "revert",
     "note": "캠페인 계획 변경으로 영업팀 운영비 증액분 환수",
-    "chars": 461,
-    "sha256": "8bb73b14c4c468d7996d4f84e8d9857192395bd148af785690cb7cf788900ea9",
+    "chars": 4774,
+    "sha256": "7e2ef979b90d83f5112fbc9b803f3ee6949d9be460db017d92fe7642b7495410",
     "path": "corpus/KIC-BIZ-005/r3.md"
    }
   ]
@@ -145,16 +145,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 474,
-    "sha256": "4bb121cff085c5c77907b3de2d545742f4c29231e3815621a5b1922c03ecd2a7",
+    "chars": 4630,
+    "sha256": "fdda63b307bc6677d6ebcaad4b4620e9a3607c976e0250d1dc519bc3ea7c65ba",
     "path": "corpus/KIC-BIZ-006/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "백엔드 채용 인원 확대, 프론트엔드 입사 목표일 조정, 추천 보상금 상향",
-    "chars": 474,
-    "sha256": "8e5cdb34b6eebcc44a4f761975e0d4613f46301f319038f3043f7314c194d9f4",
+    "chars": 4630,
+    "sha256": "a350e60f290a240d5ad25c53fff2958fb429e723684614beeb439ad2511262cf",
     "path": "corpus/KIC-BIZ-006/r2.md"
    }
   ]
@@ -169,8 +169,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 560,
-    "sha256": "42b3ba05528f2d8693dbc2b001ecb4553cd62553d1352c569cabf0f63e1e483b",
+    "chars": 4847,
+    "sha256": "a0cc3ba364777be21f2358a5c477fd6d53fdb8fadb360f73335370394b02a735",
     "path": "corpus/KIC-BIZ-007/r1.md"
    }
   ]
@@ -185,8 +185,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 459,
-    "sha256": "7f93b22b887d39bd47523294c0d3983f76f403d1acdc3b593f1db6d29725367e",
+    "chars": 4531,
+    "sha256": "9b355edadfb986df130f1d2224e78b3be04e15dca9c896f90dd0874f529c13f9",
     "path": "corpus/KIC-BIZ-008/r1.md"
    }
   ]
@@ -201,24 +201,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 350,
-    "sha256": "d8e4a41f2f14f9a6403905fb96dbef0f2ec18690c5b3fa9813583e851b68a151",
+    "chars": 4798,
+    "sha256": "9305ae5a947d2be5053afd77132ef18f5d585ddf12e1b3c26d31df6a8937cf48",
     "path": "corpus/KIC-BIZ-009/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "신규 계약 및 MRR 목표를 하향 조정",
-    "chars": 357,
-    "sha256": "4ef28e6e2b1ccf6c4f017ea1d30bc62648260bf2ce146cad05373ac2bfec959e",
+    "chars": 4805,
+    "sha256": "5154421ef2fa7a10c2bf4a5a465297b728d2cec54d703f1e475f5d23c47306d2",
     "path": "corpus/KIC-BIZ-009/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "분기 종료 결과 추가",
-    "chars": 503,
-    "sha256": "ed0eee738b6de9792287135584729a1255f6ee1695675ec2c64d8580b921782b",
+    "chars": 4951,
+    "sha256": "e57d5551b386113c70e581ec3bb82590999a4e766edc1af438c79dbe6f5e66fb",
     "path": "corpus/KIC-BIZ-009/r3.md"
    }
   ]
@@ -233,16 +233,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 289,
-    "sha256": "f4babb7cc86ee3eb2768d6a595efba8d0fde19d36018ef52f5e38b0c877bfcff",
+    "chars": 4563,
+    "sha256": "56cb95e8e584723208cfac76dad6150a062ddf1f3e15b3a3d8da3752d8b1c5b8",
     "path": "corpus/KIC-BIZ-010/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(뉴스래터 → 뉴스레터)",
-    "chars": 289,
-    "sha256": "60bd819b5e74e8fdd436c1d97a6b4c8b497c7ef75564ca61dce012301a499005",
+    "chars": 4563,
+    "sha256": "e1ca4bac99389072607b24bb1edc5ec04b2d592b2bcbcdf3b3a4d92db7ecd5fe",
     "path": "corpus/KIC-BIZ-010/r2.md"
    }
   ]
@@ -257,16 +257,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 404,
-    "sha256": "6a026cbee26aa59199311c8884c42a2bbefcff445dabb13fb1f1017c0c1521e4",
+    "chars": 4797,
+    "sha256": "4f2a92c21eec2a8501cd06922d81ec390a66c94c5d41d694a3b1f8c880fdef2e",
     "path": "corpus/KIC-BIZ-011/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "이전 예정일 1주 연기 및 인테리어 비용 증액",
-    "chars": 404,
-    "sha256": "292275427afba64af74d1c2b962ecdfc825688556990d44046d48a52f827fc6c",
+    "chars": 4797,
+    "sha256": "4dfcdf61d55ed8fcd5afbc807bc501cdbc7bda2bee9859fff5bb99df86a31785",
     "path": "corpus/KIC-BIZ-011/r2.md"
    }
   ]
@@ -281,8 +281,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 387,
-    "sha256": "b35e00df3f16ac0c718c401357fcfa17bf1512082b035c19453f4e6f00a05834",
+    "chars": 4859,
+    "sha256": "86b9b2bdcb431590bd6dc638f72dd08fd941e6cb9a116b29e0ec1a24d9152a9a",
     "path": "corpus/KIC-BIZ-012/r1.md"
    }
   ]
@@ -297,8 +297,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 487,
-    "sha256": "f129eaba0e2e742c3f0fcc10f6cfa59c86e3776dcef7d13fdca5e35193215551",
+    "chars": 3871,
+    "sha256": "ad4b11bbebe0c4f79d121341acbc5ada1017b0cf9fbe2ce13a5471d55e1b2ff3",
     "path": "corpus/KIC-BIZ-013/r1.md"
    }
   ]
@@ -313,16 +313,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 275,
-    "sha256": "c4372d6008183dc2e9a1edc0ca8fd59172e8f3ec7c5784100f19c5978675c1b3",
+    "chars": 4461,
+    "sha256": "59bd26005ebec06d3fcfce3393670d34ef4fe2d1d317dfe5c217aca6037ebae4",
     "path": "corpus/KIC-BIZ-014/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "계획서 제출 기한과 2차 지정 통보일 조정",
-    "chars": 274,
-    "sha256": "e009739fc554433cc03cce4e51f6b76829cff663cabe8c32caf62dfe967dfe25",
+    "chars": 4460,
+    "sha256": "b5c6b4c8484a93065ab1db85efde6cb0309ce3fbee1ff64a52a7656b454dab7f",
     "path": "corpus/KIC-BIZ-014/r2.md"
    }
   ]
@@ -337,8 +337,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 559,
-    "sha256": "a43a88c666db65566733a10f9065e1375fc6c5d08f88c87733544f2d8c872789",
+    "chars": 3883,
+    "sha256": "a41c447274a0672def8a7098fd245cf7ecae58be6cb861833aee4bfe15427015",
     "path": "corpus/KIC-BIZ-015/r1.md"
    }
   ]
@@ -353,16 +353,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 593,
-    "sha256": "2f9a5f532fe75c6691274f3f08a435eab48cc4e5340b92105289ee3f028f9636",
+    "chars": 3951,
+    "sha256": "22c4f21d420c442a2b12240fbd16537f0713f54dd585161b0e88e2349d0bfc98",
     "path": "corpus/KIC-BIZ-016/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "릴리스 연기에 맞춰 코드 프리즈 일정을 정정함",
-    "chars": 612,
-    "sha256": "d018dfb1051e2312a67b10515aee6072746e89466c807ed4d3a11bd06ee92d1c",
+    "chars": 3970,
+    "sha256": "ac8fa9d56189b563d3d32741ebd8e2d5e8574780d0656af432dd2f39b76aa94d",
     "path": "corpus/KIC-BIZ-016/r2.md"
    }
   ]
@@ -377,8 +377,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 497,
-    "sha256": "474e08797a3c6cbea1e5b8c90e7aa6d0343ee9c89ad547b7d04cda78c51ba856",
+    "chars": 4107,
+    "sha256": "86e31e4d1bdfd2b2a6f5ae2d61ead3b600d73c0547d47ee404bf6654d8a47beb",
     "path": "corpus/KIC-BIZ-017/r1.md"
    }
   ]
@@ -393,16 +393,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 603,
-    "sha256": "4da6de6177779e8ced790ba1f28baf83f2ff65e503afca6e784a3cedde604525",
+    "chars": 4176,
+    "sha256": "79cd53fcabc3bfe2f205f5fa0d2c9e87128ddb16a434f7cad6c52f1bc1b5c78d",
     "path": "corpus/KIC-BIZ-018/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "3월 31일 배포분을 반영해 배포 횟수를 정정함",
-    "chars": 618,
-    "sha256": "72fe1fa4c7361e513514d7f13d81fb1a9fba47b3bd69e21ea90fb7378430fd18",
+    "chars": 4191,
+    "sha256": "12a12fe1a1c8c0959f5911ad434730bb681316d59f50494de2848a192aa63357",
     "path": "corpus/KIC-BIZ-018/r2.md"
    }
   ]
@@ -417,8 +417,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 488,
-    "sha256": "88dbe3ddc82a45492cce0a0c40e78b37495d3e3ebb12879f82a59a27b198ffc8",
+    "chars": 4115,
+    "sha256": "2f9a3ea9adf2522f16f2fb944759f6e359fff2dadd63e91bf1ff2ea661c0bf39",
     "path": "corpus/KIC-BIZ-019/r1.md"
    }
   ]
@@ -433,24 +433,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 435,
-    "sha256": "36120a500b603a3d8e25950ae7eba2c54e5cf7c55bd7af91d4adb3c91a021217",
+    "chars": 4091,
+    "sha256": "1d6410dd7db91e25182ad5f517f875ef6d0739ab909d3b9fa794a27e7b59d2f6",
     "path": "corpus/KIC-BIZ-020/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "부스 면적을 확대하고 예산을 증액함",
-    "chars": 444,
-    "sha256": "68451ab8b28629fa92ceb81ccb8824aefd07a326fadea8fc2754592a0e86a6d2",
+    "chars": 4100,
+    "sha256": "0c5d92f7cc1143ecc0e5755255c16bc7191f0b8b4908958176c20f5a0073b067",
     "path": "corpus/KIC-BIZ-020/r2.md"
    },
    {
     "rev": 3,
     "kind": "revert",
     "note": "부스 면적 확대안을 철회하고 홍보물 비용만 증액함",
-    "chars": 435,
-    "sha256": "61f1cd72410c5cfbbd331b3712e552f4dfd340aca919b4fbe409acc98bf4a54f",
+    "chars": 4091,
+    "sha256": "23a38cf2ab6a6137fb429a5c00005005fa1fefc7f22d3b6ea0cd8e888009805c",
     "path": "corpus/KIC-BIZ-020/r3.md"
    }
   ]
@@ -465,24 +465,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 492,
-    "sha256": "0576b53bebf570804111af7fd9611be6fb70b6cc96661a84d7a688454fdbc02e",
+    "chars": 4098,
+    "sha256": "dd60828351a2cafc958fe89465e34b3a96df77019b4972385d3f22c6cac512dc",
     "path": "corpus/KIC-BIZ-021/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "CTO 승인 반영",
-    "chars": 527,
-    "sha256": "87a615f4ee227abd5c7b8e794e91063e6112ffd23efd9b006530f083c3bc17da",
+    "chars": 4133,
+    "sha256": "fba2638996b5d58bd4ae2756ef7f367fefba6fd0c11471bdcbecf71a2313d4e7",
     "path": "corpus/KIC-BIZ-021/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "구매 처리 지연으로 약정 시작일을 늦춤",
-    "chars": 528,
-    "sha256": "dbd4b5c0a917d83fbf262b6fa833eb15d7741c6ca645583116354b577d2239a9",
+    "chars": 4134,
+    "sha256": "cc641c9643b366169eb31982acdada59b2729297e9cccf55816a2ef94f307da2",
     "path": "corpus/KIC-BIZ-021/r3.md"
    }
   ]
@@ -497,24 +497,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 462,
-    "sha256": "5c2a3a1de2f6affa6fd0e905b6fa6a06e6229d48ea3db452d3b6be37daf022c9",
+    "chars": 4125,
+    "sha256": "52fd680509a96546e99196d0604a98fa78bffbb012622b2c2dedc0f0cf48938d",
     "path": "corpus/KIC-BIZ-022/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "보정 회의와 평정 통보 일정을 늦춤",
-    "chars": 461,
-    "sha256": "3270dd42df226b41b69bc8b6e00f54d35aff1982d114a0b109e16c442e31d741",
+    "chars": 4124,
+    "sha256": "88d36e9b9c2c9117658b7b84932e41076df431fca6bb96a7bebcd5bfc1b432d7",
     "path": "corpus/KIC-BIZ-022/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "등급 분포 가이드를 조정함",
-    "chars": 460,
-    "sha256": "5336993f3d1cda4ce2b2016664cbb6eeb9afc7899e9c28dc6c9cebc378264acf",
+    "chars": 4123,
+    "sha256": "f17c0e1401630d47bbade31b95ff591cd747b9885f510cf12614bb94d12c8568",
     "path": "corpus/KIC-BIZ-022/r3.md"
    }
   ]
@@ -529,16 +529,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 499,
-    "sha256": "4a82776cc0ffd661be0d03d1a5562a416c247c54f269785d39a4e52be8833aa9",
+    "chars": 4070,
+    "sha256": "f22a33df762f67b0357a59d4242bb453cbfcd01e800f7a99cccec2d2db714b59",
     "path": "corpus/KIC-BIZ-023/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "프론트엔드 개발자 입사일 변경을 반영함",
-    "chars": 520,
-    "sha256": "57c878df84c6dec1e9f16423d900c2584e2d105f5c67f5038a184fd472aad73e",
+    "chars": 4091,
+    "sha256": "8c27c89a104a0e2a21ad4555c6c78d45ab013323f3383314e3a8542d90fc49dc",
     "path": "corpus/KIC-BIZ-023/r2.md"
    }
   ]
@@ -553,16 +553,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 522,
-    "sha256": "33796bf8bb3f5fea6ccc2b2d9e945093285bd995c7035df65aea6d9b31b2ea81",
+    "chars": 3869,
+    "sha256": "5d98639650f5d1998f8be719c43be8a4d1bb84015f8e021d2a50f4a4285c9600",
     "path": "corpus/KIC-BIZ-024/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "서면 결의에 따라 사무실 이전 비용 상한을 증액함",
-    "chars": 560,
-    "sha256": "4157fe4b21046ae3ed4f2aa3ba7abe3469abf1f6ec5ccb0aa2c8df15b0e6982e",
+    "chars": 3907,
+    "sha256": "808873af02ad0afbd6bb7f3506450fdc1d28f787045fc30586c5786a97806db0",
     "path": "corpus/KIC-BIZ-024/r2.md"
    }
   ]
@@ -577,16 +577,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 419,
-    "sha256": "89521cfa218eda7d7ca1bd9d159a0599d6abdb7a2b5b65a2e7c26c4265f7071a",
+    "chars": 4144,
+    "sha256": "79c1c8d7c4bc03284862aee3143061173fecda07e423c1b35ab9635f0af9ca7c",
     "path": "corpus/KIC-BIZ-025/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "마감 후 접수된 응답 7건을 반영해 결과를 정정함",
-    "chars": 435,
-    "sha256": "44dccefc07e6cfc830312d797dbf6042ce80c879c09866a49ec926c114c2fe4d",
+    "chars": 4160,
+    "sha256": "b1c5322799ac782fcab28c40d0ea94add63221439edb63c1d60c474999b40487",
     "path": "corpus/KIC-BIZ-025/r2.md"
    }
   ]
@@ -601,32 +601,32 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 383,
-    "sha256": "792e16e73b365dcd1b4200eb95e0a2ea0babb892d22a29d435032c7fa0c74ebb",
+    "chars": 4156,
+    "sha256": "af3a7979647133b49e93042d95554e7cd250dfaccabeb3e2162097115a7af259",
     "path": "corpus/KIC-BIZ-026/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "컨설팅 착수일과 심사 신청일을 늦춤",
-    "chars": 382,
-    "sha256": "ca3924af9a4b7c4dda1cf2fe7fd0c9994496aef5067d09baaf43727e70d4aceb",
+    "chars": 4155,
+    "sha256": "c0414efb637020a47c8aea4ae697e80cf606770df631f1479626d7d7817c4234",
     "path": "corpus/KIC-BIZ-026/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "컨설팅 비용을 증액함",
-    "chars": 382,
-    "sha256": "8a045f1b6267ce2f3c302366db0930bebff14a26840ce067b4e72b290b8e2546",
+    "chars": 4155,
+    "sha256": "8467b51279dce6d83254dba530032cef58c46459872d0df2d3324e29b2527423",
     "path": "corpus/KIC-BIZ-026/r3.md"
    },
    {
     "rev": 4,
     "kind": "status_change",
     "note": "컨설팅 착수에 따라 상태를 진행 중으로 변경함",
-    "chars": 403,
-    "sha256": "6481aad206df5d6b2060ce820b5592e08c4c387d95703fe31f5b6705cd31ded6",
+    "chars": 4176,
+    "sha256": "c7c16a676d6b1cca23298396f896b1cf330f49df79a2e8932a2431950392a52e",
     "path": "corpus/KIC-BIZ-026/r4.md"
    }
   ]
@@ -641,8 +641,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 475,
-    "sha256": "aaf14281884a1ee5dab329e7c75e3ca739ea81e526a538fd59de5ab87146a77e",
+    "chars": 4152,
+    "sha256": "83e41652ef845f316c3a473f0b017cfcb917597d856bcd6dcc9fd8532d43ff88",
     "path": "corpus/KIC-BIZ-027/r1.md"
    }
   ]
@@ -657,24 +657,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 288,
-    "sha256": "602d5d4723ddf04f6a465b825b25fd1e41e1f5b0a0918c8675df9d968547ee6e",
+    "chars": 4234,
+    "sha256": "dcde046b4f66fa52d173cf77f199a4ce6ba23c81c7c2754be228c2ce73596a4a",
     "path": "corpus/KIC-BIZ-028/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "행사 일시·장소와 회신 기한을 변경함",
-    "chars": 288,
-    "sha256": "2b1248a0d062e8354855f2f72ea5b0bcf6d85b6aaf9b794e5a383455dba069c5",
+    "chars": 4234,
+    "sha256": "d61a59ab7c8b912d7e76522eaddce044e8e689aaa9f70b637365ac2d4161738d",
     "path": "corpus/KIC-BIZ-028/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "집결 시각을 앞당기고 1인당 비용을 증액함",
-    "chars": 288,
-    "sha256": "c8c93f180aabf060f89f9d9ace473f0c69ecacdb2009b918e31f34735096a618",
+    "chars": 4234,
+    "sha256": "61b77999694645bb20c43f8aed53410269c5f0d4637d6592ae8129bbe1aab58a",
     "path": "corpus/KIC-BIZ-028/r3.md"
    }
   ]
@@ -689,24 +689,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 1062,
-    "sha256": "8c935ddaede919192cc7985c1222bbba0bb4b611aec766a08ecf2fc71539556f",
+    "chars": 5802,
+    "sha256": "57e58394ec6f760c0e07c1f6979d41d527499abcac52766533876cb2b9136b60",
     "path": "corpus/KIC-BIZ-029/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "상반기 채용 인원과 2분기 매출 목표를 조정함",
-    "chars": 1062,
-    "sha256": "a4df7a698503e55f7036f35df457ae5b676559ab22aab86d6c6cc469b6cc7e46",
+    "chars": 5802,
+    "sha256": "405dea9340bd4915edeb5827c621ea44e369b91a80bd3c9b158a1b1e78e3f674",
     "path": "corpus/KIC-BIZ-029/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "2분기 신규 고객 목표와 연말 MRR 목표를 하향함",
-    "chars": 1054,
-    "sha256": "ef9e8cfbf09feb406393daab279ea53454b9a3e085507ec76383483ff09308e3",
+    "chars": 5794,
+    "sha256": "0eee6049785e0c56fe8c3cc66e3fe225ccf21b3867c394e677e0d358fd34ac7c",
     "path": "corpus/KIC-BIZ-029/r3.md"
    }
   ]
@@ -721,8 +721,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 498,
-    "sha256": "0e3b36af417da5250d6b3d9f2a0924d0f1a097e2d12b025d8d79bee3065d788e",
+    "chars": 3880,
+    "sha256": "c084329c18d0c0145f1e30de69d8d9a240a6e38f7ae90e3fa699bf0fcbe2cbcf",
     "path": "corpus/KIC-BIZ-030/r1.md"
    }
   ]
@@ -737,16 +737,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 523,
-    "sha256": "1114da552b3acdf610f72d299bd92ab02249f16fe21eb96657e59ba4d07b4a99",
+    "chars": 3956,
+    "sha256": "323976b6de861765473626cd79a26f52c077d3e557bb17407dff5187fde87850",
     "path": "corpus/KIC-BIZ-031/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "액션 아이템 기한 연장",
-    "chars": 523,
-    "sha256": "bf4737eaded9904660459683237a88efc9641e6ce96bdfc02d654265e7f5389e",
+    "chars": 3956,
+    "sha256": "0baa39cc0cc160baffac3d6ed391fdba9326a5d4c3cb166cb80612b060543c94",
     "path": "corpus/KIC-BIZ-031/r2.md"
    }
   ]
@@ -761,8 +761,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 510,
-    "sha256": "151c6bb783e7472ee3aaa10ff423cc1a57576f18e28031b28a8ecbfa865b1941",
+    "chars": 3954,
+    "sha256": "5726a7aaab87bbe16a69c215bdf0263792897eb787d5de3f49797e557481e7ce",
     "path": "corpus/KIC-BIZ-032/r1.md"
    }
   ]
@@ -777,16 +777,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 488,
-    "sha256": "a9988af0ab9c7d3e43880e8ab071c6a377c54f4b2cf129508914bcb584e87a39",
+    "chars": 3882,
+    "sha256": "51f9981a6d062524e5106d6d92959397f6a079ae5f0140936e0f76964aa8f5ab",
     "path": "corpus/KIC-BIZ-033/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "완료 스토리 포인트 정정",
-    "chars": 488,
-    "sha256": "4aaf98f8fc600f658f9d195a92e4fce8ecfaae8a35b92275f86ea77145a0446e",
+    "chars": 3882,
+    "sha256": "f7b8ab515a23172987574cde1f78396e679921e540058f5f2a2d45863d6e240a",
     "path": "corpus/KIC-BIZ-033/r2.md"
    }
   ]
@@ -801,8 +801,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 506,
-    "sha256": "f767fc2fa16ee5e2d0c857aaa02310e7004712c88e9a09ba0c9165d6838247b5",
+    "chars": 3903,
+    "sha256": "50365bfb2a5bd1b4c19fd95462d5792c3ef7dddb98a9e991d7b89b2cfdc87e17",
     "path": "corpus/KIC-BIZ-034/r1.md"
    }
   ]
@@ -817,16 +817,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 533,
-    "sha256": "f0b0091fbd668f04dbd7a3f59204e30828cb8ca3a1ce9c1f4086d7535197f58c",
+    "chars": 3866,
+    "sha256": "cbb8f2433f2dc9f0bfb1579909787a30e81be100e4da63afc1102442374f0ac4",
     "path": "corpus/KIC-BIZ-035/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "액션 아이템 담당자 변경",
-    "chars": 533,
-    "sha256": "8c0536d321937204b15c2b6f8b69e8f482cb2aa903a34207bb82cf94d547dac2",
+    "chars": 3866,
+    "sha256": "35f622915fbafb6c81edd1b33a11f89fc1bc890610d94d708766d81847a41a65",
     "path": "corpus/KIC-BIZ-035/r2.md"
    }
   ]
@@ -841,8 +841,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 501,
-    "sha256": "7de1abfab181e02172fb355eb68411acd0d1c578eeb1b61dd1a12d1c77eaf691",
+    "chars": 3952,
+    "sha256": "f052c9c160c2480a676dde19f92aa66a23ac38b31e24af3f97413e4d1d0590a0",
     "path": "corpus/KIC-BIZ-036/r1.md"
    }
   ]
@@ -857,16 +857,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 518,
-    "sha256": "29ad82e8e21c717b2bb0a697f89c33e68be307c8be7451bee12a58ff02cd3243",
+    "chars": 3847,
+    "sha256": "e06dfa6e48a93fae07fde1fa59af71c36af7fdd8bd0926de6db33e45f4c5db53",
     "path": "corpus/KIC-BIZ-037/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "완료 스토리 포인트 정정",
-    "chars": 518,
-    "sha256": "71c72d687ecbbb851319ecc4759940fd1d6feef8d20f1a5a68fe8fda59c54960",
+    "chars": 3847,
+    "sha256": "576b74393fe2bae035465ac42fc186aa14af9892c474e3bd48a599f883e5adec",
     "path": "corpus/KIC-BIZ-037/r2.md"
    }
   ]
@@ -881,16 +881,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 553,
-    "sha256": "fa261041c2b65cd503c01798b1bdf07f746f3c9c8f947e8f888507a3723e7fc7",
+    "chars": 3965,
+    "sha256": "6a863ec36ed0e02d12a95bece273ad559fc33dd5dcc6df3d3e113d12e5f23168",
     "path": "corpus/KIC-BIZ-038/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "릴리스 연기에 맞춰 코드 프리즈 문구를 정정함",
-    "chars": 576,
-    "sha256": "da25c352cf0469c8ca2d8bcfffe18b28c5040f499f1e311723e807f509504c77",
+    "chars": 3988,
+    "sha256": "84dabf9de7c70a5d1d59eaf85b1fa10348445addd493090b4550ec43f9933a94",
     "path": "corpus/KIC-BIZ-038/r2.md"
    }
   ]
@@ -905,8 +905,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 586,
-    "sha256": "2253c9414d6f9f2194b24e0836e925442d6b366855f89475a6bbe57e70156739",
+    "chars": 4019,
+    "sha256": "6faf41861ac25357f9fc039a20a092a6663532d265b3c359d457a8e3122f4e5c",
     "path": "corpus/KIC-BIZ-039/r1.md"
    }
   ]
@@ -921,16 +921,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 548,
-    "sha256": "533389a18c407031cfcfc88b5203e494e344b843cfeae31e0eedd89e709078b2",
+    "chars": 4622,
+    "sha256": "805e9e31bc4bc2a9b97548057da44fecd101b64aa8b4dff4ec5c5e8360104b45",
     "path": "corpus/KIC-BIZ-040/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "액션 아이템 기한 연장",
-    "chars": 548,
-    "sha256": "8a0039367f61717cd045f6942cc6055b29688392d9f3fc35d7cf60d8dedba60c",
+    "chars": 4622,
+    "sha256": "7c979f70059d2349012d77ff6dd11641227c21751f923ff710aeb7f695ee6767",
     "path": "corpus/KIC-BIZ-040/r2.md"
    }
   ]
@@ -945,8 +945,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 504,
-    "sha256": "b7912d11e0eececf1bdad7e379dfe963b199794a59e21ef0244be819338f1785",
+    "chars": 4055,
+    "sha256": "722aea488a3bc7b8d71583696b2beb956f259a19c8de74e81fa23c620909ff5a",
     "path": "corpus/KIC-BIZ-041/r1.md"
    }
   ]
@@ -961,16 +961,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 488,
-    "sha256": "7156bab8c31ffc0947f5efa5b59adeafbd03d2ca125bf6ff9dfd2f49adf8c830",
+    "chars": 4413,
+    "sha256": "2b50f30be183946c191ea5ec1dceee5182c6fe116d25f4e8e55bc21151fb826c",
     "path": "corpus/KIC-BIZ-042/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(완료됬음 → 완료됐음)",
-    "chars": 488,
-    "sha256": "aa6c3ca211750abab2167969165bdf04fd79b78fcff36acde16b19529ecf0030",
+    "chars": 4413,
+    "sha256": "2691bd12a11fe399afe59b1312a29a8596e143832ee3c6a92f38f6da6906f938",
     "path": "corpus/KIC-BIZ-042/r2.md"
    }
   ]
@@ -985,16 +985,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 444,
-    "sha256": "2982b23dd5667a1b004d80f48926149e7324cd2a5fda9a99e5019c70fff9874f",
+    "chars": 4373,
+    "sha256": "ae433386d07dd1bfd494c3e6d2c57e4c88f605d7c6804399307d187d0f92b8d4",
     "path": "corpus/KIC-BIZ-043/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "모바일 v2 개발 진행률 재산정",
-    "chars": 444,
-    "sha256": "673a73adf4165811814bd10dcf59657f6abe995ac7672f2e64ae8b0ecf3fb648",
+    "chars": 4373,
+    "sha256": "5a6cca947363eba72dbbd088dc354722afa97ee5aae0b2fe1db1d9141fcb0b01",
     "path": "corpus/KIC-BIZ-043/r2.md"
    }
   ]
@@ -1009,8 +1009,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 437,
-    "sha256": "51cbb1944e080f64897961bde2a3d976dfed196947a1d6857edcd330be4e748f",
+    "chars": 4376,
+    "sha256": "08b48a7701de3c1498b388ccfbca5cbdc78eee87842ac0b313efbc67b6ae846e",
     "path": "corpus/KIC-BIZ-044/r1.md"
    }
   ]
@@ -1025,16 +1025,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 437,
-    "sha256": "5ffd73f7c681bb708c93bb3d465b755f68f56c29671be3575ba8955a832c161e",
+    "chars": 4372,
+    "sha256": "79500b3e86b72f1817d01b888091886508410868d7fd59ebe216eb6b27f29db6",
     "path": "corpus/KIC-BIZ-045/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "웨비나 상담 요청 실적 정정",
-    "chars": 437,
-    "sha256": "26a2b9bf11f485ba21793393ec79472a10f8f9a609744e7516138d25c5ca0e88",
+    "chars": 4372,
+    "sha256": "49e5a9ae08c73cd208f04d80fb4df7a758b11e5d8d288e493f27f30665ce6f6d",
     "path": "corpus/KIC-BIZ-045/r2.md"
    }
   ]
@@ -1049,16 +1049,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 416,
-    "sha256": "89b22b00b998ac858c7ba0bea9f349723f7447d592f6aefe2eb4c8fb5bc7904d",
+    "chars": 4407,
+    "sha256": "c41ae6a63ec19a1c1bd6c556d5b94d32c2000864c335b74b5e5374fc748e1947",
     "path": "corpus/KIC-BIZ-046/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "낮음 등급 조치 완료 건수 갱신",
-    "chars": 416,
-    "sha256": "98e1bda917c6494cb0f164c1df0ca226749eed0fd09bfc78b0ac989eea61caf1",
+    "chars": 4407,
+    "sha256": "aa27d598b656aa0d3ec3ae6eaad926fd505f4fb8c3506501d0224a0282014892",
     "path": "corpus/KIC-BIZ-046/r2.md"
    }
   ]
@@ -1073,8 +1073,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 410,
-    "sha256": "cf6e7f774fe66f524446ce87008b4da6986b2716025efa067cd0e9c7df4eb110",
+    "chars": 4373,
+    "sha256": "6ff18c8d1370a4b0e80fabe28ded4f40ee8ac937d5d62793d67ea16e185558dd",
     "path": "corpus/KIC-BIZ-047/r1.md"
    }
   ]
@@ -1089,16 +1089,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 369,
-    "sha256": "133b60464e988013b4fdade1c8bea96f87e59faae28c8ca11993cb5996a24723",
+    "chars": 4460,
+    "sha256": "f719f5c40342c266106e0f9bd1baee87d69370cdea3fd41d73ba5e5e449be164",
     "path": "corpus/KIC-BIZ-048/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "분기 종료 결과 추가",
-    "chars": 536,
-    "sha256": "751635b5c48933d1f5dfc621a6ad81096068f178be3bd25156362ce1f282e17e",
+    "chars": 4627,
+    "sha256": "4f2f1f7e462d9e62a1360ad7b75cd61325fb921b3f4be65d5e36a85cf0b6dc09",
     "path": "corpus/KIC-BIZ-048/r2.md"
    }
   ]
@@ -1113,16 +1113,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 291,
-    "sha256": "e38c8049b400a5eb96f915431949e48d35687532c42e4e4b72ba98469a6139f1",
+    "chars": 4368,
+    "sha256": "42abc5f727f8e2b619947d26e05c4221a790174b8819611a1907a1261bb3feab",
     "path": "corpus/KIC-BIZ-049/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "미이수자 보완 이수 반영",
-    "chars": 291,
-    "sha256": "3d390075020532b67b2c15cce27139a064cd1869576cb8fe29ec057b31e8c930",
+    "chars": 4368,
+    "sha256": "ecc7b810cb7c9bc3060a91b4e439fc13ce57a7abe47d20b43cb9a53a327f23b7",
     "path": "corpus/KIC-BIZ-049/r2.md"
    }
   ]
@@ -1137,16 +1137,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 464,
-    "sha256": "2dfd4932dfe2c7279dd9ffceee0b969849584a94a12926d4895c1918a19824d9",
+    "chars": 4426,
+    "sha256": "8ef9948f0638c782ce7bb4c3e9632c0786d6704fe121e5e7fdd95ba26bbc8c05",
     "path": "corpus/KIC-BIZ-050/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "3월 말 청구분 반영",
-    "chars": 464,
-    "sha256": "2e83a0ddbdd289e3f7baefacc31b076a12fb7e051e03b4e494cea83d720f8325",
+    "chars": 4426,
+    "sha256": "b684fa11410eb55659757d506540b4e4556ad262a0c38ba74a3a116dfb11dd0f",
     "path": "corpus/KIC-BIZ-050/r2.md"
    }
   ]
@@ -1161,16 +1161,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 284,
-    "sha256": "8aa1542a6f4185df2195452bacac3f9892ea85e3c68377b0cc96c7aad8f168c6",
+    "chars": 4345,
+    "sha256": "bf962a82ddca8c6190d49efd9ecab10bf68faf4852f941211849ac4e98f6be76",
     "path": "corpus/KIC-BIZ-051/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "백엔드 채용 인원 확대 반영",
-    "chars": 284,
-    "sha256": "6ca7141b15a8c81cdac0bb926d1502d4e39de6c7897f247c6776540e17997da5",
+    "chars": 4345,
+    "sha256": "840d0779e0a1c0d05c676d5546ee0108ed83b20b8741b704b1cebd91e33ee966",
     "path": "corpus/KIC-BIZ-051/r2.md"
    }
   ]
@@ -1185,8 +1185,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 251,
-    "sha256": "86b6d6cb98b6ae7bac943945cd2f1f0570ce104304ea90043beb45dff15b7e90",
+    "chars": 4416,
+    "sha256": "3edbb50aec047f82bd243cf5a7af188fd9345e49adc58075cc282963b632470d",
     "path": "corpus/KIC-BIZ-052/r1.md"
    }
   ]
@@ -1201,16 +1201,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 425,
-    "sha256": "b09a5f28c9641285aad95eb24e05fe372d1d72245e0d92a401a9591c576e2bde",
+    "chars": 3809,
+    "sha256": "e0b7842cef55bb571bceae92e9aeaf99654d890589e42e079d3eae8afb2f5275",
     "path": "corpus/KIC-BIZ-053/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "프로모션 적용 기간 연장",
-    "chars": 425,
-    "sha256": "ff871ee32789553e56ff08927cd9dc2ae0297abbc036a3747fd1a58ab6096937",
+    "chars": 3809,
+    "sha256": "1b335249292080c0b10deefa70133cb209a2300c6edf4685e40bd872fb467410",
     "path": "corpus/KIC-BIZ-053/r2.md"
    }
   ]
@@ -1225,24 +1225,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 305,
-    "sha256": "7d0c5a3f98932eac7ac9475bdc973694aaccaf2185d411ac89be4835cb0f6b08",
+    "chars": 4006,
+    "sha256": "ace3e8d3eff69b939ac213d25a649a20727a0fc57f0df893b4d210057cb546bb",
     "path": "corpus/KIC-CUS-001/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "1차 갱신 및 사용자 증원, 실사 모듈 도입 완료",
-    "chars": 311,
-    "sha256": "c074f3b91360b182c28b7ad2e3cb8600905fa8f3ab266309cb90533810b926e8",
+    "chars": 4012,
+    "sha256": "8b7d3a0287af5b58fd988740190ba388890c61827a89a64400d625e00987b0b6",
     "path": "corpus/KIC-CUS-001/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "사용자 추가 증원 및 SLA 상향 협의",
-    "chars": 358,
-    "sha256": "e6cf06b882bc64f3b325e6f40bfe7ea8fa258a3d84adc25bc639324e39408fe0",
+    "chars": 4059,
+    "sha256": "967eddacd0c44403c0dab2a92e8534d34e8843e1419023c766b71d6205688a5f",
     "path": "corpus/KIC-CUS-001/r3.md"
    }
   ]
@@ -1257,16 +1257,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 269,
-    "sha256": "7c4a74d9ffbe2cde40c209e45d1a568e457dc2c74011318b35bdd26e46b3bb7e",
+    "chars": 3951,
+    "sha256": "13d03e60caf8bdef33dbbf0cb35f90da833d9b955749988ee44e1fa5aecceb24",
     "path": "corpus/KIC-CUS-002/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(갱싱 → 갱신)",
-    "chars": 269,
-    "sha256": "852781111932cf10f6ba5977eb345d95da80cdfad2060893b86c67b9553495f6",
+    "chars": 3951,
+    "sha256": "dff22d2de52e4cca8486224c6210bb1b368a9c11b712fbbf405c40fe2fa33195",
     "path": "corpus/KIC-CUS-002/r2.md"
    }
   ]
@@ -1281,16 +1281,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 256,
-    "sha256": "17da9718683fb63437bcf8a7435336311321160befaa71ddc81ed8839b289354",
+    "chars": 3879,
+    "sha256": "7235d220a2ef4abe74835c6006d0095a79984303e05c892debcbac4971968cff",
     "path": "corpus/KIC-CUS-003/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "PoC를 2주 연장하고 전환 결정 기한을 늦춤",
-    "chars": 264,
-    "sha256": "acebeabc896fa81df133cae7f3e48741f4027f48d85e9e63443612e03017f1cf",
+    "chars": 3887,
+    "sha256": "db0b5d2aa383999af0b016d743e0577c3e7547992467fa7ae06b37adb16e63f5",
     "path": "corpus/KIC-CUS-003/r2.md"
    }
   ]
@@ -1305,16 +1305,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 430,
-    "sha256": "65b834f4e9316e29ae0176220f7f9b5c89eb62bf6d59117b6c1ffda87b1cb268",
+    "chars": 3809,
+    "sha256": "450b8b38a9588000f412e05971fd59f9ae386bc2fa2468750cc2fde6839c69ca",
     "path": "corpus/KIC-CUS-004/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "할인율을 5%에서 10%로 상향하여 금액 재산정",
-    "chars": 433,
-    "sha256": "cc33068718afc9f00904722f007910ad051695de523b531df956aa733dca05e1",
+    "chars": 3812,
+    "sha256": "c129105f3670cb3897ece5b0dd5f82f276f191af4ed9f7021a461be8799c94d6",
     "path": "corpus/KIC-CUS-004/r2.md"
    }
   ]
@@ -1329,8 +1329,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 403,
-    "sha256": "3bde7f5fd0c672c4b6719b765276af95d5b9f5169884ef0261b9d19cfbb3e1a3",
+    "chars": 3637,
+    "sha256": "21234136a2a1cf42e390ef3a2a49876541a5e362e87e73c2a0e666a68ef20a12",
     "path": "corpus/KIC-CUS-005/r1.md"
    }
   ]
@@ -1345,16 +1345,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 324,
-    "sha256": "a8385814964692eb5e57f53dc63409dcac3a72d92706d475198d914ff2073cb1",
+    "chars": 5544,
+    "sha256": "1b106f053e7a6e22a6ac430c41d9adf55ca5c4f20ade305a6c8dc25f67883f23",
     "path": "corpus/KIC-CUS-006/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "가용률 목표 및 긴급 응답 시간 상향",
-    "chars": 324,
-    "sha256": "e3e2c1e4bb6dc807a64dfed22fbff1f510909d1b0b11103e89998f24dbc872ed",
+    "chars": 5544,
+    "sha256": "fda87acb7d6f9c6d529c31eb6ffc17493ab72319283f7b84e7b6b66728b259fd",
     "path": "corpus/KIC-CUS-006/r2.md"
    }
   ]
@@ -1369,8 +1369,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 330,
-    "sha256": "3c39ee148625d782d219458309101121c00bc302098e20cd2c89065d7b200805",
+    "chars": 4529,
+    "sha256": "68fea903ffe5b7d85b8258c12f222fa78c03808a49b5fe433ed9045287acd399",
     "path": "corpus/KIC-CUS-007/r1.md"
    }
   ]
@@ -1385,8 +1385,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 409,
-    "sha256": "c1d7bb7e8bcdda0d17db14e89c5ad442707291bfb9fbc36416334821a3a8e0e9",
+    "chars": 4408,
+    "sha256": "b045474a03e5ac5a70a14c65d0aa8b90db2e5623b33fa12fc88852d8f87fd4b3",
     "path": "corpus/KIC-CUS-008/r1.md"
    }
   ]
@@ -1401,24 +1401,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 287,
-    "sha256": "e5c78f292ff746ed75654763bd1be57b203975af818a056e44a0c96de1123411",
+    "chars": 5534,
+    "sha256": "c731c174a71d6b4760dc37bade439a1c723e84bfd34c5a1639242e65841034a8",
     "path": "corpus/KIC-CUS-009/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "프로 플랜 요금 인상(3월 1일 적용)",
-    "chars": 298,
-    "sha256": "30a0d729aba459baa1d087ebf97779b2daf4ba34c8e660156c33ea529828e0da",
+    "chars": 5545,
+    "sha256": "4a1d99604e5b1eac517131ea162ecca266aecd72c1dc29af3d120c9da02d9d6d",
     "path": "corpus/KIC-CUS-009/r2.md"
    },
    {
     "rev": 3,
     "kind": "revert",
     "note": "프로 플랜 인상 보류, 기존 요금으로 환원",
-    "chars": 367,
-    "sha256": "96eb332bd5901d4caf90d2999ecccdbae4644491b58ad4559d1b03b211a6883b",
+    "chars": 5614,
+    "sha256": "71a5a82d62f3525e413aeea1ab4fcd56abc2d295dbc4ecb6bcdb75f62186d39a",
     "path": "corpus/KIC-CUS-009/r3.md"
    }
   ]
@@ -1433,24 +1433,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 377,
-    "sha256": "71eda5bcfa9f8e3ba0a32bf0eef3c1f61f95fad3d702201302a8556eb868b854",
+    "chars": 4066,
+    "sha256": "9c721a6b3d312db8013c185ce7c95d27f88731bb570b035e1c17a450461b21da",
     "path": "corpus/KIC-CUS-010/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "사용자 10명 증원",
-    "chars": 377,
-    "sha256": "053ec302c59e0a8b8dad6837773ca4d9e019a62c9d6ba9212e4bbb46557bfa18",
+    "chars": 4066,
+    "sha256": "50554746820552ae73204773d4c1788618647aa9b6e854d53372200b144ce6e6",
     "path": "corpus/KIC-CUS-010/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "파일럿과 확산 일정을 1개월씩 늦춤",
-    "chars": 378,
-    "sha256": "05235eddea43e296098523a2f1a869d6388cf996ebc20f929e122600f7d8e08a",
+    "chars": 4067,
+    "sha256": "1396ed51b5845d99b17fba9d4fe214cb92165f52fa4849255c2f9d0a4a27449e",
     "path": "corpus/KIC-CUS-010/r3.md"
    }
   ]
@@ -1465,16 +1465,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 327,
-    "sha256": "2cae02e816ef984eb5dbea4f54010fcdebc51ad6f97469d452ef27c87cd5fdde",
+    "chars": 4094,
+    "sha256": "24870fbf404b976edd154dd60dbbb935822e80b1320d00ec5d7a85d7e1caf9b6",
     "path": "corpus/KIC-CUS-011/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "사용자 5명 증원",
-    "chars": 329,
-    "sha256": "083ee8838ed3706c725eb6b0c53119d99470d71e8bb643f4cae650a236a03f5f",
+    "chars": 4096,
+    "sha256": "71efb86e498ecf0a05e7a4092d845432328c6333015cbcd7cbd3bc4380f43b78",
     "path": "corpus/KIC-CUS-011/r2.md"
    }
   ]
@@ -1489,24 +1489,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 303,
-    "sha256": "9a475a317d8aa0080f706af04ae24b320bb9366881f75b83cbcd08f794b08af7",
+    "chars": 3994,
+    "sha256": "08240c8a013fb386d2fbcaa9a898a39692da4978d8e05f9a0d55817e870e4a36",
     "path": "corpus/KIC-CUS-012/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "사용자 5명 증원",
-    "chars": 303,
-    "sha256": "3033eaba0bc9ee0dfd0ccc8d87ce21be2c57ed788540b422d7f15755f2773513",
+    "chars": 3994,
+    "sha256": "5f8ada4ce4115380ea54262a4db9b5b79ac1fc2a7d59c602f0aceb5d0697c080",
     "path": "corpus/KIC-CUS-012/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "착수 지연에 따라 계약 기간을 변경함",
-    "chars": 311,
-    "sha256": "abdcf429b002169aa2b30af8e023603029949a15118ccbf10becd69c846477ae",
+    "chars": 4002,
+    "sha256": "f6039ada382ba5bda0b1eeb60b21114b31313f1382e87d28f53d5d5cb09871c4",
     "path": "corpus/KIC-CUS-012/r3.md"
    }
   ]
@@ -1521,16 +1521,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 350,
-    "sha256": "a0f348c20806f4ac12d0c70ee90f5259d42a16a290f74faec7e87e635f4382ae",
+    "chars": 4117,
+    "sha256": "690237d7b4f282e86baddecdb2de288f01404aa887bea7096eb355c30d835fa5",
     "path": "corpus/KIC-CUS-013/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "UDI 연동 개발 비용 증액",
-    "chars": 350,
-    "sha256": "c57d6d76165abd4a343f3aa14f102af0b4dee0e50d427a5576f91b70e055c4e5",
+    "chars": 4117,
+    "sha256": "7208b5aa5fca268e5983f32f3c6547034c204bf1584e0c78ddd35d0f1b470193",
     "path": "corpus/KIC-CUS-013/r2.md"
    }
   ]
@@ -1545,16 +1545,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 435,
-    "sha256": "d1e912db0a487c61beb6a0c66498094fd7545a583f9bec86bdf5a6dffc4d49f3",
+    "chars": 3703,
+    "sha256": "3f2ea31371155319532b786e465ea988f3e7820c617dc570e9ec3cc8cc757808",
     "path": "corpus/KIC-CUS-014/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "할인율을 5%에서 8%로 상향하여 금액 재산정",
-    "chars": 432,
-    "sha256": "0777563bbb407bc8b3e851f5f2184bfd79bedc29cf7d6b5603e86b3235590417",
+    "chars": 3700,
+    "sha256": "37f912397b1cfd0a0c37193b5fe3f8c29051bc34009201750155cf64f07bea41",
     "path": "corpus/KIC-CUS-014/r2.md"
    }
   ]
@@ -1569,16 +1569,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 415,
-    "sha256": "21921520d777598e82990bcabb88c163f3659816e528955626ae4951b09cc95b",
+    "chars": 3713,
+    "sha256": "cd060fba887f7d1a7bdea06773a73ec0dcf1be021ed6f7f24edc8e5a5e89a61a",
     "path": "corpus/KIC-CUS-015/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "UDI 연동 개발 단가 증액",
-    "chars": 415,
-    "sha256": "e51d929e7393dfe4f80d4c35c731623bb96b6e76c7abf0f3d12cdc9867f8cc54",
+    "chars": 3713,
+    "sha256": "e477fb032269c2f83947789b4f15c65a3d5de31aaf72f959f7c65c7430b5bdce",
     "path": "corpus/KIC-CUS-015/r2.md"
    }
   ]
@@ -1593,8 +1593,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 423,
-    "sha256": "6b368eabaa70ddedca0ee56cb20c062f9a7c2dffd07e45808200da8a6cf91e53",
+    "chars": 3904,
+    "sha256": "f3c848d3285ae256e2f4f7f91337ede507afc8b7c73654c2d6c37250d56f77b0",
     "path": "corpus/KIC-CUS-016/r1.md"
    }
   ]
@@ -1609,8 +1609,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 352,
-    "sha256": "3586a2610137f0078918e391bbe850b78a9b5f98ffbd2264b46ae41bf4ef3230",
+    "chars": 3892,
+    "sha256": "e2b60b67a62d2d44556efc69db76bd8cd1bb84860f1f5f1487a75ad71460caca",
     "path": "corpus/KIC-CUS-017/r1.md"
    }
   ]
@@ -1625,24 +1625,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 359,
-    "sha256": "793641e8e4981ffccedfa3a28599984f86315889630e69d9f840bdea398f6b88",
+    "chars": 5663,
+    "sha256": "5b6c16776149fa6192f990225cf959c0d3c34b65959054633b2691247f2d9711",
     "path": "corpus/KIC-CUS-018/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "데이터 이관 기간과 관리자 교육 시간 확대",
-    "chars": 359,
-    "sha256": "32a99c9eac59e5e3532f951b03a1f377220cf938a245b21c6356ae4466595b77",
+    "chars": 5663,
+    "sha256": "9aa31f075cbb4708ecc58a75f2a9de1f498a9e6f94aafdab674a09ff623c9e2b",
     "path": "corpus/KIC-CUS-018/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "킥오프 기한 완화",
-    "chars": 359,
-    "sha256": "3cd269d8f6328fb4970287b1b7f27cde232e4ba6684b0a9d31a121b29b82f191",
+    "chars": 5663,
+    "sha256": "036b95f6f9f7f057ba5618edcd55f081c5664cf31add5d64c41f387496b94a0a",
     "path": "corpus/KIC-CUS-018/r3.md"
    }
   ]
@@ -1657,16 +1657,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 377,
-    "sha256": "dd67b0625fdfc337de057bfa5475edba6d8328b19b21c2a78501d74b1f228b32",
+    "chars": 4474,
+    "sha256": "0796dc45920ea2f477d53b3994f54aaec2f9ca143f5f19ff8cba4d8eb10f1b1a",
     "path": "corpus/KIC-CUS-019/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "유형별 비중 재집계",
-    "chars": 377,
-    "sha256": "735f966be3ea4bd62fef3141368ab16d69dceea9a20d53063615fc950fe45490",
+    "chars": 4474,
+    "sha256": "335e0725eb31793bbac0539ea8b85a3b24ede4897b72e12754bc4ca76f671a1d",
     "path": "corpus/KIC-CUS-019/r2.md"
    }
   ]
@@ -1681,8 +1681,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 330,
-    "sha256": "da7a0fa087390b0f78ddbe5900475c13d331793ddf08b12f41aa8fb3f784a6e8",
+    "chars": 4534,
+    "sha256": "fc98acd2219648f59b311071f5d036492b8fcf750dee7ae3e45dc98b2b7e7dd6",
     "path": "corpus/KIC-CUS-020/r1.md"
    }
   ]
@@ -1697,8 +1697,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 332,
-    "sha256": "bcac4209fc605aa760cd67ac8d3c8345eb440b41dd80bd2efea80fa53901dc49",
+    "chars": 4496,
+    "sha256": "eeec9a3c8be049876da9f530698b8272e6cb18ffda1cb75950b4d2fba98edc51",
     "path": "corpus/KIC-CUS-021/r1.md"
    }
   ]
@@ -1713,24 +1713,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 317,
-    "sha256": "f1519c8ff10fde696685c666a51c5fa898e83d9098b64d25bde01bd706a757ad",
+    "chars": 5639,
+    "sha256": "f47bbc12f4916dfba266409d0a768a46a162166b98341cbb17cd7d7322674715",
     "path": "corpus/KIC-CUS-022/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "프로 플랜 긴급 지원 시간 확대",
-    "chars": 317,
-    "sha256": "4f2294ffd3ada645375bbe6ad8010630ef764512ab3e9cfb048bbcf1fe797467",
+    "chars": 5639,
+    "sha256": "fb21f7146a376065858512e2bedb4a85a201fa81f100f009c32c9d636f25b665",
     "path": "corpus/KIC-CUS-022/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "채팅 지원을 전 플랜으로 확대",
-    "chars": 311,
-    "sha256": "81c228ca8dd989d46a8284c4e7d84d1ac0286eaccea64ff911a3ab6561672c77",
+    "chars": 5633,
+    "sha256": "a2bf5009eddc38a79529002f64c26fd8c8a70549c2c78dd7ec32bb499876738a",
     "path": "corpus/KIC-CUS-022/r3.md"
    }
   ]
@@ -1745,24 +1745,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 2287,
-    "sha256": "23cf36df618b46a39c3cc7da7a8d987f6d16b0f0c50449ab92aa5f0b52dd7792",
+    "chars": 5704,
+    "sha256": "c936bc3dc98c609ac6fb1eb17af40c71d6af80ada38e1563b4799d65c3ce1b1e",
     "path": "corpus/KIC-CUS-023/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "가온식품㈜ 갱신(55명) 반영",
-    "chars": 2300,
-    "sha256": "89c34dee892dbcba5f3281ac099eaf6cc7f2381ccda579c02214b04c954bf9cb",
+    "chars": 5717,
+    "sha256": "9c50e989fdd7fb0592b2245506575bbbf260c7cb682b7e28522dbd5193518567",
     "path": "corpus/KIC-CUS-023/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "가온식품㈜ 증원(60명)과 고객사 1곳 해지 반영",
-    "chars": 2256,
-    "sha256": "6d825aa847b21ef8d27afcee4180c1e13affb04e4e7b6bfa7b0a5e9e4c68d2d8",
+    "chars": 5673,
+    "sha256": "27fa0b750b624df75829850fef8830df89f9dc8c758442ab5e62d1cdf1cb1904",
     "path": "corpus/KIC-CUS-023/r3.md"
    }
   ]
@@ -1777,16 +1777,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 274,
-    "sha256": "3914fd43763016418ad7049a292993bdec675eedba557dae07c5468ef9f838a6",
+    "chars": 3954,
+    "sha256": "82ccb39b3cbc01ace75f5ceea5ebab9151f37d3b40dffe2e551da1bd55c6eec0",
     "path": "corpus/KIC-CUS-024/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "담당 CS 변경",
-    "chars": 274,
-    "sha256": "c71aa00bf044057cceee6ddac80a620fe1306730f0d6c96d6c1bec60eb73a838",
+    "chars": 3954,
+    "sha256": "5a219efbbdd981f8b688780eaeaca147e68066d8cfda69d7f9cf6e0eeff10a44",
     "path": "corpus/KIC-CUS-024/r2.md"
    }
   ]
@@ -1801,8 +1801,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 268,
-    "sha256": "070cb6f17227566eebd6f509014106fffd745a5ae5002e45a67355c4bfbc97d6",
+    "chars": 3873,
+    "sha256": "5461c5b800da1b1ecc865ca366fabfb741bbf85d6dbfd2fd0017c60fff121c3c",
     "path": "corpus/KIC-CUS-025/r1.md"
    }
   ]
@@ -1817,8 +1817,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 265,
-    "sha256": "320677c3f8a2d166d52300552ba1ad4f21e00eb32d3934d62c59182a4d7f9581",
+    "chars": 3935,
+    "sha256": "0f7ed2415a17bdaf8a07a2fb49dee6d735cd8a2cb47350c1dca759820c4ba254",
     "path": "corpus/KIC-CUS-026/r1.md"
    }
   ]
@@ -1833,16 +1833,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 268,
-    "sha256": "208a786767c5ffdb2bdfa1651389fabfaa4adccacda675fad47dd50c0468dd09",
+    "chars": 3890,
+    "sha256": "13906f02670a9c197b17e3f7e2292ad01ed57907bb5725064a33e99373b56b01",
     "path": "corpus/KIC-CUS-027/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "담당 CS 변경",
-    "chars": 268,
-    "sha256": "9c344ceb78b32938bad62a88f623f1799ab67e9449b6f386accca59f78bd8b6b",
+    "chars": 3890,
+    "sha256": "70637f29465465881a02ff6558444b0325470dfc5d7037d78383ddadc5ccccd5",
     "path": "corpus/KIC-CUS-027/r2.md"
    }
   ]
@@ -1857,8 +1857,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 265,
-    "sha256": "cbd46e775f572fbef9cce4e5fa1d03604871706b052c4eac43e076a2503fb112",
+    "chars": 3894,
+    "sha256": "c53f5eb622263968067a23812da8cb51353a8bb505fcd7aaff195a901bb80f0e",
     "path": "corpus/KIC-CUS-028/r1.md"
    }
   ]
@@ -1873,8 +1873,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 268,
-    "sha256": "5096de71a84df07e21d2f4f83e7999e0f3a34799b9c0d7a711ed676840ba1aec",
+    "chars": 3883,
+    "sha256": "ae297162e5877a328d05b863cb18cdcca267162f75b3cca6176be016bae66187",
     "path": "corpus/KIC-CUS-029/r1.md"
    }
   ]
@@ -1889,16 +1889,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 268,
-    "sha256": "3906f8e94896918d3fb657585e0d7381ab0bb815ed42e5b68511da6d1a0e3a3e",
+    "chars": 3683,
+    "sha256": "841fb2c471a53d01316b682da58b52e5871b5d51c6706cc80f49c1cdf9cee120",
     "path": "corpus/KIC-CUS-030/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "담당 CS 변경",
-    "chars": 268,
-    "sha256": "8ff07f38ec7f5dd2a279446351eda5aadec75043afe74ad1470e6c39518aa581",
+    "chars": 3683,
+    "sha256": "34c32a033643bbfde66c433545786789d647336b8dce45a1245c62881e79f098",
     "path": "corpus/KIC-CUS-030/r2.md"
    }
   ]
@@ -1913,8 +1913,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 270,
-    "sha256": "dde3cb7aa181d5b0dedd1401b951ad938c6919b0bfa975511d5a9e829fa94969",
+    "chars": 3650,
+    "sha256": "fc64b6bedbe6cbbe56a3eaebe1287bfd420635045ac66d85428edcec0e3fbd70",
     "path": "corpus/KIC-CUS-031/r1.md"
    }
   ]
@@ -1929,16 +1929,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 270,
-    "sha256": "ee68b6e71037202d7c435db42b8f0d56e2d081406999345aad0bb22d26f33879",
+    "chars": 3514,
+    "sha256": "f4b9d229374fac6a7b427b98a6df5ac0c63ceaae7ffbefdc81ac06da8d166bd3",
     "path": "corpus/KIC-CUS-032/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "계약 만료 후 갱신하지 않아 해지 처리",
-    "chars": 306,
-    "sha256": "1fbd02822122bfbda7adfd800922a0a0c4684dedb1f3cbf162ad8ac9f5e91781",
+    "chars": 3550,
+    "sha256": "4276efb61b9f9930f97a47d5f18a064de75c682a56f95e3c48a14afc6aa27ae4",
     "path": "corpus/KIC-CUS-032/r2.md"
    }
   ]
@@ -1953,16 +1953,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 272,
-    "sha256": "42d2e0ff337649161d2415dbc2ddc6306447aa2b11825805fec4cc6f95946cd3",
+    "chars": 3620,
+    "sha256": "10573f02de080a4ae91bc15c3dc2ef787be500dc5ed00ce053375ee315b49cca",
     "path": "corpus/KIC-CUS-033/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "담당 CS 변경",
-    "chars": 272,
-    "sha256": "ad97b0884fe24aafbdb38fc6b1a1e699149cbdfb11291bb5a5720c2fa4fcb646",
+    "chars": 3620,
+    "sha256": "0c157eafc3bb9be2924d9a477162cf69398e5fa389bc966a1a26bb35d27f0755",
     "path": "corpus/KIC-CUS-033/r2.md"
    }
   ]
@@ -1977,8 +1977,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 274,
-    "sha256": "590dd8433ac65b325acd123b76743d1c27dffc98340e566dbd8ec9234f850610",
+    "chars": 3684,
+    "sha256": "f6a70f045f31ea8c64ca2165b314b1f88543da2e6efa3495855b21cc00400bf0",
     "path": "corpus/KIC-CUS-034/r1.md"
    }
   ]
@@ -1993,8 +1993,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 269,
-    "sha256": "dc6b6ef1fdf41536b167fcac07c5c448cca09d85c1d2baa98b711c2ca1e121ad",
+    "chars": 3569,
+    "sha256": "ff05fa2634706f7e3c73a6e0417cd0012311c647dbd928bc6a5de6f1321c0b53",
     "path": "corpus/KIC-CUS-035/r1.md"
    }
   ]
@@ -2009,16 +2009,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 427,
-    "sha256": "7efc3598b6ed014346c13aebe0d9cd5836ba007313387b739afe431ed55a3c44",
+    "chars": 3929,
+    "sha256": "ab7f9c1cbfa0f4664f970d7f084b47da874d6c09039d88dd082d030bf87e82e0",
     "path": "corpus/KIC-CUS-036/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "할인율을 5%에서 8%로 상향하여 금액 재산정",
-    "chars": 427,
-    "sha256": "3d1de8c6efea696e9c773519ab5e030fade8ecaf91b168703e4fd3e53353c7c7",
+    "chars": 3929,
+    "sha256": "08aff4146bcb3f727010e2e3b10c14b185a510c3586bd3b88a440cf9428bdf44",
     "path": "corpus/KIC-CUS-036/r2.md"
    }
   ]
@@ -2033,8 +2033,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 357,
-    "sha256": "45f29e38a01b945c3205b75e3ddfead9346507e4370286592a7865aca8512d08",
+    "chars": 3653,
+    "sha256": "54215a24e9617d34f6ea8c19b3e338137fcdb3d8c62c04eceb45584aaf0f99cf",
     "path": "corpus/KIC-CUS-037/r1.md"
    }
   ]
@@ -2049,16 +2049,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 378,
-    "sha256": "68f0cd51a4440ffb2dd6cc84bab6ead60385aa9d49256f300c9c39c704b63963",
+    "chars": 3611,
+    "sha256": "bf6ac303f94b1c4d65e43010e90d8932e86f500646bb96d0269f28de80dcda3c",
     "path": "corpus/KIC-CUS-038/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "할인율을 5%에서 10%로 상향하여 금액 재산정",
-    "chars": 379,
-    "sha256": "da512d303db0c7b53bc33397a724ce369e0bdf5bd02aff27a39998b42c32c6fc",
+    "chars": 3612,
+    "sha256": "64c6e8a31c61e584390a432d484332f8efdeb3cb6fe67f36e552b5efa991ca9b",
     "path": "corpus/KIC-CUS-038/r2.md"
    }
   ]
@@ -2073,16 +2073,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 405,
-    "sha256": "94eaf749f39c5e7fbc2888bbf8f1dcac8536562e244e977f52834b8c3e4184af",
+    "chars": 3610,
+    "sha256": "73d2d9a4e8b38abdf9d7ea44aa8c44d3f41c940b9223d212cbf7aaf14259aef2",
     "path": "corpus/KIC-CUS-039/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "파트너 API 연동 지원 금액 조정",
-    "chars": 405,
-    "sha256": "6d549a99e00a70732bc1e192ccb7ada67ee688c31f5855f6ffaf35d55c0fd73b",
+    "chars": 3610,
+    "sha256": "177cf2595b74faf319e5213806b5e052bbe5385ab970777d09aac0b9a22dc2f6",
     "path": "corpus/KIC-CUS-039/r2.md"
    }
   ]
@@ -2097,8 +2097,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 383,
-    "sha256": "4936ba46de24c1aca7f44c9f46ddeaab1182907348ada756d7791e311e18ece5",
+    "chars": 3857,
+    "sha256": "60b6593658a5a71722fb08ee6afea71a1e66f5b32c344d3e7aa37fbf253a57f9",
     "path": "corpus/KIC-CUS-040/r1.md"
    }
   ]
@@ -2113,8 +2113,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 280,
-    "sha256": "6ca61d4845751a98ebc4e94760f8e321e6e568a3aa51d452148c5e85e9ceec41",
+    "chars": 3944,
+    "sha256": "719af4d2438b66706fe477f1de3118a84b3a7dc039217ccd840ab4755466a3c2",
     "path": "corpus/KIC-CUS-041/r1.md"
    }
   ]
@@ -2129,16 +2129,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 376,
-    "sha256": "40916e1b7b5a1f61a8213766065ff7b754676205f565aa29a5f26b1ab37c5f8d",
+    "chars": 3880,
+    "sha256": "314daf2b1a12a2806b75d698d367f0ede6873f4c34faaf3461047d8e123bb5bd",
     "path": "corpus/KIC-CUS-042/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "파일럿 시작 시기 연기",
-    "chars": 376,
-    "sha256": "138b5689872b361324e7b4ede134ade09d55e5cf547c88ec3cd31131e058fdbb",
+    "chars": 3880,
+    "sha256": "9df723c289f9d2f823656357d00526ebd6489f0ac8a447df12a63b04e45146e0",
     "path": "corpus/KIC-CUS-042/r2.md"
    }
   ]
@@ -2153,8 +2153,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 301,
-    "sha256": "25f97787eca525f6b5324e915a5d208121956c5e30e6ee7417319dba1219fb21",
+    "chars": 5451,
+    "sha256": "305ddd9c009bdbd9e643904b8f28976db5de168397237b286ac9f97b4f904534",
     "path": "corpus/KIC-CUS-043/r1.md"
    }
   ]
@@ -2169,16 +2169,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 301,
-    "sha256": "4c9e97e272e32dd9af653ad04850cddd111a1fb9851c94bc6a357822c3269fcd",
+    "chars": 5521,
+    "sha256": "1bb645bfd6ff7a421799c1a4bf2f92d99a1c423a38a334c465c4677d2111095a",
     "path": "corpus/KIC-CUS-044/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "업로드 최대 행 수 확대",
-    "chars": 301,
-    "sha256": "44d5aa78c3619bb52d125ffcca2fd3f8af08dafa197161b52dcbd25029986780",
+    "chars": 5521,
+    "sha256": "b217c153ded10cc385a9342ff84ca9460d7e8731e4d877fad23ea3db62ede125",
     "path": "corpus/KIC-CUS-044/r2.md"
    }
   ]
@@ -2193,8 +2193,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 337,
-    "sha256": "99e7ebb7ae5cd209d2f29699ff6b0d63ea45cccc3aafa452e05c19ed1f5f264c",
+    "chars": 4411,
+    "sha256": "39457037a16cced6029fbca164eb03b55526911607738e11d1016172df006c4a",
     "path": "corpus/KIC-CUS-045/r1.md"
    }
   ]
@@ -2209,16 +2209,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 220,
-    "sha256": "b507be2078b06e0b2eab89f4feb18b2d854f3c7168455e2070bfc1033d41820d",
+    "chars": 3901,
+    "sha256": "f9219c66ab1ee8a63225c63a4de79bdffb8b394bc6697449bb7f6eefa23671ba",
     "path": "corpus/KIC-CUS-046/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "수수료율 조정",
-    "chars": 220,
-    "sha256": "237d12a937a2081ef3c6b405e7edfa90b96bd965a8eb32f6e44f4802a5f6ddc2",
+    "chars": 3901,
+    "sha256": "2e983d3cb5a3161aa60277f0905fce54ce41fc00fc8e65fccc2e5aa9aee31807",
     "path": "corpus/KIC-CUS-046/r2.md"
    }
   ]
@@ -2233,16 +2233,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 259,
-    "sha256": "5275e5e6d14c60f1c47b0b3a2078e8c714b1d1579448a1600f805f0e0cfa71db",
+    "chars": 5465,
+    "sha256": "c6df8ee7ba5e87b09e29dddae319f114c29ebb422c375ea57d446fdcf3f46a0d",
     "path": "corpus/KIC-CUS-047/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "교육 시간을 2시간에서 3시간으로 확대",
-    "chars": 259,
-    "sha256": "b2455747af2368e74dadfa58e62bc4b909102f89964e576396ffd820bd864256",
+    "chars": 5465,
+    "sha256": "7e488b8bde5b41eed0401a26794e6cc83b1edbc5c385826ae3c92aeba2c35aeb",
     "path": "corpus/KIC-CUS-047/r2.md"
    }
   ]
@@ -2257,24 +2257,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 381,
-    "sha256": "786e26aebce6034747fbb667c042db5870cc957f1459f15f4faed722a21d3b86",
+    "chars": 6187,
+    "sha256": "e9b2328d45aac7bb12910f758239287bcd1577b01a7358336c301cccf568fe25",
     "path": "corpus/KIC-DEV-001/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "ADR 승인",
-    "chars": 395,
-    "sha256": "c02fb254d8c6a0c7cb3841e5c6b03aefb8e433ec114b7bf24722bfdf4f3aa64c",
+    "chars": 6201,
+    "sha256": "1eaa5d162a9a27e0e17098953045dd141e1a0b6b0eb284dcecef24e10fb4a40c",
     "path": "corpus/KIC-DEV-001/r2.md"
    },
    {
     "rev": 3,
     "kind": "supersede_notice",
     "note": "KIC-DEV-002로 대체됨 표시",
-    "chars": 412,
-    "sha256": "8abcc3aecbddb6dfe47002fbfa7fe3f5ff3c2f5a3d14799f08f0d935c54da7fb",
+    "chars": 6218,
+    "sha256": "80bce0bded68402084ea7308bdaf14ede996756439ec685699b193985809bd58",
     "path": "corpus/KIC-DEV-001/r3.md"
    }
   ]
@@ -2289,16 +2289,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 418,
-    "sha256": "cfd9e51f744ac1107b72c6ec05449237621f1878fa8f425a4d39447aba5fa745",
+    "chars": 5564,
+    "sha256": "7f68344b30e857207e5f8f3ea67f9ce5f203209d11505a49e1ee6f020bfe4478",
     "path": "corpus/KIC-DEV-002/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "ADR 승인 및 마이그레이션 기간 연장",
-    "chars": 431,
-    "sha256": "2db38c6f93557faf609ded8918eb2d036de9324660362ff08dce7a2e00da9851",
+    "chars": 5577,
+    "sha256": "4cd9ff3e3fc0a0ef6448f8be0a607683ba2dcdbb889e2b8686bb419ab8ea1c93",
     "path": "corpus/KIC-DEV-002/r2.md"
    }
   ]
@@ -2313,24 +2313,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 206,
-    "sha256": "03c5fe70008c53e9093f856f5a7ee45a791c8287123d1c765206a37a1fee64fe",
+    "chars": 4523,
+    "sha256": "a0231b7a599bbedff9606c739d7e356ef460f38c09e54175d58466ba2fc05b31",
     "path": "corpus/KIC-DEV-003/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "모바일 UX 요청으로 토큰 수명 연장",
-    "chars": 217,
-    "sha256": "26d5cfac8b5f23c5357ed7fa3cf268fd9745faf9865659292ce1a4245eb48d9e",
+    "chars": 4534,
+    "sha256": "abf0d2af8d381c5beecdda36e9a9c8f69941ed8eb124e4c5bd386db3ea1b9720",
     "path": "corpus/KIC-DEV-003/r2.md"
    },
    {
     "rev": 3,
     "kind": "revert",
     "note": "보안 점검 지적으로 토큰 수명을 원복",
-    "chars": 257,
-    "sha256": "e84042c4fb37b07eb5a5274079fe1bd70c421a7a8917dbc6385344a00dc83e5e",
+    "chars": 4574,
+    "sha256": "5649b5d04342f270cec480ae5c79a1bce6f21f8fa3ae7980d50b6a228a0e436a",
     "path": "corpus/KIC-DEV-003/r3.md"
    }
   ]
@@ -2345,16 +2345,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 413,
-    "sha256": "2e30b6fd5ab5203969bea912f9392b11954cee051f8aecdf0182acc5155c347f",
+    "chars": 4988,
+    "sha256": "5149a7cfa15684dce2483408530cf59bc00609e802100517fb2a6473ab81328c",
     "path": "corpus/KIC-DEV-004/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "원인 확정 및 재발 방지 담당·기한 변경, 종결",
-    "chars": 478,
-    "sha256": "aa5a72fae4184063f832e405d398ae1d852648c3b8d799bed489d0c76da8d080",
+    "chars": 5053,
+    "sha256": "510af59eec2cebae3cd627725e6f3ed4d03502b2465fd9a76ccd65ea10cb628f",
     "path": "corpus/KIC-DEV-004/r2.md"
    }
   ]
@@ -2369,8 +2369,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 495,
-    "sha256": "c251fd9054e0755f35b47d84c8ac4634cb3eb4b95f9a53adbecc1899f2b7b1af",
+    "chars": 5260,
+    "sha256": "574fe2845b822c45b028c1187dca42cd9025fe8d7a51635bf5b183362a677869",
     "path": "corpus/KIC-DEV-005/r1.md"
    }
   ]
@@ -2385,16 +2385,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 350,
-    "sha256": "ba135b107efc86953f810cb61901614609acd36d2b21633913061f7317c6d8f2",
+    "chars": 4784,
+    "sha256": "60c0228f14ee2a3bd1caaa1eea91d092779d18be350670f154f0675f49344bda",
     "path": "corpus/KIC-DEV-006/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(임게값 → 임계값)",
-    "chars": 350,
-    "sha256": "1ff9d8524a8fd4e9f68013ade6686c2d957b243642506fa4ec0d0bfead2f665a",
+    "chars": 4784,
+    "sha256": "1c8081af0fe051b49a4a1fda5903545533db564f8a5ddd4c778acc2eb149ce7c",
     "path": "corpus/KIC-DEV-006/r2.md"
    }
   ]
@@ -2409,24 +2409,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 562,
-    "sha256": "419f782b10b2babb78d642af216cd868cf24a2c89550d626b610266b54f37936",
+    "chars": 6827,
+    "sha256": "e4e82d7cf96f3ae706312ab3ee67e3949491b0a673f143cf83037946ebbad0d8",
     "path": "corpus/KIC-DEV-007/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "레이트 리밋과 최대 페이지 크기 상향",
-    "chars": 564,
-    "sha256": "1a495e0d8b9e0c3d2d0ee6a2dc8cd3ba7e257f1cced2994c111cd9934adce4e5",
+    "chars": 6829,
+    "sha256": "7e9c308f41633393f84798b93156f3b4ea18386dd8c1dcd7789f51b98fb538ae",
     "path": "corpus/KIC-DEV-007/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "v2 폐기 예고 추가",
-    "chars": 636,
-    "sha256": "ca85d00daa46e3be99c81b5347f1db34b76fd33de4e437907e4830b04a253f58",
+    "chars": 6901,
+    "sha256": "90aa5718d30e41f096dd72773ebf354dba776d1402fe7d82a2c30b30a880eb1e",
     "path": "corpus/KIC-DEV-007/r3.md"
    }
   ]
@@ -2441,16 +2441,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 410,
-    "sha256": "9b27dfd45198e727ef323e7f5e73ed635294e6e7f98eda8042f4c71df78dd340",
+    "chars": 6610,
+    "sha256": "871bc34465912dc87a60f0221ad7e3bb8fceb772faa635c2833e234cdb939207",
     "path": "corpus/KIC-DEV-008/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "reason 값 TRANSFER와 memo 필드 추가",
-    "chars": 451,
-    "sha256": "790f4cc34109294a5671274384ceaa774f31325a7fe2e9c26c578b747386e991",
+    "chars": 6651,
+    "sha256": "661d9b75627855fba6908e578f6912f53ed4be401f383d5102edbac2f01d7974",
     "path": "corpus/KIC-DEV-008/r2.md"
    }
   ]
@@ -2465,8 +2465,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 364,
-    "sha256": "c2326c8aecc7d88c67dbb8a6b4c259e6cf08997816bb2f082d45c9266daf5121",
+    "chars": 6107,
+    "sha256": "a3680b5bad2e44c98e551d16ad446055c65efa02334f76af7061fedd80e98d3b",
     "path": "corpus/KIC-DEV-009/r1.md"
    }
   ]
@@ -2481,8 +2481,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 290,
-    "sha256": "d7af07e6076eb75e7a7e941d8f04b69e7ecfc020a86d8a6084bb0ad8acd3d321",
+    "chars": 5247,
+    "sha256": "f27a405b11ca1bc58129d8481469cac318775d5a83e96576ec5f7ac9f159d24c",
     "path": "corpus/KIC-DEV-010/r1.md"
    }
   ]
@@ -2497,24 +2497,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 292,
-    "sha256": "e634dd947a73aa0c13f891cce17e498076fd5b8caf91585f7a94511c63c12098",
+    "chars": 4768,
+    "sha256": "5d83b0ad5bef570b5114dec0376b0385cc0a82eaaf541bedb2d21d1f115554b2",
     "path": "corpus/KIC-DEV-011/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "배포 예정일 1주 연기",
-    "chars": 291,
-    "sha256": "6a4061c89cd486bdcb73e6b8ddd547cefdb790664b7d57d2ca3ad7b24f2fa621",
+    "chars": 4767,
+    "sha256": "e86f962293e9b0aa30adb1b6c4fde996cfdc14dcda53f88638c55cd96b41f525",
     "path": "corpus/KIC-DEV-011/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_remove",
     "note": "배포 완료 반영, 대시보드 위젯 항목 제외",
-    "chars": 269,
-    "sha256": "14db3759e71a1b89a7701a8d6a4df776193f681827826700f8a6fc4ed91a3a53",
+    "chars": 4745,
+    "sha256": "b20c5f35f714e7b5c3a11893feb7161227ec3539bda76ebd8f98d10fe5f450a1",
     "path": "corpus/KIC-DEV-011/r3.md"
    }
   ]
@@ -2529,16 +2529,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 417,
-    "sha256": "5df273c87b3a08a1d80174624309d1114ab9119d91f7b6bba85a1fed3b1663b4",
+    "chars": 5374,
+    "sha256": "a384a5523cf89d991766741350c97c7f2ef4b7d32f5ac06c96d926015ef0a4b3",
     "path": "corpus/KIC-DEV-012/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "네임스페이스 변경, 레플리카 지연 기준 강화, 재실행 한도 상향",
-    "chars": 421,
-    "sha256": "8717cd98e3f0464c8f6c57c3d1ffc7c9f1980218482968d22badd36b8306ab7e",
+    "chars": 5378,
+    "sha256": "32b93919df3112ec42d16faad5b952b8810b954e8fd1164630729f68d1cb2b52",
     "path": "corpus/KIC-DEV-012/r2.md"
    }
   ]
@@ -2553,16 +2553,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 331,
-    "sha256": "9ebf40e5a62018506d534f5b72e62fedfc05642d306be772f7fd1a4a1ab50e2a",
+    "chars": 6412,
+    "sha256": "4cc705bb9f27e929124d35897b4c23c9f5366c340768ff71a531f4bd9c24420b",
     "path": "corpus/KIC-DEV-013/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(플렛폼 → 플랫폼)",
-    "chars": 331,
-    "sha256": "a82302a5e0fc7c8f5026ff26ae95dd8ca83f3fd80053622b19b32f9ffce38411",
+    "chars": 6412,
+    "sha256": "b5b827dce0e40753f6c00aa5ce5706155817206435347d5abc1a1885291dde6a",
     "path": "corpus/KIC-DEV-013/r2.md"
    }
   ]
@@ -2577,40 +2577,40 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 414,
-    "sha256": "92eadf1836529e5eca77b3a63ab404ae4dac591ba96c6d6f0c11a7bb458f61f2",
+    "chars": 4603,
+    "sha256": "711eb1c6dbb8afc482e3abae05e1b1f75609a832174632f5c96265639272e6d8",
     "path": "corpus/KIC-DEV-014/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "리허설 결과를 반영해 본 전환일 1주 연기",
-    "chars": 414,
-    "sha256": "199ebec15b1f0edcb0705b1acd708edc60ca2f19dcfbc96cbd54a29174a7adca",
+    "chars": 4603,
+    "sha256": "796a20977de86d3aa660b12e1c341d41ba71dfc82fc891eacc99608e53006269",
     "path": "corpus/KIC-DEV-014/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "예상 서비스 중단 시간 상향",
-    "chars": 414,
-    "sha256": "cde454188ceb880665de008ced0bc98449eb94573cfc6823f7fe364c82499e35",
+    "chars": 4603,
+    "sha256": "b26de35de04c4d7742314b29c0fc7f50475c724b5dc6572e29278cf16ee669df",
     "path": "corpus/KIC-DEV-014/r3.md"
    },
    {
     "rev": 4,
     "kind": "value_update",
     "note": "롤백 기준 강화 및 롤백 판단자 변경",
-    "chars": 416,
-    "sha256": "79231bff71d284f538f69f681277ceccd7d57907468c16fa472a3f28eb1a4eb9",
+    "chars": 4605,
+    "sha256": "b6f74d80c9e3e6ac154dd6a3e3e010fff18c805e06948f80345c20bdf5f26fc8",
     "path": "corpus/KIC-DEV-014/r4.md"
    },
    {
     "rev": 5,
     "kind": "status_change",
     "note": "전환 완료 결과 반영",
-    "chars": 455,
-    "sha256": "0b79935f8b531850efa75231a6d6a6891eb192bf278806a0829cc3c3f8214f8f",
+    "chars": 4644,
+    "sha256": "5a19a4a8fa1e66baf531cd4e657934250311f0c9798080549bc8f418932d3ebc",
     "path": "corpus/KIC-DEV-014/r5.md"
    }
   ]
@@ -2625,16 +2625,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 341,
-    "sha256": "82ae8a39fd385bd511fcdaf2890edbbe8da7dd3a7f5773d00ac7263e3de2fd01",
+    "chars": 6502,
+    "sha256": "3f8e7e03696bc356e367abb5fb86e1f0a7bcb3e8e1a8a8d5e019abb8b59be8f0",
     "path": "corpus/KIC-DEV-015/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "필수 승인 수 완화 및 PR 크기 권장 기준 강화",
-    "chars": 356,
-    "sha256": "9969efec7b470e31325e2b9910d5c6da595d96bd88aec67337cbca3985d21425",
+    "chars": 6517,
+    "sha256": "cb29c0cd6caf9f6cc0e8f254277c6bb00747f49a9f43d2fe217aece9e58a2730",
     "path": "corpus/KIC-DEV-015/r2.md"
    }
   ]
@@ -2649,8 +2649,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 375,
-    "sha256": "e1fe1e09f4095d6e22ed6de3f29206e6d91f5f39d37a1f57d75e4d81b7fadfc4",
+    "chars": 4698,
+    "sha256": "16b6bd8c4eda3cc7cd6371a54526d0ddf11b55f6d810dbdd220ac8cf16f9e8f3",
     "path": "corpus/KIC-DEV-016/r1.md"
    }
   ]
@@ -2665,16 +2665,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 366,
-    "sha256": "709b45b4c521ac640fccc4aa690996b2e98b339a85e9a0f6f37582d2e522896d",
+    "chars": 5145,
+    "sha256": "3ca43f504cba23204532953c4f03fa4d4326b65105f3dad768c4bf1f8054ee3c",
     "path": "corpus/KIC-DEV-017/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "조치 결과 반영",
-    "chars": 409,
-    "sha256": "93bee2439f8c66e36c82fa62a3ca7dabfa30edefb1df1be3ce182610e88535d7",
+    "chars": 5188,
+    "sha256": "0fce87a20f51ed98b666c364e21f7ea449bafcfb8ab6047ed7617fd0b3286a12",
     "path": "corpus/KIC-DEV-017/r2.md"
    }
   ]
@@ -2689,8 +2689,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 492,
-    "sha256": "2f9d3dbd1aeb6a96f2f738ed141a7dad400be45ccc51ac87f21dbace3234e7e6",
+    "chars": 5002,
+    "sha256": "517741cda8e08f6fc9a33b04f00797267a037241b2f86e2db63e6a1885cf5b6b",
     "path": "corpus/KIC-DEV-018/r1.md"
    }
   ]
@@ -2705,32 +2705,32 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 374,
-    "sha256": "1b586e27633445b7338327119947fca0690ecf9facf996132859f0ea9d9263ac",
+    "chars": 4538,
+    "sha256": "abb8d654036328680d6cee88a343ffbd98e4e50d04c5ac8c11729afdb345f0dd",
     "path": "corpus/KIC-DEV-019/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "ADR 승인",
-    "chars": 387,
-    "sha256": "161c704b30491dc05a3a8b3a5f06481b4657de278f523a9e04efde600f3287c7",
+    "chars": 4551,
+    "sha256": "30142fc237b19a7592e450b181da5ad51f0d6e77275f35a9b51fe082648fda86",
     "path": "corpus/KIC-DEV-019/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "비용 절감을 위해 로그 보존 기간을 단축함",
-    "chars": 387,
-    "sha256": "db7be481b563c3c571dbb59c2448fba3e388669f62a7c4e1fa2d64a60669f872",
+    "chars": 4551,
+    "sha256": "e1d3bf7f3ffacc94f2bef4257848b357b7d206f86d35350ced4152a30f4e18ab",
     "path": "corpus/KIC-DEV-019/r3.md"
    },
    {
     "rev": 4,
     "kind": "clause_add",
     "note": "보안 감사 로그 별도 보관 예외 추가",
-    "chars": 439,
-    "sha256": "58853d43d42d1d5826642cfbf1211c9635141b13a4818f95925cd28ba61b63bb",
+    "chars": 4603,
+    "sha256": "7547b2cda95fb6b6938d1fe7058e0378bb871027d74d13fcfa8782402da7311e",
     "path": "corpus/KIC-DEV-019/r4.md"
    }
   ]
@@ -2745,24 +2745,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 455,
-    "sha256": "cc439a8422b215d1c4220578cc7d4d8998c81fa07a2953d301037b2ae87bc400",
+    "chars": 5024,
+    "sha256": "a792004128d59e57f1665c5a16b0cdc142d18a3c4d06f93c359082770309f02c",
     "path": "corpus/KIC-DEV-020/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "INC-2026-0324 이후 풀 크기를 상향함",
-    "chars": 455,
-    "sha256": "3e98809b35cff3f0d254d50c54245a6448b33d50a0d6c16e341cee4d5bd03d58",
+    "chars": 5024,
+    "sha256": "eb1afec09568de7a055845cfba144148eabe10b55309ddfbadc7b539c0c9316f",
     "path": "corpus/KIC-DEV-020/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "클라이언트 최대 연결 수를 상향함",
-    "chars": 455,
-    "sha256": "328b23ec4d97bf2a952e8397ff4b7f57ddab4ee006e1eef83ba8dd52db1fa759",
+    "chars": 5024,
+    "sha256": "1f2a9eeb109d02aaae01265629ac48ed39398fce3a9ad637c5c04109ed73aa32",
     "path": "corpus/KIC-DEV-020/r3.md"
    }
   ]
@@ -2777,16 +2777,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 373,
-    "sha256": "2698d43efef3f2d325ed6895f7aa49ab500b53cdd5b8605a05f841ae248b1103",
+    "chars": 4705,
+    "sha256": "227eaa0a7ce8bd17c1137f3f7045733f4bde254d48734a271e46c8462d8c8d10",
     "path": "corpus/KIC-DEV-021/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "원인 확정, 담당·기한 변경, 종결",
-    "chars": 465,
-    "sha256": "3026ff5835de1248cd7c59c5d718c3de02faebbf565f3dcb2c8ee03bdfbd2dfd",
+    "chars": 4797,
+    "sha256": "c86443d4c6e19932e405d2e765d6c3462c82d20c88a56e20717766667eacd14a",
     "path": "corpus/KIC-DEV-021/r2.md"
    }
   ]
@@ -2801,16 +2801,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 375,
-    "sha256": "af6edc8c9e0197b455adac46250c0aef7a4d09d5f0db67788a525109bae5503d",
+    "chars": 5359,
+    "sha256": "450f8acf72264bcf2520d6230744b33ab088a0800e43dcbd2e4f9711a9e28f4b",
     "path": "corpus/KIC-DEV-022/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 기한을 연장함",
-    "chars": 375,
-    "sha256": "8d400771fb05ed19c0fd6c2168144871c97f44a0d7b1e0f13ca19c4a53b332b6",
+    "chars": 5359,
+    "sha256": "9a28f1d4a3e4f0cf21680b4fee5d1f64602a5bc4abd3d440b10674a20e9bdb5a",
     "path": "corpus/KIC-DEV-022/r2.md"
    }
   ]
@@ -2825,24 +2825,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 507,
-    "sha256": "e967554fdb9363aba6dbb0682d3ee641a79e89db360e369972954b9c67021bd4",
+    "chars": 6653,
+    "sha256": "60d28b3234501650a2288f29727d19bbbf27eb2528385b9fcdf1658169e10779",
     "path": "corpus/KIC-DEV-023/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "레이트 리밋 상향 및 캐시 시간 단축",
-    "chars": 507,
-    "sha256": "11afd6a9385b08c1d37f6c516139cfda6b262e7759210d9bb37e33c55fddf184",
+    "chars": 6653,
+    "sha256": "4f71d5d53b6ff431fd5493ac1597a01bd874f173f19bf450d6eafd011bfb79b4",
     "path": "corpus/KIC-DEV-023/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "include_zero 파라미터 추가",
-    "chars": 568,
-    "sha256": "ef0fa59bb279c9b9f2af13ba3b13a38efacac5825a5b89d8600f44f12367a9a0",
+    "chars": 6714,
+    "sha256": "d7aa6ca8e122edd83bf3cac2fbcac1ae3aefcd02496a48b9186b519779c3bdba",
     "path": "corpus/KIC-DEV-023/r3.md"
    }
   ]
@@ -2857,32 +2857,32 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 421,
-    "sha256": "bcfe92c3fa001a87830264e4db33d2edffbdbf029d37472681aa585ca582bc6d",
+    "chars": 6539,
+    "sha256": "2d63a8e60ce2f75806376f05050bdd9a9f7d67ee61244ea7102a57728d95a3ee",
     "path": "corpus/KIC-DEV-024/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "수신 타임아웃 연장",
-    "chars": 422,
-    "sha256": "e557ea28bb4b3354f5f3c2ad7dbc8ffedc030ee358279475ca78007cf4558044",
+    "chars": 6540,
+    "sha256": "f3fca7e27b44e328f335e94530cc0533c73a2f47c49ff2580c400d0db2ac33fe",
     "path": "corpus/KIC-DEV-024/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "inventory.adjusted 이벤트 추가",
-    "chars": 456,
-    "sha256": "c19181f52b776696908aa12fecb85fe86d05ecd28a7e28361da6eb107bcc18cf",
+    "chars": 6574,
+    "sha256": "7ec78ce0de37c55c607256ea9fa8c586a3f109c3bb94ce033c121a4687934afa",
     "path": "corpus/KIC-DEV-024/r3.md"
    },
    {
     "rev": 4,
     "kind": "value_update",
     "note": "재전송 횟수와 간격 확대",
-    "chars": 468,
-    "sha256": "1c300bf9202696551f7965a512634150ef983c84af8aac838a8f47bb7849e64a",
+    "chars": 6586,
+    "sha256": "4840160a1949f0f2b056da493c3a4e5e6bd94bdc8ab7888f76aa32a028990ede",
     "path": "corpus/KIC-DEV-024/r4.md"
    }
   ]
@@ -2897,16 +2897,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 247,
-    "sha256": "ee8519fd784c69b73710ed7e28716e3e25b33f2456f94798df82631a526356e6",
+    "chars": 6327,
+    "sha256": "2481a29e295924a95a58586df0889142f7401c80a52fe17e24376a824979d4a3",
     "path": "corpus/KIC-DEV-025/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "Safari 이슈 해결 반영",
-    "chars": 252,
-    "sha256": "bbf4fb9f80a2f892725b8b76e68ea0dee8f530e908265fe6b08bdb19b55ea587",
+    "chars": 6332,
+    "sha256": "c96c94e3be0f2c66f471c580449f4353c073cd40ccf46420fe887ccb175f69fa",
     "path": "corpus/KIC-DEV-025/r2.md"
    }
   ]
@@ -2921,24 +2921,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 507,
-    "sha256": "ddc381fa7c36ea8f13f48935743ae556c3a9266fad2505b025567a222995f04e",
+    "chars": 5942,
+    "sha256": "f2b4b472bc6ac827918b8a972b155f1458f1b6e909a6f1555f52e55ad306772d",
     "path": "corpus/KIC-DEV-026/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "복구 시 레플리카 수와 RTO를 현실화함",
-    "chars": 507,
-    "sha256": "31ec2051436afaabe4597339abefe7733bfe79b075f9643ed530d67149759439",
+    "chars": 5942,
+    "sha256": "effc3cc753e8feabd71d6fcce75dfbeb6031471968af4737ca0c02efcd9383ff",
     "path": "corpus/KIC-DEV-026/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "수행 권한 범위를 1차 온콜로 확대",
-    "chars": 507,
-    "sha256": "75d9909c52412b50fa8d981012f21dac493581716072b0c2c485c65440d93237",
+    "chars": 5942,
+    "sha256": "0602a00f56fa007033b97808ef1f53103b1d8ae926b57382403a9d6a03eb5592",
     "path": "corpus/KIC-DEV-026/r3.md"
    }
   ]
@@ -2953,16 +2953,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 349,
-    "sha256": "4066a48828ff7b03f2ad04d9deafefb6c6da00349c3adc8021e1cb476b512fc2",
+    "chars": 4459,
+    "sha256": "a07ab02fde79fbf7d41ddda874e4863193671748c6d68b71d1ddc9def39c2089",
     "path": "corpus/KIC-DEV-027/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "5월 예상 비용 참고 항목 추가",
-    "chars": 395,
-    "sha256": "8119984170c4d7589b648f5c8fb1f1ee93c293328ef95954d1f5b429ff1c390d",
+    "chars": 4505,
+    "sha256": "ab99c2f864704d1e97baaf9425ced8ef1292f6952727ed7d7baeff73726b5fa3",
     "path": "corpus/KIC-DEV-027/r2.md"
    }
   ]
@@ -2977,24 +2977,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 297,
-    "sha256": "1b8671e7d8b0afa172b18733b77f252737696093e76e7bc7bfae8a715efeaa00",
+    "chars": 6131,
+    "sha256": "d3c293bb2edf79438e1ab925aafe73b2845b85858476b1a5d77d7d54fb330c55",
     "path": "corpus/KIC-DEV-028/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "카나리 관찰 시간 단축, 자동 롤백 기준 강화",
-    "chars": 299,
-    "sha256": "dfe053733d4f448d108aed45d7c68f88ec2ae655888cedefe039c735a47819b6",
+    "chars": 6133,
+    "sha256": "c913ff00e6cc0cc860774a6262319293e06a3c1eb7da9c39ff097dd608bb7d41",
     "path": "corpus/KIC-DEV-028/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "긴급 배포 예외 조항 추가",
-    "chars": 353,
-    "sha256": "470885e8ccd5efdacdd26879a9f827674e2b648821a539745a27e361aa3fa4e6",
+    "chars": 6187,
+    "sha256": "7b8c1f0da1f68dde0c7a534df15d331848b9c67c4455fad8d898ac17d1b7aaaf",
     "path": "corpus/KIC-DEV-028/r3.md"
    }
   ]
@@ -3009,32 +3009,32 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 1468,
-    "sha256": "7f5c7cd75b9f894d45e2e30dda298e9ae91d5af533bb40538b8a1aea68af7136",
+    "chars": 5980,
+    "sha256": "7633b133c64b693b14871e80ba237fbcad6f614edc9261f374a30eaf75584832",
     "path": "corpus/KIC-DEV-029/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "오픈API v3 공수 증가와 재고 동기화 일정 조정",
-    "chars": 1468,
-    "sha256": "ab2016f1dfeb57bb36d53e6f750ac5fef116c8d04d4f100733aa19e6ec117e51",
+    "chars": 5980,
+    "sha256": "3e95053ff133c636b70361589ca31eb5bd5bdc3804919e2a0dd37ac62820bf4f",
     "path": "corpus/KIC-DEV-029/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "완료 항목 섹션 추가",
-    "chars": 1531,
-    "sha256": "cfc49b1a396bfda9acff16efb8f457d10a410ba78356ecc456d02238744534b1",
+    "chars": 6043,
+    "sha256": "818e0dd04e1512f32ad037f6649ffe5facef45509af3d80a7a84c2578dc5a6a8",
     "path": "corpus/KIC-DEV-029/r3.md"
    },
    {
     "rev": 4,
     "kind": "value_update",
     "note": "PostgreSQL 16 전환 공수 확정",
-    "chars": 1531,
-    "sha256": "c4de8ae00369ba3e2db0fa2165aa4865fab4ee294264f3626048ad1dbc81e246",
+    "chars": 6043,
+    "sha256": "e56e3be10dc545ba640bbc188d8c5bcab747365a7758249e758ab551f7c9a028",
     "path": "corpus/KIC-DEV-029/r4.md"
    }
   ]
@@ -3081,24 +3081,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 399,
-    "sha256": "e8df3df4280ccc61a71fbb161ca4298d6d50a67342b5835c6a027d1153d42e5e",
+    "chars": 5706,
+    "sha256": "0fb7e376230d08ed4ee0a3900c2ab1e5c9a64094b7d222b44fdaa39aeff264c0",
     "path": "corpus/KIC-DEV-031/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 기한 연장",
-    "chars": 399,
-    "sha256": "1dca2d89701fece74c39a887576f141005abc62259971cbbf593e8a183f07c36",
+    "chars": 5706,
+    "sha256": "3045346f384b7ad583a03333324ba2c21a455b494eeb1455a30a9725a8cdfcba",
     "path": "corpus/KIC-DEV-031/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "재발 방지 담당자 변경",
-    "chars": 399,
-    "sha256": "e573225e7370c73a922292d9bd576d3221e269b1bf7314d1d52f64b0f378d1e1",
+    "chars": 5706,
+    "sha256": "a7ecf1b54a1877a5a8ae15eb96a95a6e85598e83444f13b8a197d9805f409aff",
     "path": "corpus/KIC-DEV-031/r3.md"
    }
   ]
@@ -3113,16 +3113,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 411,
-    "sha256": "341ccedd4731890448f74304e8d124eef107458fee6188a0a76535c46bbbef78",
+    "chars": 4892,
+    "sha256": "8a351e8bda1df4facf7ab91cb9a0566c6391f62e84d71e5dcc7dd74ea5d3149c",
     "path": "corpus/KIC-DEV-032/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 기한 연장",
-    "chars": 412,
-    "sha256": "81f93cdb4b7624af28c666ef7e5de6fddfe8aa833c0242acc69c4a91db66acc2",
+    "chars": 4893,
+    "sha256": "c0767b634b0540d4f788e680245828d39d4811834ebb41a14330e5d3089c86cd",
     "path": "corpus/KIC-DEV-032/r2.md"
    }
   ]
@@ -3137,16 +3137,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 376,
-    "sha256": "947d3708d017a77e2db92a3f41f20aafee979a9e96cc4f4fe1ae847b13999c50",
+    "chars": 4193,
+    "sha256": "4bbd589c8c32f434255792aa96299293cc0593a21fb81c9829c2c6e512963d28",
     "path": "corpus/KIC-DEV-033/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 기한 연장",
-    "chars": 374,
-    "sha256": "9dbddf2c486b1c1d884abcc926c8c249e0adc214886bfac9b4ed7657087f01d6",
+    "chars": 4191,
+    "sha256": "2d970840aac312fe74710a5eb8786f3d734d2fd5e56964b7ba2dc5830d6d722b",
     "path": "corpus/KIC-DEV-033/r2.md"
    }
   ]
@@ -3161,16 +3161,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 401,
-    "sha256": "dc520e8b66ebcb4f076d1cd5df0e3a20e41e7e6dee1064c43745de260050bc55",
+    "chars": 5408,
+    "sha256": "942ef8b17aa764b78889fe3379c4eadbdccbf43ff72676e42b2f83bc353d2981",
     "path": "corpus/KIC-DEV-034/r1.md"
    },
    {
     "rev": 2,
     "kind": "status_change",
     "note": "원인 확정, 기한 변경, 종결",
-    "chars": 447,
-    "sha256": "dba81b2f489d95e1798751140fd1f5fc6252b4f6cd637f5461c324a57148f833",
+    "chars": 5454,
+    "sha256": "d74e17ca8f144097bc0a34eb3cdb141e2159162604e59e694c3b8cbfa9c16fcd",
     "path": "corpus/KIC-DEV-034/r2.md"
    }
   ]
@@ -3185,16 +3185,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 391,
-    "sha256": "6ab2ab9edc8c00d29530e4a25464a0275c052a64428d14134d4b004eef30105b",
+    "chars": 6395,
+    "sha256": "9343b4f62736b1239b3856e6803b9927fb0bc43420b437a050bdf0cea1545897",
     "path": "corpus/KIC-DEV-035/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 담당자 변경",
-    "chars": 391,
-    "sha256": "e581d9100cbdb5153845b872b40817cc0f848a0a9b9e57aefb092e978a5551fd",
+    "chars": 6395,
+    "sha256": "1dd68d7734a03d8ce5050174cd2d84e85682f5733ce102a6de125775dab4bdda",
     "path": "corpus/KIC-DEV-035/r2.md"
    }
   ]
@@ -3209,16 +3209,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 396,
-    "sha256": "f4f8e0ebed63067003495c6c9bda291d10b126765322f9af00bddb7c88980ff0",
+    "chars": 5960,
+    "sha256": "d48b7046640ddd3256be34e6c57143404a8a7dcc4293a2997f7f6fe04512f6d1",
     "path": "corpus/KIC-DEV-036/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재발 방지 기한 연장",
-    "chars": 396,
-    "sha256": "a421131279f4314803cae2f5b7f1a054f47c8402054660ab7310294cd6b603cc",
+    "chars": 5960,
+    "sha256": "82e1ba5fb1023326d864d20e3dc127a894a3c9c6ef632621451b95d1d1c9e64a",
     "path": "corpus/KIC-DEV-036/r2.md"
    }
   ]
@@ -3233,16 +3233,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 218,
-    "sha256": "38dbfed6c8978ad084a8f32d728fec8f7c2f2b54ca72802acca6feea99db8850",
+    "chars": 5397,
+    "sha256": "b7f0fd32071354607bd764e1ca556436d573691b52a4f63ce7e11553b6ca270c",
     "path": "corpus/KIC-DEV-037/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "알려진 이슈 해결 반영",
-    "chars": 231,
-    "sha256": "eb4396b02325609f5c622bbd3607cbade749e9d0fd87096a52a134d7ac1f6c4e",
+    "chars": 5410,
+    "sha256": "07cca2cff96049afa91fd064b2427d86ecae81e89e9275841882535bbc89f789",
     "path": "corpus/KIC-DEV-037/r2.md"
    }
   ]
@@ -3257,16 +3257,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 295,
-    "sha256": "dad6274b63788f264e965c1683866ee2e48d1c347cd4c6ccc40e10ab2b68c3c1",
+    "chars": 4130,
+    "sha256": "0132cb2ef600e6463e0f93ee14e4cdf7cda5844abc3d4a543cd9e294ae5b0c21",
     "path": "corpus/KIC-DEV-038/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "알려진 이슈 수정 완료 반영",
-    "chars": 293,
-    "sha256": "12f01a8dbd7ff4894d27497b1ffa058075ab6e5f231e293f4ce2bbf4fcb69fd2",
+    "chars": 4128,
+    "sha256": "97a4524a597c0eb0e857de626d4f45d93db3361c907f000bb0cb66f5c6010c2d",
     "path": "corpus/KIC-DEV-038/r2.md"
    }
   ]
@@ -3281,8 +3281,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 202,
-    "sha256": "05b8345a0c1a0bc8f75b9aba27870981c0bbbd024635e373b055ac4a69506765",
+    "chars": 4087,
+    "sha256": "5df2f98716e460edea0948d950ace51a3c728056fd2cc98432967fe97466b852",
     "path": "corpus/KIC-DEV-039/r1.md"
    }
   ]
@@ -3297,16 +3297,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 214,
-    "sha256": "a1fd090ed31e6b9d44b9e0b1bbfbeed4c59d16647b2f3fe21fa0bd94462c8fb6",
+    "chars": 4026,
+    "sha256": "4fc6fc6930745df7be8a00184ccf9ba941bcc208492bbfa3d43ab5fe94f79fd4",
     "path": "corpus/KIC-DEV-040/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "알려진 이슈 해결 반영",
-    "chars": 221,
-    "sha256": "06ca97882457860b78abd4584a4a12c41f339b5b3a30523264a10e364978ac25",
+    "chars": 4033,
+    "sha256": "398fe08966ce0244d6a31ff95b1c16ceace1c7fe92b963cb92d4b148744c4f38",
     "path": "corpus/KIC-DEV-040/r2.md"
    }
   ]
@@ -3321,8 +3321,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 197,
-    "sha256": "68c9d61d1e215c6638e96e35fb70096e18d58b7d8276376d2d9716cd7f4ac6b0",
+    "chars": 5110,
+    "sha256": "ce4183b92aea81ccd23deb641f3e4b6db012c529fe8ac55f484761dd4230e859",
     "path": "corpus/KIC-DEV-041/r1.md"
    }
   ]
@@ -3337,24 +3337,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 180,
-    "sha256": "c3503cbcd10b9a5ad12f0c2464bccbb1717ca3b82531eee766ffc9ccce75f917",
+    "chars": 4423,
+    "sha256": "4a6353586dd5988676c468f8d5d0be2b1daf5d4eeba3975e16a15b2f5e0b3b73",
     "path": "corpus/KIC-DEV-042/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "롤백 사실 추가",
-    "chars": 227,
-    "sha256": "40ed5317134208e010784738ef87365ab59a73efb05d4b0319f5b58b4d5e7c41",
+    "chars": 4470,
+    "sha256": "2f84ce7e4c4b711cb63475bcee6bfa388cfddaea150211b517af726c4489f10e",
     "path": "corpus/KIC-DEV-042/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "재반영 내용 추가",
-    "chars": 250,
-    "sha256": "ec4625a6721959b7de4dfd0a47d7e2a5b31a1d56650fd7c9575f0f508ef78dd2",
+    "chars": 4493,
+    "sha256": "5393ffa010f72a2ef4f5072b54441554820b708a39da5c9ef2d9789b44786f8e",
     "path": "corpus/KIC-DEV-042/r3.md"
    }
   ]
@@ -3369,16 +3369,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 304,
-    "sha256": "314b6085233ad5b178face0405f67411f486cbf0dbe7811656811709b956678a",
+    "chars": 4377,
+    "sha256": "f523430b50f5061e5026b1d5c0d38fdd9d3c18ea8ca8d9c6b7d19362b850e67d",
     "path": "corpus/KIC-DEV-043/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "저장소 수 추가",
-    "chars": 332,
-    "sha256": "36cdbe4d08051a8c289dff93325b938341e354274765f046f658595525cfea55",
+    "chars": 4405,
+    "sha256": "4534139e76964926c6dacd3f4285e8fa0b5c6219bee768ec9ecf9e976a031f3e",
     "path": "corpus/KIC-DEV-043/r2.md"
    }
   ]
@@ -3393,16 +3393,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 283,
-    "sha256": "fa84bebad4fe9244748782bc43c4cf9d654e7070d7a8634aeef0f9648422ffbd",
+    "chars": 4526,
+    "sha256": "d41019b73437d8dcb4fe10669ce288b103649ee122d72cd6a53c658246694954",
     "path": "corpus/KIC-DEV-044/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "DB 버전 표기 변경",
-    "chars": 320,
-    "sha256": "717ebbbd893b4859c76bb256e234d9b98d281cdd7cf71e7bf582932ed2abb5e0",
+    "chars": 4563,
+    "sha256": "51e8ad7c34fe3df82f9fd3793c40202492aefc5c8d0d7c90670e78a0c4467557",
     "path": "corpus/KIC-DEV-044/r2.md"
    }
   ]
@@ -3417,16 +3417,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 336,
-    "sha256": "7989619bb4846fcf10928191c08dac7d8d5fbef9342ff5b85781a09a50997082",
+    "chars": 4584,
+    "sha256": "8c43796f52a9fb11e527ed370ab4fb7a9d54e3302feac730a426564744ad9e40",
     "path": "corpus/KIC-DEV-045/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "시크릿 재발급 절차 추가",
-    "chars": 359,
-    "sha256": "ff0d6fdb9da8819e79fae260c471a4a5deb6aa1078e647b69241ab84a80bbf43",
+    "chars": 4607,
+    "sha256": "2d8b09a05f5b87433eca70f004ca8046942bf35192ef0542a8d699f1d8a45fbe",
     "path": "corpus/KIC-DEV-045/r2.md"
    }
   ]
@@ -3441,24 +3441,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 282,
-    "sha256": "ad7e5ec09eb48adb310c817f6a41fdf07ae05c6451fb6771a6da699a8f13528e",
+    "chars": 4172,
+    "sha256": "94035876fa841445bd1cb79d57cfcc6ec05f850db0ef1c7b47535c48f4d90935",
     "path": "corpus/KIC-DEV-046/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "이전 버전 지원 기간 연장",
-    "chars": 282,
-    "sha256": "458a1122725deccd504d99f9d4f7dfeecdd1117cb9927c0fbb9f8414d2a0f183",
+    "chars": 4172,
+    "sha256": "c808a703a4f6ac2fb10fa15f38fc5e49f6dda6ced1a318e05cbe7fc66dca7e34",
     "path": "corpus/KIC-DEV-046/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "폐기 예고 시점 앞당김",
-    "chars": 282,
-    "sha256": "74c0108b54fc9d347ae1514bdba1ed1f1499932253028662f75e319c04501211",
+    "chars": 4172,
+    "sha256": "e463ab58b17d27e6dfdd649945e9bacf325a9d4966d70c208670154fee6c9f18",
     "path": "corpus/KIC-DEV-046/r3.md"
    }
   ]
@@ -3473,16 +3473,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 315,
-    "sha256": "0355c8a4fb0e59fd61eb764731df51f4ef9e00afed329b174f18b49ac5956f88",
+    "chars": 5172,
+    "sha256": "a988122579050e43b638168e434a1a154f8773e05fa733b868e954eda2ae3d18",
     "path": "corpus/KIC-DEV-047/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "절감액 실측치 반영",
-    "chars": 320,
-    "sha256": "cd83fa123aa413fafb5a94d89df1a6f519eb525a3a11ddcb0ebac1f75f4a56aa",
+    "chars": 5177,
+    "sha256": "1d0dbd44bfd76c71805cd40e21e772a1315995c77bc085597c58d240bcd951a4",
     "path": "corpus/KIC-DEV-047/r2.md"
    }
   ]
@@ -3497,16 +3497,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 309,
-    "sha256": "6e01c79bf3502ea80eef5903429c3aeadc6b194d5da7165545df60e70e606db3",
+    "chars": 4609,
+    "sha256": "26348974f5fcb877e3e406fa0638e9f5b9253e22abd9b1abea350eca76c9f74f",
     "path": "corpus/KIC-DEV-048/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "참여 인력 갱신",
-    "chars": 317,
-    "sha256": "b0e416dada3a3577ea7eb37a03f55333e608191aedaaaa2fd8e04ef19b34b33b",
+    "chars": 4617,
+    "sha256": "305d3a5a9ec69bd944561d82c896ba21534f579b5513dbce999b9a22c59204a3",
     "path": "corpus/KIC-DEV-048/r2.md"
    }
   ]
@@ -3521,24 +3521,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 405,
-    "sha256": "ffb628cf15d300d611211da607dd468fc22fac67286b1fa7b2656d6306a66a14",
+    "chars": 6142,
+    "sha256": "a167133554471652967329c294abe12203e3ea3de8174ce48116447459d4f1cc",
     "path": "corpus/KIC-DEV-049/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "레이트 리밋 상향",
-    "chars": 405,
-    "sha256": "8cbad24164dd742a690e05ee7af81ff4a5bba32875ba1f97ff9bb650c81d22b6",
+    "chars": 6142,
+    "sha256": "3b249445e008e1c64852adfbccce932c15381f5d9d25ba38a61b771cf8b28111",
     "path": "corpus/KIC-DEV-049/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "429 응답 추가",
-    "chars": 440,
-    "sha256": "5dff5eacb4978c387dc44516d44de4d535ba497b7636b3c542ee27d009d58dd4",
+    "chars": 6177,
+    "sha256": "44b3cd1aee8b3f8780e162e99e9ea582224232c7cbfb586c88d4060580a1d0ab",
     "path": "corpus/KIC-DEV-049/r3.md"
    }
   ]
@@ -3553,16 +3553,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 286,
-    "sha256": "fc883fdf56882048cca70b28e2ce904e0d9b2d12ee70f5fedc9ce77afcdb0de1",
+    "chars": 6456,
+    "sha256": "48ca0388619e359390f3aad23ce8dd48a395c2f5d46d72cff53f5447d5a5f6d9",
     "path": "corpus/KIC-DEV-050/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "취소 사유 최대 길이 확대",
-    "chars": 286,
-    "sha256": "00e98cb22009faa89496889a0a86710b83c19c40ecc0dd461e40308702bf69a0",
+    "chars": 6456,
+    "sha256": "6c895039bceeae4ea7b1555d5c0e385e3aa7e02ce9447388fec19ea29762c8f3",
     "path": "corpus/KIC-DEV-050/r2.md"
    }
   ]
@@ -3577,16 +3577,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 225,
-    "sha256": "fb1d4c3f081c763ab7143d55687b8dd1efbace3e629d24a9bf8c8cd72dd8384c",
+    "chars": 6925,
+    "sha256": "71dcac854a01e34dad921f908a93cbe50c0d9525bc5018f3dd2c78d14f0dda08",
     "path": "corpus/KIC-DEV-051/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "최대 페이지 크기 확대",
-    "chars": 225,
-    "sha256": "a116ed77d07d3331e8b5309c3e39e6529c68bbb75c65ed940eaf5c91806a6bf6",
+    "chars": 6925,
+    "sha256": "b28fc34ce50f7451c3e3971f58ecdd18c672484664eb2407b3243070214ee28b",
     "path": "corpus/KIC-DEV-051/r2.md"
    }
   ]
@@ -3601,24 +3601,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 354,
-    "sha256": "a38ad5c919f2a352397a2f6ddff69671d4bff801e52df12292aedef2b6b880c4",
+    "chars": 9216,
+    "sha256": "08f3ea3975d7b31f761434eea26d71ce46285c272622996098f04a65dc289ab5",
     "path": "corpus/KIC-DEV-052/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "레이트 리밋 상향",
-    "chars": 355,
-    "sha256": "ece7e71670653fccb3b4714c576a71edb7fb204a157948eeabab463dd061bc2e",
+    "chars": 9217,
+    "sha256": "57d826dd41f460cb7853178363d62fecc2e31e9d9eac49f0f2296b899df640bd",
     "path": "corpus/KIC-DEV-052/r2.md"
    },
    {
     "rev": 3,
     "kind": "status_change",
     "note": "베타 종료",
-    "chars": 355,
-    "sha256": "cb741a45a7799ce5242fce67edbba095b18890ca08aceb0d2d7ce4a0ae08f537",
+    "chars": 9217,
+    "sha256": "0b8757293972c2991b856b8249e669a101de3c0a205fe4e817d2b8492222de70",
     "path": "corpus/KIC-DEV-052/r3.md"
    }
   ]
@@ -3633,16 +3633,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 291,
-    "sha256": "a939122dcc99d8f4375406a0099dd285791a7f15dfa6b4661dc7a9b68cc099ed",
+    "chars": 6630,
+    "sha256": "88bead9f8024bd6e201185b577e4f6acaea0bea65fd519c06c3067cf1f7a1868",
     "path": "corpus/KIC-DEV-053/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "캐시 시간과 조회 가능 기간 확대",
-    "chars": 293,
-    "sha256": "2a37fb49337f57fc76619e42fa94a1d21a72671cf7c59473fb408a662f4d927f",
+    "chars": 6632,
+    "sha256": "530818f752105c0f4958aa70ba95a71c5080e9fdce4956667b149e3cf20a7fcb",
     "path": "corpus/KIC-DEV-053/r2.md"
    }
   ]
@@ -3657,16 +3657,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 330,
-    "sha256": "86e869043517b2a3d94431ca82ef8b2eefb2598a5463882845c96805e5a958f0",
+    "chars": 7063,
+    "sha256": "a23309fef17155a820e1579710db3f2fa19e5d057ef2418ea2b531cbd494a31c",
     "path": "corpus/KIC-DEV-054/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "증설 워커 수 상향",
-    "chars": 330,
-    "sha256": "a7e13a0fed75c8ec0a87b4769b27720db4027fbc925a7a9e6ef063a0be2ff570",
+    "chars": 7063,
+    "sha256": "feb2291bc49abce60a55ab2e26d5a0c57de66e763e6cb0cd0173b2e44d208526",
     "path": "corpus/KIC-DEV-054/r2.md"
    }
   ]
@@ -3681,16 +3681,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 321,
-    "sha256": "d7585eb3bf63a2630bb73c32c42fe7dff6a253f289256b3a0bc8cc77a367833f",
+    "chars": 6418,
+    "sha256": "8ac181ae882160bc35a34da5ed46e71564d9d80011fc5b55db1c3acd2c8e6276",
     "path": "corpus/KIC-DEV-055/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "롤백 후 확인 시간 연장",
-    "chars": 321,
-    "sha256": "818a15bc2497c8eef447ea07e261f245b28713620151407a4f956b0a83a773bf",
+    "chars": 6418,
+    "sha256": "0f627ed53faf39ebdec4db763db9468ceba44580535e0eb5553ec99486982877",
     "path": "corpus/KIC-DEV-055/r2.md"
    }
   ]
@@ -3705,16 +3705,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 251,
-    "sha256": "ce5510fa9bd1ff0ed52aec40a9e6406121c5599b20491f2c116ab3e8dd0deff3",
+    "chars": 6696,
+    "sha256": "d1a5d45a81b6263da3bd8808c085b40b52e01fed3d7a10da07b2e4e39e9b7eb2",
     "path": "corpus/KIC-DEV-056/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "영향 시간 단축과 수행 권한 확대",
-    "chars": 251,
-    "sha256": "8ec259c3692842fdf1f18a60b4d4048ec9b7676e55eace7c68a709999729a7e3",
+    "chars": 6696,
+    "sha256": "04c67c15d92384138182f319e9b338b0759f2b4a71981d812d77d8791f89a0ff",
     "path": "corpus/KIC-DEV-056/r2.md"
    }
   ]
@@ -3729,24 +3729,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 268,
-    "sha256": "145e02c76a352bb9aa66829c29959a68286a7d52fa46925599dd4a47c4c94149",
+    "chars": 6051,
+    "sha256": "9e8d641852d9c2a5e61a320ea8f5a0a0bf052cdb326e8d93bdf8dc3822b7ba34",
     "path": "corpus/KIC-DEV-057/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "PostgreSQL 클라이언트 버전 상향",
-    "chars": 268,
-    "sha256": "13e29ae2cd3d1341291c32c8b752791c6443abb3629699a9d75051f9679fb6f9",
+    "chars": 6051,
+    "sha256": "eba1a04aa0c41cee9eb6b018f313dff38f2aa00060f55b4c4ea45fd645c5c624",
     "path": "corpus/KIC-DEV-057/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "Docker 최소 버전 상향",
-    "chars": 268,
-    "sha256": "aa45ba330938b3155d4a7cb51364990a8d9b30a83d068d1e825445172ef5e4f7",
+    "chars": 6051,
+    "sha256": "496b96550eb0e7b98024b9ceace0290e125e4a49d4907a004cdfbbe3aef0543a",
     "path": "corpus/KIC-DEV-057/r3.md"
    }
   ]
@@ -3761,16 +3761,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 274,
-    "sha256": "3217eaa4a7de10e6f1f1e8e7c6e176e9f9022dd60fa5e5341f1a50818e8d8ae8",
+    "chars": 6791,
+    "sha256": "f0a3e709c6b7afa4f2cbdcc37fb29479b439d7a5fccecd19f2c849c2ea09dad0",
     "path": "corpus/KIC-DEV-058/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "마스킹 확인 항목 추가",
-    "chars": 296,
-    "sha256": "c4f66f223802baad0d9dab092de402997b44727694c7f5fe734c9f9571dc97ed",
+    "chars": 6813,
+    "sha256": "83c7527c14f77aa204b42dcd38b3ef3924ff63066877eb2e50fa4c6b5fd671ab",
     "path": "corpus/KIC-DEV-058/r2.md"
    }
   ]
@@ -3785,24 +3785,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 443,
-    "sha256": "8069365911c56e2cadd6d017e3e7b05f5d8615dcffbfcce6d046a088a8222d50",
+    "chars": 5277,
+    "sha256": "9c19a35ccdf6e1271e0774a3b16c35bf7ffdbe3d41c6a60d3547c11f6f19c286",
     "path": "corpus/KIC-POL-001/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "연차 이월 허용 및 본인 결혼 휴가 확대",
-    "chars": 473,
-    "sha256": "aadbc19917ce6bc066b7a12412eacebf1487706b133157a1d083557e78bf0c79",
+    "chars": 5307,
+    "sha256": "fb3868e12eb8bb44f8f3e8e71042c28a507d48ea72ec642a13cf1ae4c5fbf2c2",
     "path": "corpus/KIC-POL-001/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "이월 한도 축소 및 배우자 출산휴가 확대",
-    "chars": 473,
-    "sha256": "ef256d0b814cb82c9af1bf95508da6eb01649dab76aedd9bef689d60182d69f6",
+    "chars": 5307,
+    "sha256": "ea2f341a6177776c51737a9d14d283cd85434b3559e8f061c4d283526ce32348",
     "path": "corpus/KIC-POL-001/r3.md"
    }
   ]
@@ -3817,16 +3817,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 319,
-    "sha256": "3562ce024e92a6900f0f3f840a18983b44bfcf53ee3908d54fcb4b9fbe568cb0",
+    "chars": 5112,
+    "sha256": "5a429a71670ecd364f7b9fc644f7ad9305f35d5de32f13202eb5eed88bd7e148",
     "path": "corpus/KIC-POL-002/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "재택근무 일수 확대 및 코어타임 단축",
-    "chars": 324,
-    "sha256": "3926d895ea24890f104071398e68fbf924cbdf8a4d868fac01f01e62e52df1e6",
+    "chars": 5117,
+    "sha256": "085d5a32fc56a4e6d4a292b65f453c99276932a5dd8ebaefaf898948d9a5b253",
     "path": "corpus/KIC-POL-002/r2.md"
    }
   ]
@@ -3841,16 +3841,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 363,
-    "sha256": "85d74a87393d145a7e299894414d4caec7f55874cf8ae5f8f921300ff4307727",
+    "chars": 8125,
+    "sha256": "653aeb6cc6bb5162949ffc1d92e842e0aec481d2963bae0401a0423bce8c285e",
     "path": "corpus/KIC-POL-003/r1.md"
    },
    {
     "rev": 2,
     "kind": "typo_fix",
     "note": "오탈자 수정(다증 → 다중)",
-    "chars": 363,
-    "sha256": "e8a6579a74c8450351dc20f0e92d78b6c2719760b7764030692d55cdb7af87f9",
+    "chars": 8125,
+    "sha256": "73d0a06ebd9572fe539cb22f8e52370e0543c9f9b9f1059ee12af27367507c17",
     "path": "corpus/KIC-POL-003/r2.md"
    }
   ]
@@ -3865,16 +3865,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 363,
-    "sha256": "412c83e757a35d71d770ce6d200669fc218af3ba445eb69e73e48af2b5049f81",
+    "chars": 6531,
+    "sha256": "e0f3e00cfea8054aa25dbe40f7405cbdb33d86cae1a222be42cfba691d230a71",
     "path": "corpus/KIC-POL-004/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "개인정보 보호책임자 변경 및 파기 기한 단축",
-    "chars": 368,
-    "sha256": "691186deaddf7f72ec4b93e17d84dcf55ffb5355ab5e4fd0e9a98a335144b389",
+    "chars": 6536,
+    "sha256": "f068909680a3e6d0411261cde6f5d8a9e99784805c2ebe221bbfd23ff10bab57",
     "path": "corpus/KIC-POL-004/r2.md"
    }
   ]
@@ -3889,16 +3889,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 314,
-    "sha256": "af85f6cbbd2559e90a23f2669d03321086fa35b15e0aca26d50623ee8f3f4000",
+    "chars": 6434,
+    "sha256": "cfa0f1c531edc4e41247732562cd69fa9c64d65e3bcb9aeac22c8c092405f9c9",
     "path": "corpus/KIC-POL-005/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "숙박비·식비 상한과 추가 승인 기준 상향",
-    "chars": 319,
-    "sha256": "da0e5cbc7a23894857132d47ea00fb1862cda37a72e7e3545cda7e87e1bf1ee0",
+    "chars": 6439,
+    "sha256": "45484abefed72d72113bb0f45347402d38b56cf913ac095eb87166160f72557c",
     "path": "corpus/KIC-POL-005/r2.md"
    }
   ]
@@ -3913,8 +3913,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 233,
-    "sha256": "f9161e28c58eb32883f46ac7ea1213100a5999a4641a652baf0a600b4f4752eb",
+    "chars": 5022,
+    "sha256": "afb595dc65914a9d1bf7b494d3c14b87c84f7ac42094c3f977976316b71c6e43",
     "path": "corpus/KIC-POL-006/r1.md"
    }
   ]
@@ -3929,8 +3929,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 278,
-    "sha256": "c5640299b004ceeb4c1b18b642e1fed99f9122e63f2c4819c0ffaed197d4f1d7",
+    "chars": 6908,
+    "sha256": "c7de1b5c42246ebbf3d2409af68d491125509d1f22f7c1d4cb694b9ed3dafc6e",
     "path": "corpus/KIC-POL-007/r1.md"
    }
   ]
@@ -3945,16 +3945,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 303,
-    "sha256": "82234ec924e896b1723ab0a0b02d8541672e6973e58d0d6b3d55b78b1b763878",
+    "chars": 5758,
+    "sha256": "a4600c8d293c793cba29ae3c4e757c0e34c82cf42cb512108ebb0b6f275fe5c4",
     "path": "corpus/KIC-POL-008/r1.md"
    },
    {
     "rev": 2,
     "kind": "clause_add",
     "note": "기밀 자료 승인선에 CTO 추가 및 기록 보관 조항 신설",
-    "chars": 339,
-    "sha256": "563fa95fb9b769d98a9e92001399d7a953ffde1940dbd0ba83a9d5a8133dcb2d",
+    "chars": 5794,
+    "sha256": "85a1d624aba835f733060dd8da72300a887eb95ba0c391b91f3ae6fc5d657efe",
     "path": "corpus/KIC-POL-008/r2.md"
    }
   ]
@@ -3969,8 +3969,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 334,
-    "sha256": "d77ea3ae2b9b36b73593b00035a4ea62b4f328ec5a1d4ff89851170654c4b7c2",
+    "chars": 5394,
+    "sha256": "5a205ebe986ad5cb4b5c8036b14f7347d22a5ab39bc2ea9b00d2274defac7418",
     "path": "corpus/KIC-POL-009/r1.md"
    }
   ]
@@ -3985,24 +3985,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 404,
-    "sha256": "26d10afbb18e0a7c8cf5274dad25c12fd947adf7fd3fd379c2acef60aa4129c2",
+    "chars": 5471,
+    "sha256": "60f9049636f84c29fa75c9533958f0bf5801a514d9a5a7ac08678d350d658e2c",
     "path": "corpus/KIC-POL-010/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "사후 보고서 기한을 영업일 기준으로 단축",
-    "chars": 406,
-    "sha256": "9362a865d44ffcc32a0d71ef8605133f91408a6314c4b1d782de0da421ab40cf",
+    "chars": 5473,
+    "sha256": "739b17347a8cd39e6bed92002210d31ad058cf339207c8d072e5c3063cbe08dd",
     "path": "corpus/KIC-POL-010/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "봉쇄 조치 시한 명시",
-    "chars": 412,
-    "sha256": "4c3fa61eb91ca560bf93fa8471a0e483646ea3c652092ff728aa5196432faeaf",
+    "chars": 5479,
+    "sha256": "1c967ad1cc719f5d9bbe542c3e9035ea9c9950da9b3f0f7515cda87e6258b6e0",
     "path": "corpus/KIC-POL-010/r3.md"
    }
   ]
@@ -4017,24 +4017,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 232,
-    "sha256": "94c69d6513a9454df1ab01ad462dcdac23a7b0dfd73db3bd2770470e47008aad",
+    "chars": 6493,
+    "sha256": "0e87fb4083acec063ed96a902d17383998f55dd4916097980606468615e6cadd",
     "path": "corpus/KIC-POL-011/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "최소 길이 상향, 변경 주기 완화",
-    "chars": 233,
-    "sha256": "0173ba21f2439e7407370ed562ac06c582982f096ce9d781bc317e616e277f33",
+    "chars": 6494,
+    "sha256": "2e8cb71ff969cefe42534d6acaef4537e1051c0ec1bc4d8f4267c9d64b858dbc",
     "path": "corpus/KIC-POL-011/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "계정 잠금 시간 단축",
-    "chars": 233,
-    "sha256": "c19aea74d9e0572067861c167fd9e76da761207bbd5e36a1fe4f0b2e14c2dd02",
+    "chars": 6494,
+    "sha256": "4d4f73beee57613d5e99f00e029b3122d30805b9653da4923008c6b232cbbdf3",
     "path": "corpus/KIC-POL-011/r3.md"
    }
   ]
@@ -4049,24 +4049,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 269,
-    "sha256": "e98a75eb26e24c3851c488c6487876c3f174151838355018fa594f201cb3c159",
+    "chars": 8313,
+    "sha256": "80cf67058805d71cb343ed5c05f5ae8b70bdbc27567a01b803299104ebb65225",
     "path": "corpus/KIC-POL-012/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "백업 보관 기간 연장, RTO 단축",
-    "chars": 269,
-    "sha256": "39e7587aeddb0e46d8dd43ecd485e0c5b68269ff89f4495f2700d977e2749704",
+    "chars": 8313,
+    "sha256": "bb4eef02613cfc6bd919e660555dbfba510e057f87e394df637020339234ea40",
     "path": "corpus/KIC-POL-012/r2.md"
    },
    {
     "rev": 3,
     "kind": "revert",
     "note": "복구 훈련 결과 RTO 45분이 달성되지 않아 1시간으로 환원",
-    "chars": 269,
-    "sha256": "0a8d0e25fda2a99659fbea7bd14f3bdc8e2665ceb6d5c595707c7162961a7261",
+    "chars": 8313,
+    "sha256": "dc17638dbb0fc80240a02b1e422267639ca7ebad90213e558d8d5d1943dcc4d7",
     "path": "corpus/KIC-POL-012/r3.md"
    }
   ]
@@ -4081,16 +4081,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 264,
-    "sha256": "cbffc58dadc1ab0c9a019d395f1d4b06ebf027b6412660985ce40bbaa4bcc1cf",
+    "chars": 7120,
+    "sha256": "96fdfcb0a1804f246a92ec303365f94fee68c9c8f172b8f817b3686d00e9a5c1",
     "path": "corpus/KIC-POL-013/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "외주 인력 계정 유효 기간 단축",
-    "chars": 264,
-    "sha256": "bb9e8227182e4589b902d9424ff9e7e9237fbdcec86b7bb0368c448bfab53c75",
+    "chars": 7120,
+    "sha256": "d50691be858ff291f33c30b3d932fbe2c8a538e90cf7d45d6590cb3457e3d9f0",
     "path": "corpus/KIC-POL-013/r2.md"
    }
   ]
@@ -4105,24 +4105,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 270,
-    "sha256": "97d5b35f387e80851f6d26c9b27f91c5b23a54c2dae97ef993a46a1c30a8701b",
+    "chars": 5921,
+    "sha256": "08ac6f4f97c86f38bc5dd10a15e0e390dcca8ce106bfe230c98be85775c5a651",
     "path": "corpus/KIC-POL-014/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "식대와 복지포인트 상향",
-    "chars": 270,
-    "sha256": "7ddef2b757f00219c54ae7737a1424066df9c690181d1ee5e4de2f46e30f0b96",
+    "chars": 5921,
+    "sha256": "efe3370336c2cbbaac19506187fea8905323f8ce4f3a42354ae5a8fdf4b46394",
     "path": "corpus/KIC-POL-014/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "자기계발비 상향",
-    "chars": 270,
-    "sha256": "f8900b2c3c1a9aa29c7ad674ff0e15c266a2d1884be1288c9b330ab8f32837f5",
+    "chars": 5921,
+    "sha256": "1e15f4e28e0866937b4d0caa098cd00ebee76878a837d9fca1a6df9dc93edb57",
     "path": "corpus/KIC-POL-014/r3.md"
    }
   ]
@@ -4137,24 +4137,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 286,
-    "sha256": "53e3d6b2131ac84d7cb1fa7a7e4b0635fed6349c154d6fe7d483e9bb0751d53e",
+    "chars": 5340,
+    "sha256": "7f29ebbd231c23754be6b1603855eaa429f01888090e74594f5cdf0b3e39a11c",
     "path": "corpus/KIC-POL-015/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "온콜 수당 인상",
-    "chars": 286,
-    "sha256": "4619a0f7ab507771e466e19ba541cfb9f2538e02bb6126cc0a2be3fd18fe6c1d",
+    "chars": 5340,
+    "sha256": "7aef7e2b914a70c634a33b53c7dedabde49312a890e522b1530b86d9683aeb48",
     "path": "corpus/KIC-POL-015/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "급여 지급일 변경",
-    "chars": 305,
-    "sha256": "33b8e6a87951fb09ebfc7b901b9d74f0aa52768ce8dbae3a4ad0d161a237e206",
+    "chars": 5359,
+    "sha256": "47d776c20904c1a847de7e0d9e02d57d67a7b4fd5e3f19dd8b6f8877f0e94aa1",
     "path": "corpus/KIC-POL-015/r3.md"
    }
   ]
@@ -4169,24 +4169,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 295,
-    "sha256": "b8235d21cac5b2ba72012a4a7db798d70372f54ebd7930689d42dfd59abcc63e",
+    "chars": 5921,
+    "sha256": "9483c594dae756bce247b59b7c0289d2b8c50e16cd2f2f09ebc66c21dd5c0914",
     "path": "corpus/KIC-POL-016/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "시차 출근 선택 범위 확대",
-    "chars": 295,
-    "sha256": "4c8eb6196b07c7153cacac83e021f80da76bf6dceac23bd679ec0ad919d7033f",
+    "chars": 5921,
+    "sha256": "1a818fd0ab50823d6c8674a1069b837d91b44d2baf53d991742b1a22dabb8ba6",
     "path": "corpus/KIC-POL-016/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "시차 출근 신청 주기 변경",
-    "chars": 301,
-    "sha256": "4302a119108d6079a8203495b1b043c168edd768349051292c33e5d6a22a122e",
+    "chars": 5927,
+    "sha256": "f49769113ac130cb37fb41414650963e9bef1174b7a4a6ab32ff9a8a7a16a18e",
     "path": "corpus/KIC-POL-016/r3.md"
    }
   ]
@@ -4201,16 +4201,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 328,
-    "sha256": "1724bb9c1b3ecbffcdc568ca961efcb181083902baa70df4bfe4f51100788664",
+    "chars": 5760,
+    "sha256": "f85731885e739c805913405e9989a254a089f53adca6b5f3994e851f7ca2cdc9",
     "path": "corpus/KIC-POL-017/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "개인 구독 지원 한도 상향",
-    "chars": 329,
-    "sha256": "cda0df042ff15ad500ac3cc9c02ac25acdeb75553c9c156038cc4c7d19cf2822",
+    "chars": 5761,
+    "sha256": "8f1bf9e24cc397470ccd41cd6d4f63f4195aa2b8a841e1ceda524ac9c66cdaa7",
     "path": "corpus/KIC-POL-017/r2.md"
    }
   ]
@@ -4225,24 +4225,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 337,
-    "sha256": "2850ae6b7bf5c8ba4dc457ab8b146035628760ed597c656bb92badb86d35add7",
+    "chars": 6808,
+    "sha256": "989bf02a760d221208812e48ee17fb544e50814f96eace08ff53aea85e3642e6",
     "path": "corpus/KIC-POL-018/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "MPL-2.0을 허용 구분으로 이동",
-    "chars": 337,
-    "sha256": "609a30e0a41a21fdb5c9bbb044dbcd48a847325f29b8d1f1309be2e43d18a30f",
+    "chars": 6808,
+    "sha256": "5ebbcfde85931721c8a9f4f4bb243a71a3651927e58fbefa8f8dab3e33cb5e6a",
     "path": "corpus/KIC-POL-018/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "SBOM 등록 기한 완화",
-    "chars": 337,
-    "sha256": "3e1cdecd12e54e3f63cb1365b91c1b7d5250f8db9e85a563bc5f3f928c737e62",
+    "chars": 6808,
+    "sha256": "9aa1016325cc0d32dee882bd0ed99db5adef737297287166fe6a433de489e52d",
     "path": "corpus/KIC-POL-018/r3.md"
    }
   ]
@@ -4257,24 +4257,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 277,
-    "sha256": "0d2543743bf6f04b44f15631a474e09d73633d4be506b367dba9c305121a116a",
+    "chars": 6299,
+    "sha256": "665a3de7f9b794ebfd9d206f0958fa7af274a5eb370a9750d03f6d2b1e49c368",
     "path": "corpus/KIC-POL-019/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "팀장 전결 한도 상향",
-    "chars": 277,
-    "sha256": "76f6ce93fd225681212c12f849333d5d48f809006849c3ad75321e33fd2c11c5",
+    "chars": 6299,
+    "sha256": "0e836cf1be20e96551f8ccdc0b6e9a70bfd6f6e5eda5206006e30170f91924f6",
     "path": "corpus/KIC-POL-019/r2.md"
    },
    {
     "rev": 3,
     "kind": "value_update",
     "note": "CTO 전결 한도 상향",
-    "chars": 291,
-    "sha256": "0d84780cbdc5ad1b1357b0939056b01adf2df9fc9e1a858d41026c78ade11c09",
+    "chars": 6313,
+    "sha256": "4b35f2142c6857483bc32b829abfc6e23373650e536d556bfeb2eb7a27e092bc",
     "path": "corpus/KIC-POL-019/r3.md"
    }
   ]
@@ -4289,16 +4289,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 280,
-    "sha256": "c32b5cec8f078d315d74405e85106e848545e733cb15ab29db3a6d7121b5706a",
+    "chars": 5607,
+    "sha256": "64b7bac8cd6e03a457bb18bc91fb9e6337954a174762dac009cfde15d772109e",
     "path": "corpus/KIC-POL-020/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "직무교육비 한도 상향",
-    "chars": 280,
-    "sha256": "94e6166979fa431ae6c7ad6420b142ccce574d28500b3e4a2677591f4432e2ab",
+    "chars": 5607,
+    "sha256": "e92db07aebfef005d7c54a0dce87fe2d0d2368038cfd7321b6fd3c17710a26dd",
     "path": "corpus/KIC-POL-020/r2.md"
    }
   ]
@@ -4313,16 +4313,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 241,
-    "sha256": "c57b3e0c3d843e6f49d181738238ac033235c6d54bcc08f24943c25ce2488a60",
+    "chars": 7821,
+    "sha256": "54579f267c00540266f81af038d5c24a075b9d3775988d155dbc5e45bc4a4f06",
     "path": "corpus/KIC-POL-021/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "조사 개시 기한 단축",
-    "chars": 241,
-    "sha256": "2f86ff95158889816d219c2a533daabb5b0b2a4d319cf1504006183891655050",
+    "chars": 7821,
+    "sha256": "1e554eab04c4637467ec5f73a45445e48f1f4bc1bc5a2187865b54438a60718d",
     "path": "corpus/KIC-POL-021/r2.md"
    }
   ]
@@ -4337,24 +4337,24 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 332,
-    "sha256": "5539082e0f241090a8687b54ff5316e2fa7bf17b61d5fef7ad2d27e46d49b587",
+    "chars": 7111,
+    "sha256": "aca5e7ed33b14cf932c8c4307900c7b9349a1a22e842c59e1e4bc2a7dfb1127f",
     "path": "corpus/KIC-POL-022/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "마스킹 해제 허용 시간 단축",
-    "chars": 301,
-    "sha256": "4ceb38d96e62917dbeffc642eb787e00fe1c058cc369d7c167d642033452e0e6",
+    "chars": 7080,
+    "sha256": "27f3677a2c7e428cf562d88eaf2bd2e2eeb69ad0967929984b1dd8c1f1185e9a",
     "path": "corpus/KIC-POL-022/r2.md"
    },
    {
     "rev": 3,
     "kind": "clause_add",
     "note": "마스킹 해제 내역 점검 조항 신설",
-    "chars": 330,
-    "sha256": "9d4dbdb4dab0934f7cdb7b7c149838c796ad873c9e08147039e40a3492a57dc9",
+    "chars": 7109,
+    "sha256": "8d976cbca85f0b7c92f92d94f3b94110cc6cc0f9f836e8193fd3c54f02a1da6c",
     "path": "corpus/KIC-POL-022/r3.md"
    }
   ]
@@ -4369,8 +4369,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 232,
-    "sha256": "dda4af7b3bc760421736054563eef977f525882f36157b892f0c757e56413368",
+    "chars": 7616,
+    "sha256": "af04db420f062d561d5bc898ff723590dea6150f1216d382463777cf3f69f650",
     "path": "corpus/KIC-POL-023/r1.md"
    }
   ]
@@ -4385,16 +4385,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 291,
-    "sha256": "467157df1a41320d635da0a6d33c88eaea8bd7c5455e52bfe546d2dcdabf9bcb",
+    "chars": 6548,
+    "sha256": "341bc100147cb3f8e77c7e2a5827b3df4545d88df5d9691a61dec73a4664132b",
     "path": "corpus/KIC-POL-024/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "서류 제출 기한 연장",
-    "chars": 292,
-    "sha256": "94622372f6e7732ce548db97e1d6c3a2b5602a555618f8cbec1fddca1da9a551",
+    "chars": 6549,
+    "sha256": "3d8c2656510001375d5adba84ba12cdd978a63d09a35a9be1ceb92b128dcf14b",
     "path": "corpus/KIC-POL-024/r2.md"
    }
   ]
@@ -4409,8 +4409,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 265,
-    "sha256": "55614cc7649e53d854862b8bc979f38695b878ca97d8ee622121f6ba0cec8381",
+    "chars": 6967,
+    "sha256": "e0bbedddf1faf4190714d7dda2e87bfdeea8012112b3d701870259719dfd209c",
     "path": "corpus/KIC-POL-025/r1.md"
    }
   ]
@@ -4425,8 +4425,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 225,
-    "sha256": "0a65ca4a68ef4dc1d65907047d30fbc0ba6974471036a07eac899a4f3b338632",
+    "chars": 6764,
+    "sha256": "76f54754c4655824114f7656c24201072ad6b2f241009e5d64d171f329887789",
     "path": "corpus/KIC-POL-026/r1.md"
    }
   ]
@@ -4441,16 +4441,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 238,
-    "sha256": "79c425d3eb15e2ddcc834ea66d3eb60a91dc28b58a7e8a4566356865dfe21dd8",
+    "chars": 7043,
+    "sha256": "c5f2ce84f1523fef33b38a502529645aab982ba765443b2bce1d3bfded8eab07",
     "path": "corpus/KIC-POL-027/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "소명 기간 연장",
-    "chars": 239,
-    "sha256": "5f7db1b57e057d91469f16ee18d9a0ff82732432eddaaec262581a2d88a37175",
+    "chars": 7044,
+    "sha256": "6e354d7ecebe233d68894d7631e9af929db97abcaf68c79e9562e7cbc9c8fa89",
     "path": "corpus/KIC-POL-027/r2.md"
    }
   ]
@@ -4465,16 +4465,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 236,
-    "sha256": "61337b37f203391d3868516fd73cf233b95b38554958e64e1d39318107b01929",
+    "chars": 6143,
+    "sha256": "3ff9df4acad09f35291cfd513accde251feecb1b21416a79cc795ee7f6dd4dab",
     "path": "corpus/KIC-POL-028/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "인수인계 기간 단축",
-    "chars": 236,
-    "sha256": "8c043a6e24b714708b30b9d58f235f28209fde91aad5bf7eb70a76d350f8dfdf",
+    "chars": 6143,
+    "sha256": "0af8f2dc870092a8fb81aede84959e5fa2f031369d65332dd9ad4a38e2aaf584",
     "path": "corpus/KIC-POL-028/r2.md"
    }
   ]
@@ -4489,16 +4489,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 235,
-    "sha256": "13ce34121b8497d521fa4ef3b07b0935ae457d09ce4beda120b281120c408e78",
+    "chars": 5105,
+    "sha256": "cdff1edda4190b2f14447c5e3934cc9bc3063ba1d78eeefab88e47ff6a4324c5",
     "path": "corpus/KIC-POL-029/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "육아휴직 신청 기한 단축",
-    "chars": 235,
-    "sha256": "0cfaf20767e4133dede4cec7ef0ddf92cb329a80bebb03e4e9251d883b5caaa2",
+    "chars": 5105,
+    "sha256": "d6101da60e3ba14b19051d564536b85ce6b69d93f3b300a6cbf97233c9ac113d",
     "path": "corpus/KIC-POL-029/r2.md"
    }
   ]
@@ -4513,16 +4513,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 196,
-    "sha256": "a6c2c8d6e6b393e82a2995b845b1df367e7d939082a123f4ceadf1d70c2af759",
+    "chars": 8063,
+    "sha256": "ca6582bdad5579552b7f5fa47d94712093f8b49ca9a1d1e353913fd1dff0a743",
     "path": "corpus/KIC-POL-030/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "일부 유급 전환",
-    "chars": 204,
-    "sha256": "cb7aea83faa7faa93e35848c5b84786fb90619faa762f9b1d02194b5f009ae4f",
+    "chars": 8071,
+    "sha256": "691a2567f5a07ce384f59e2bd15bbdbdb453ad32d657a5d34bc3efe8d970eb24",
     "path": "corpus/KIC-POL-030/r2.md"
    }
   ]
@@ -4537,16 +4537,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 173,
-    "sha256": "d2a467991961900f710d67a4e81c5dc3762dcee66d6f8368c2ac677c35ab450f",
+    "chars": 6239,
+    "sha256": "988d85918ba6303e04042a12282921157f0841c68572bb3959760088864d9278",
     "path": "corpus/KIC-POL-031/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "비상 대피 훈련 횟수 확대",
-    "chars": 173,
-    "sha256": "7a2bbc6b480212acbb17dbba6f3ef5dafafee4ce5f687af1e488ecb2c519bca6",
+    "chars": 6239,
+    "sha256": "74b4c8915631f5d537d06dee5d5aefacb1f82bd4f05f8eccf1c97dba17a9d78f",
     "path": "corpus/KIC-POL-031/r2.md"
    }
   ]
@@ -4561,16 +4561,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 174,
-    "sha256": "e4b4ab297d42d06976b05b52466d7d995dcc170b541e30349fcb3ea4799e60d9",
+    "chars": 7168,
+    "sha256": "ea64648d84f8651488b5fae0c24325495e688077fbc0278e17a1e43284c86bc6",
     "path": "corpus/KIC-POL-032/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "선물 수수 한도 하향",
-    "chars": 174,
-    "sha256": "111b114bd20e55ed9314a073de1c0d61378b45f8a024200af55394435f2361ee",
+    "chars": 7168,
+    "sha256": "5130dd1410d10ad46572ef9e37a4f0a8b8029842458c9915466e0bcabf295f4f",
     "path": "corpus/KIC-POL-032/r2.md"
    }
   ]
@@ -4585,8 +4585,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 229,
-    "sha256": "2c48a3e1e6087a1e081c2d27481a04ee11ff1e709c0856e7dc6272f08adceb1b",
+    "chars": 6064,
+    "sha256": "b5bc5f7c284d7aa80f114fba4c520cd11a4e363e869bb6c73b25168b95911982",
     "path": "corpus/KIC-POL-033/r1.md"
    }
   ]
@@ -4601,8 +4601,8 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 227,
-    "sha256": "05f036bdb21d6b563e117a995c1fa5a8c227cb097f88b1f414700877e085c7a2",
+    "chars": 5375,
+    "sha256": "8c3f7bb5e993059bc69dff6e2847bf6e6a11dafff8d28d6f9d943e2987a62841",
     "path": "corpus/KIC-POL-034/r1.md"
    }
   ]
@@ -4617,16 +4617,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 220,
-    "sha256": "a49620543b635df6cb2db9450e7fb73b2632dff2a028a1baaa2ec72bea712b0c",
+    "chars": 6021,
+    "sha256": "9ba2a591da2eb0233cb8e4bc4bddfe877dca3549e4b9163b45a8b88089c15c1b",
     "path": "corpus/KIC-POL-035/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "자산 점검 횟수 확대",
-    "chars": 220,
-    "sha256": "ff4ba178f784639f681b828247d146ed0d583bb773023f1b3b6d93a063b15db5",
+    "chars": 6021,
+    "sha256": "336725e3e0c15f92297a65539f0d7a75ccd5292f872563e0e5fc2d1c627385d4",
     "path": "corpus/KIC-POL-035/r2.md"
    }
   ]
@@ -4641,16 +4641,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 172,
-    "sha256": "89093f55135d8f37e31ddafcdd28224e8d60ac22c664ece3a075f4371b01f959",
+    "chars": 6463,
+    "sha256": "dd8bae76519aea5da37cadbe405abd0a3949c6216c364278a3243c49bed889a8",
     "path": "corpus/KIC-POL-036/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "노트북 교체 주기 단축",
-    "chars": 172,
-    "sha256": "2604cde91aa85ba40ce55a931cbe5c99c2b331af8ee2495c8120dfb33cb9d5c1",
+    "chars": 6463,
+    "sha256": "54f58618dc5567386ccfd73a3f48d13b6e7b6e673a46893fca2df54b54fe3311",
     "path": "corpus/KIC-POL-036/r2.md"
    }
   ]
@@ -4665,16 +4665,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 167,
-    "sha256": "c554a97cf219d5ee9db21d7ecf74d4beea9f12c86a6d081f773f8417078a2995",
+    "chars": 5803,
+    "sha256": "c7b4c044566d969b787d4fc7cd6fdde88f7bc0a0f3bb8a862ac1ca6d136d2c00",
     "path": "corpus/KIC-POL-037/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "소액 비품 한도 상향",
-    "chars": 167,
-    "sha256": "c4357da5dab9df55d11bfc1112ea096ac4606b317873f27567fe525efe59be9e",
+    "chars": 5803,
+    "sha256": "de105e8874ee7fcae1f0367fb4aac55363a43e8fd34788f3a88c443531ff772b",
     "path": "corpus/KIC-POL-037/r2.md"
    }
   ]
@@ -4689,16 +4689,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 184,
-    "sha256": "c978c17a10fc2d39faeba2cf91a41f1e6e4958f1d406a0e57767165fed933690",
+    "chars": 8335,
+    "sha256": "11c6b22bf77a8e09a65eb6c93640cb675bc4fe08c20e9f1b8856698fc379cb0a",
     "path": "corpus/KIC-POL-038/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "대회의실 수용 인원 변경",
-    "chars": 184,
-    "sha256": "ee65cec920222971b64bcd7760b263388f5cf0c2197213f37b8ff2f3cff2ed2e",
+    "chars": 8335,
+    "sha256": "6d6157d3638346e9cd1bc3c11c0dc092983f816d331c81512d7553e560b58059",
     "path": "corpus/KIC-POL-038/r2.md"
    }
   ]
@@ -4713,16 +4713,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 166,
-    "sha256": "c3d0fb05fcafb392f33ebb3d0450a9ff5a6a7b52d4e48f264f971c16d3e1923e",
+    "chars": 5404,
+    "sha256": "537a3244521e66f1cca346651b50027f43e206cbde457ee6111b5a24ec313e01",
     "path": "corpus/KIC-POL-039/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "유류비 한도 상향",
-    "chars": 166,
-    "sha256": "693e0a831bfd555944a931b06ff3a08e970e931e14ffab2b56ab6ebfb1388ed8",
+    "chars": 5404,
+    "sha256": "8daaf5da5bb1a6b9bba930430f773275c0aaa7d33227f54c977d0d65b13a160d",
     "path": "corpus/KIC-POL-039/r2.md"
    }
   ]
@@ -4737,16 +4737,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 152,
-    "sha256": "fba13ea4ef19ea0907e297ca7d8e3be285b202c43375fcce3f6a793af20ff15e",
+    "chars": 6220,
+    "sha256": "b3f5b2a66e30822302c8bd165259ab99768b690b32fb228483258620a864db36",
     "path": "corpus/KIC-POL-040/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "사내 강사 수당 인상",
-    "chars": 152,
-    "sha256": "439aa12defa7de4b9f271b191b91a7ba284de7d4860478791ce9b8499df0d3c4",
+    "chars": 6220,
+    "sha256": "98a8d75abc5f1a6b9deb774c1c1f18f5db59aa8737c90ac01c3df5d3fd192f3f",
     "path": "corpus/KIC-POL-040/r2.md"
    }
   ]
@@ -4761,16 +4761,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 197,
-    "sha256": "4b2534e9c73ba9563f2731e1f68df537a61735c651cbbfccbd196de0f614b2e6",
+    "chars": 8830,
+    "sha256": "bf041b55a037834a423e8c65a5699336ea37c74a5056c00d1d44d32962c24a13",
     "path": "corpus/KIC-POL-041/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "조사 개시 기한 단축",
-    "chars": 197,
-    "sha256": "e0b5e4fb9017dbba3b22de06e0a68519dfd9b50a13a80a599df153920106f7fc",
+    "chars": 8830,
+    "sha256": "5de8f05154ffffde791bc18ffa18f670e34d692630b72ebf833c6c6efc6126a5",
     "path": "corpus/KIC-POL-041/r2.md"
    }
   ]
@@ -4785,16 +4785,16 @@
     "rev": 1,
     "kind": "create",
     "note": "최초 작성",
-    "chars": 228,
-    "sha256": "cccc6cb65cb485d5dc9d79c31b8d28eb64fbac07fa817c50f8b5998b30cc4fe8",
+    "chars": 6715,
+    "sha256": "f7fa947c0311c004525eb8bcbb9fc12684266f6c4ba0b83c7a31b14fbdf734c0",
     "path": "corpus/KIC-POL-042/r1.md"
    },
    {
     "rev": 2,
     "kind": "value_update",
     "note": "일반 변경 사전 제출 기한 연장",
-    "chars": 228,
-    "sha256": "d707425322bb0a7bf05ae96bd2602185ed11724684a98b34e613c50aa9cf0163",
+    "chars": 6715,
+    "sha256": "b6f556131a617048f797f78cc828b72e64f1b61d074c0fb67240c71bd7b876d8",
     "path": "corpus/KIC-POL-042/r2.md"
    }
   ]
