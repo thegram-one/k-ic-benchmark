@@ -39,7 +39,7 @@ def _cap(qs: list[dict], n: int) -> list[dict]:
     return sorted(out, key=lambda q: q["id"])
 
 
-def build(root: Path, out: Path, n_docs: int = 16, per_cat: int = 10) -> dict:
+def build(root: Path, out: Path, n_docs: int = 16, per_cat: int = 10, exclude: frozenset[str] = frozenset()) -> dict:
     rel = root / "release"
     corpus = json.loads((rel / "corpus.json").read_text(encoding="utf-8"))
     waves = json.loads((rel / "waves.json").read_text(encoding="utf-8"))
@@ -50,7 +50,7 @@ def build(root: Path, out: Path, n_docs: int = 16, per_cat: int = 10) -> dict:
     for q in questions:
         if q["cat"] in "RKV" and len(_docs_of(q)) == 1:
             single[next(iter(_docs_of(q)))] += 1
-    ranked = sorted((d for d in single if revs[d] >= 2), key=lambda d: (-single[d], d))
+    ranked = sorted((d for d in single if revs[d] >= 2 and d not in exclude), key=lambda d: (-single[d], d))
     keep = set(ranked[:n_docs])
 
     waves_kept = []
@@ -102,8 +102,9 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m kicb mini", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--docs", type=int, default=16)
     ap.add_argument("--per-cat", type=int, default=10)
+    ap.add_argument("--exclude", nargs="*", default=[], help="document ids to leave out (for example ones a previous run left behind)")
     ap.add_argument("--out", type=Path, default=Path("tmp/mini"))
     args = ap.parse_args(sys.argv[2:] if argv is None else argv)
-    m = build(ROOT, args.out, args.docs, args.per_cat)
+    m = build(ROOT, args.out, args.docs, args.per_cat, frozenset(args.exclude))
     print(json.dumps(m, ensure_ascii=False, indent=1))
     return 0
