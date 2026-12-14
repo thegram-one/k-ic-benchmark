@@ -1,0 +1,1177 @@
+[
+ {
+  "wave": 1,
+  "writes": [
+   {
+    "doc": "KIC-BIZ-001",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-001/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-002",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-002/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-003",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-003/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-004",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-004/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-005",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-005/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-006",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-006/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-007",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-007/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-008",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-008/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-009",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-009/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-010",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-010/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-011",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-011/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-012",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-012/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-013",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-013/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-014",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-014/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-015",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-015/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-016",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-016/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-017",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-017/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-018",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-018/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-019",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-019/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-020",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-020/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-021",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-021/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-022",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-022/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-023",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-023/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-024",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-024/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-025",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-025/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-026",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-026/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-027",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-027/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-028",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-028/r1.md"
+   },
+   {
+    "doc": "KIC-BIZ-029",
+    "rev": 1,
+    "path": "corpus/KIC-BIZ-029/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-001",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-001/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-002",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-002/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-003",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-003/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-004",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-004/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-005",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-005/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-006",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-006/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-007",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-007/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-008",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-008/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-009",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-009/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-010",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-010/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-011",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-011/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-012",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-012/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-013",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-013/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-014",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-014/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-015",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-015/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-016",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-016/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-017",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-017/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-018",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-018/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-019",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-019/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-020",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-020/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-021",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-021/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-022",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-022/r1.md"
+   },
+   {
+    "doc": "KIC-CUS-023",
+    "rev": 1,
+    "path": "corpus/KIC-CUS-023/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-001",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-001/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-002",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-002/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-003",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-003/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-004",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-004/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-005",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-005/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-006",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-006/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-007",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-007/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-008",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-008/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-009",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-009/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-010",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-010/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-011",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-011/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-012",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-012/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-013",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-013/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-014",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-014/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-015",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-015/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-016",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-016/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-017",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-017/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-018",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-018/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-019",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-019/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-020",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-020/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-021",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-021/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-022",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-022/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-023",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-023/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-024",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-024/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-025",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-025/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-026",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-026/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-027",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-027/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-028",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-028/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-029",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-029/r1.md"
+   },
+   {
+    "doc": "KIC-DEV-030",
+    "rev": 1,
+    "path": "corpus/KIC-DEV-030/r1.md"
+   },
+   {
+    "doc": "KIC-POL-001",
+    "rev": 1,
+    "path": "corpus/KIC-POL-001/r1.md"
+   },
+   {
+    "doc": "KIC-POL-002",
+    "rev": 1,
+    "path": "corpus/KIC-POL-002/r1.md"
+   },
+   {
+    "doc": "KIC-POL-003",
+    "rev": 1,
+    "path": "corpus/KIC-POL-003/r1.md"
+   },
+   {
+    "doc": "KIC-POL-004",
+    "rev": 1,
+    "path": "corpus/KIC-POL-004/r1.md"
+   },
+   {
+    "doc": "KIC-POL-005",
+    "rev": 1,
+    "path": "corpus/KIC-POL-005/r1.md"
+   },
+   {
+    "doc": "KIC-POL-006",
+    "rev": 1,
+    "path": "corpus/KIC-POL-006/r1.md"
+   },
+   {
+    "doc": "KIC-POL-007",
+    "rev": 1,
+    "path": "corpus/KIC-POL-007/r1.md"
+   },
+   {
+    "doc": "KIC-POL-008",
+    "rev": 1,
+    "path": "corpus/KIC-POL-008/r1.md"
+   },
+   {
+    "doc": "KIC-POL-009",
+    "rev": 1,
+    "path": "corpus/KIC-POL-009/r1.md"
+   },
+   {
+    "doc": "KIC-POL-010",
+    "rev": 1,
+    "path": "corpus/KIC-POL-010/r1.md"
+   },
+   {
+    "doc": "KIC-POL-011",
+    "rev": 1,
+    "path": "corpus/KIC-POL-011/r1.md"
+   },
+   {
+    "doc": "KIC-POL-012",
+    "rev": 1,
+    "path": "corpus/KIC-POL-012/r1.md"
+   },
+   {
+    "doc": "KIC-POL-013",
+    "rev": 1,
+    "path": "corpus/KIC-POL-013/r1.md"
+   },
+   {
+    "doc": "KIC-POL-014",
+    "rev": 1,
+    "path": "corpus/KIC-POL-014/r1.md"
+   },
+   {
+    "doc": "KIC-POL-015",
+    "rev": 1,
+    "path": "corpus/KIC-POL-015/r1.md"
+   },
+   {
+    "doc": "KIC-POL-016",
+    "rev": 1,
+    "path": "corpus/KIC-POL-016/r1.md"
+   },
+   {
+    "doc": "KIC-POL-017",
+    "rev": 1,
+    "path": "corpus/KIC-POL-017/r1.md"
+   },
+   {
+    "doc": "KIC-POL-018",
+    "rev": 1,
+    "path": "corpus/KIC-POL-018/r1.md"
+   },
+   {
+    "doc": "KIC-POL-019",
+    "rev": 1,
+    "path": "corpus/KIC-POL-019/r1.md"
+   },
+   {
+    "doc": "KIC-POL-020",
+    "rev": 1,
+    "path": "corpus/KIC-POL-020/r1.md"
+   },
+   {
+    "doc": "KIC-POL-021",
+    "rev": 1,
+    "path": "corpus/KIC-POL-021/r1.md"
+   },
+   {
+    "doc": "KIC-POL-022",
+    "rev": 1,
+    "path": "corpus/KIC-POL-022/r1.md"
+   }
+  ]
+ },
+ {
+  "wave": 2,
+  "writes": [
+   {
+    "doc": "KIC-BIZ-001",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-001/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-002",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-002/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-004",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-004/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-005",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-005/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-006",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-006/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-009",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-009/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-010",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-010/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-011",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-011/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-014",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-014/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-016",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-016/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-018",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-018/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-020",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-020/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-021",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-021/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-022",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-022/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-023",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-023/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-024",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-024/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-025",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-025/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-026",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-026/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-028",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-028/r2.md"
+   },
+   {
+    "doc": "KIC-BIZ-029",
+    "rev": 2,
+    "path": "corpus/KIC-BIZ-029/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-001",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-001/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-002",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-002/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-003",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-003/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-004",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-004/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-006",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-006/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-009",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-009/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-010",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-010/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-011",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-011/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-012",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-012/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-013",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-013/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-014",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-014/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-015",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-015/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-018",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-018/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-019",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-019/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-022",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-022/r2.md"
+   },
+   {
+    "doc": "KIC-CUS-023",
+    "rev": 2,
+    "path": "corpus/KIC-CUS-023/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-001",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-001/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-002",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-002/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-003",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-003/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-004",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-004/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-006",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-006/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-007",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-007/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-008",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-008/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-011",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-011/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-012",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-012/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-013",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-013/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-014",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-014/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-015",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-015/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-017",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-017/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-019",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-019/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-020",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-020/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-021",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-021/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-022",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-022/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-023",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-023/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-024",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-024/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-025",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-025/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-026",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-026/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-027",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-027/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-028",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-028/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-029",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-029/r2.md"
+   },
+   {
+    "doc": "KIC-DEV-030",
+    "rev": 2,
+    "path": "corpus/KIC-DEV-030/r2.md"
+   },
+   {
+    "doc": "KIC-POL-001",
+    "rev": 2,
+    "path": "corpus/KIC-POL-001/r2.md"
+   },
+   {
+    "doc": "KIC-POL-002",
+    "rev": 2,
+    "path": "corpus/KIC-POL-002/r2.md"
+   },
+   {
+    "doc": "KIC-POL-003",
+    "rev": 2,
+    "path": "corpus/KIC-POL-003/r2.md"
+   },
+   {
+    "doc": "KIC-POL-004",
+    "rev": 2,
+    "path": "corpus/KIC-POL-004/r2.md"
+   },
+   {
+    "doc": "KIC-POL-005",
+    "rev": 2,
+    "path": "corpus/KIC-POL-005/r2.md"
+   },
+   {
+    "doc": "KIC-POL-008",
+    "rev": 2,
+    "path": "corpus/KIC-POL-008/r2.md"
+   },
+   {
+    "doc": "KIC-POL-010",
+    "rev": 2,
+    "path": "corpus/KIC-POL-010/r2.md"
+   },
+   {
+    "doc": "KIC-POL-011",
+    "rev": 2,
+    "path": "corpus/KIC-POL-011/r2.md"
+   },
+   {
+    "doc": "KIC-POL-012",
+    "rev": 2,
+    "path": "corpus/KIC-POL-012/r2.md"
+   },
+   {
+    "doc": "KIC-POL-013",
+    "rev": 2,
+    "path": "corpus/KIC-POL-013/r2.md"
+   },
+   {
+    "doc": "KIC-POL-014",
+    "rev": 2,
+    "path": "corpus/KIC-POL-014/r2.md"
+   },
+   {
+    "doc": "KIC-POL-015",
+    "rev": 2,
+    "path": "corpus/KIC-POL-015/r2.md"
+   },
+   {
+    "doc": "KIC-POL-016",
+    "rev": 2,
+    "path": "corpus/KIC-POL-016/r2.md"
+   },
+   {
+    "doc": "KIC-POL-017",
+    "rev": 2,
+    "path": "corpus/KIC-POL-017/r2.md"
+   },
+   {
+    "doc": "KIC-POL-018",
+    "rev": 2,
+    "path": "corpus/KIC-POL-018/r2.md"
+   },
+   {
+    "doc": "KIC-POL-019",
+    "rev": 2,
+    "path": "corpus/KIC-POL-019/r2.md"
+   },
+   {
+    "doc": "KIC-POL-020",
+    "rev": 2,
+    "path": "corpus/KIC-POL-020/r2.md"
+   },
+   {
+    "doc": "KIC-POL-021",
+    "rev": 2,
+    "path": "corpus/KIC-POL-021/r2.md"
+   },
+   {
+    "doc": "KIC-POL-022",
+    "rev": 2,
+    "path": "corpus/KIC-POL-022/r2.md"
+   }
+  ]
+ },
+ {
+  "wave": 3,
+  "writes": [
+   {
+    "doc": "KIC-BIZ-004",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-004/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-005",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-005/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-009",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-009/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-020",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-020/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-021",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-021/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-022",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-022/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-026",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-026/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-028",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-028/r3.md"
+   },
+   {
+    "doc": "KIC-BIZ-029",
+    "rev": 3,
+    "path": "corpus/KIC-BIZ-029/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-001",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-001/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-009",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-009/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-010",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-010/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-012",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-012/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-018",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-018/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-022",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-022/r3.md"
+   },
+   {
+    "doc": "KIC-CUS-023",
+    "rev": 3,
+    "path": "corpus/KIC-CUS-023/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-001",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-001/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-003",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-003/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-007",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-007/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-011",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-011/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-014",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-014/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-019",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-019/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-020",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-020/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-023",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-023/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-024",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-024/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-026",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-026/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-028",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-028/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-029",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-029/r3.md"
+   },
+   {
+    "doc": "KIC-DEV-030",
+    "rev": 3,
+    "path": "corpus/KIC-DEV-030/r3.md"
+   },
+   {
+    "doc": "KIC-POL-001",
+    "rev": 3,
+    "path": "corpus/KIC-POL-001/r3.md"
+   },
+   {
+    "doc": "KIC-POL-010",
+    "rev": 3,
+    "path": "corpus/KIC-POL-010/r3.md"
+   },
+   {
+    "doc": "KIC-POL-011",
+    "rev": 3,
+    "path": "corpus/KIC-POL-011/r3.md"
+   },
+   {
+    "doc": "KIC-POL-012",
+    "rev": 3,
+    "path": "corpus/KIC-POL-012/r3.md"
+   },
+   {
+    "doc": "KIC-POL-014",
+    "rev": 3,
+    "path": "corpus/KIC-POL-014/r3.md"
+   },
+   {
+    "doc": "KIC-POL-015",
+    "rev": 3,
+    "path": "corpus/KIC-POL-015/r3.md"
+   },
+   {
+    "doc": "KIC-POL-016",
+    "rev": 3,
+    "path": "corpus/KIC-POL-016/r3.md"
+   },
+   {
+    "doc": "KIC-POL-018",
+    "rev": 3,
+    "path": "corpus/KIC-POL-018/r3.md"
+   },
+   {
+    "doc": "KIC-POL-019",
+    "rev": 3,
+    "path": "corpus/KIC-POL-019/r3.md"
+   },
+   {
+    "doc": "KIC-POL-022",
+    "rev": 3,
+    "path": "corpus/KIC-POL-022/r3.md"
+   }
+  ]
+ },
+ {
+  "wave": 4,
+  "writes": [
+   {
+    "doc": "KIC-BIZ-004",
+    "rev": 4,
+    "path": "corpus/KIC-BIZ-004/r4.md"
+   },
+   {
+    "doc": "KIC-BIZ-026",
+    "rev": 4,
+    "path": "corpus/KIC-BIZ-026/r4.md"
+   },
+   {
+    "doc": "KIC-DEV-014",
+    "rev": 4,
+    "path": "corpus/KIC-DEV-014/r4.md"
+   },
+   {
+    "doc": "KIC-DEV-019",
+    "rev": 4,
+    "path": "corpus/KIC-DEV-019/r4.md"
+   },
+   {
+    "doc": "KIC-DEV-024",
+    "rev": 4,
+    "path": "corpus/KIC-DEV-024/r4.md"
+   },
+   {
+    "doc": "KIC-DEV-029",
+    "rev": 4,
+    "path": "corpus/KIC-DEV-029/r4.md"
+   }
+  ]
+ },
+ {
+  "wave": 5,
+  "writes": [
+   {
+    "doc": "KIC-DEV-014",
+    "rev": 5,
+    "path": "corpus/KIC-DEV-014/r5.md"
+   }
+  ]
+ }
+]

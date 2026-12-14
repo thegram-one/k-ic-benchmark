@@ -1,0 +1,31 @@
+{
+ "release": "k-ic-bench-ko-1.0.0-draft",
+ "documents": 104,
+ "revisions": 230,
+ "waves": 5,
+ "questions": 428,
+ "questions_by_category": {
+  "A": 50,
+  "K": 44,
+  "M": 58,
+  "N": 31,
+  "R": 95,
+  "V": 150
+ },
+ "questions_by_split": {
+  "dev": 88,
+  "test": 340
+ },
+ "documents_by_domain": {
+  "biz": 29,
+  "cus": 23,
+  "dev": 30,
+  "pol": 22
+ },
+ "sha256": {
+  "corpus.json": "cb6d79dca15ea830f38ffa0e225d55a8f3878137c60141bef8e0b17aa3e9bc6e",
+  "waves.json": "4a96979ec0a85c2b15381f9faf3d77b452de21ddd4e2cb703acbeddf32c5588b",
+  "questions.jsonl": "bc81e23086dfe0f40dfbbf6922704da34c6ba5f2f544b9c742a138df976c0523"
+ },
+ "dataset_sha256": "3954dffc0e12eb7d23ae80d3be20ba66e86f2991dd580044ebfafdabbe458671"
+}

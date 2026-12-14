@@ -1,0 +1,412 @@
+"""Release validation. Runs with no model and no network; exit code 1 on any error.
+
+Every gold answer must be derivable from the corpus text itself, every stale
+(superseded) value must really be absent from the revision the question targets,
+and no question may contain its own answer. These are the deterministic parts of
+the DolphinBench-style certification; the with-corpus / closed-book model runs
+(see docs in the Thegram spec) are performed separately and recorded in runs/.
+"""
+from __future__ import annotations
+
+import ast
+import json
+import operator
+import re
+import sys
+import unicodedata
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+from .corpus import ROOT, Corpus, load_corpus, sha256
+from .graders import DOC_ID
+from .normalize import extract_dates, extract_numbers, same_number, squash
+from .questions import EXPECTED_COUNTS, WAVE_RE, load_questions
+
+WEEKDAYS = "월화수목금토일"
+LATEST_TAGS = {"v:latest", "v:status", "v:supersede", "v:revert"}
+_WD1 = re.compile(r"(20\d{2})\.\s*(\d{1,2})\.\s*(\d{1,2})\.\s*\((월|화|수|목|금|토|일)\)")
+_WD2 = re.compile(r"(?<![\d.])(\d{1,2})월\s*(\d{1,2})일\s*\((월|화|수|목|금|토|일)\)")
+
+_OPS = {
+    ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
+    ast.Div: operator.truediv, ast.USub: operator.neg,
+}
+
+
+def safe_eval(expr: str) -> float:
+    def ev(n: ast.AST) -> float:
+        if isinstance(n, ast.Expression):
+            return ev(n.body)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+            return n.value
+        if isinstance(n, ast.BinOp) and type(n.op) in _OPS:
+            return _OPS[type(n.op)](ev(n.left), ev(n.right))
+        if isinstance(n, ast.UnaryOp) and type(n.op) in _OPS:
+            return _OPS[type(n.op)](ev(n.operand))
+        raise ValueError(f"unsupported expression: {expr}")
+    return ev(ast.parse(expr, mode="eval"))
+
+
+class Report:
+    def __init__(self) -> None:
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+
+    def err(self, qid: str, msg: str) -> None:
+        self.errors.append(f"{qid}: {msg}")
+
+    def warn(self, qid: str, msg: str) -> None:
+        self.warnings.append(f"{qid}: {msg}")
+
+
+def check_corpus(c: Corpus, rep: Report) -> None:
+    titles: Counter[str] = Counter()
+    for d in c.docs.values():
+        titles[d.title] += 1
+        for r in d.revisions:
+            where = f"{d.id}@{r.rev}"
+            if unicodedata.normalize("NFC", r.body) != r.body:
+                rep.err(where, "body not NFC")
+            if f"- 문서번호: {d.id}" not in r.body:
+                rep.err(where, "missing '- 문서번호' header line")
+            for m in _WD1.finditer(r.body):
+                y, mo, dd, wd = int(m[1]), int(m[2]), int(m[3]), m[4]
+                try:
+                    actual = WEEKDAYS[date(y, mo, dd).weekday()]
+                except ValueError:
+                    rep.err(where, f"impossible date {m[0]}")
+                    continue
+                if actual != wd:
+                    rep.err(where, f"weekday mismatch {m[0]} (actual {actual})")
+            for m in _WD2.finditer(r.body):
+                try:
+                    actual = WEEKDAYS[date(2026, int(m[1]), int(m[2])).weekday()]
+                except ValueError:
+                    rep.err(where, f"impossible date {m[0]}")
+                    continue
+                if actual != m[3]:
+                    rep.err(where, f"weekday mismatch {m[0]} (2026 → {actual})")
+            for ref in DOC_ID.findall(r.body):
+                if ref not in c.docs:
+                    rep.err(where, f"references unknown document {ref}")
+            _check_arithmetic(where, r.body, rep)
+    for t, n in titles.items():
+        if n > 1:
+            rep.err("corpus", f"duplicate title {t}")
+
+
+_AMOUNT = re.compile(r"[\d,]+(?:\.\d+)?")
+_SUMS = ("합계", "총계")
+
+
+def _cell_number(cell: str) -> float | None:
+    if not re.fullmatch(r"[\d,]+(?:\.\d+)?(?:원|건|명|인일)?", cell):
+        return None
+    return float(_AMOUNT.match(cell).group(0).replace(",", ""))
+
+
+def _tables(body: str):
+    cur: list[list[str]] = []
+    for line in body.splitlines():
+        s = line.strip()
+        if s.startswith("|") and s.endswith("|"):
+            cells = [x.strip() for x in s.strip("|").split("|")]
+            if not set("".join(cells)) <= set("-: "):
+                cur.append(cells)
+        elif cur:
+            yield cur
+            cur = []
+    if cur:
+        yield cur
+
+
+def _check_arithmetic(where: str, body: str, rep: Report) -> None:
+    # 1) a table whose last row is 합계/총계 must sum each numeric column above it
+    for rows in _tables(body):
+        if len(rows) > 2 and rows[-1][0] in _SUMS:
+            total = rows[-1]
+            for col in range(1, len(total)):
+                want = _cell_number(total[col])
+                parts = [_cell_number(r[col]) for r in rows[1:-1] if col < len(r)]
+                if want is None or not parts or any(p is None for p in parts):
+                    continue
+                if abs(sum(parts) - want) > 1e-6:
+                    rep.err(where, f"table column {col} sums to {sum(parts):g}, row '{total[0]}' says {want:g}")
+    # 2) quotation: 소계 − 할인 + 부가세 = 합계, and line items add up to 소계
+    sub = re.search(r"- 소계: ([\d,]+)원", body)
+    if sub:
+        subtotal = int(sub.group(1).replace(",", ""))
+        items = [int(x.replace(",", "")) for x in re.findall(r"\| [\d,]+원 \| ([\d,]+)원 \|\s*$", body, re.MULTILINE)]
+        if sum(items) != subtotal:
+            rep.err(where, f"line items sum to {sum(items)}, 소계 says {subtotal}")
+        disc = re.search(r"- 할인: (\d+)% \(([\d,]+)원\)", body)
+        discount = 0
+        if disc:
+            discount = int(disc.group(2).replace(",", ""))
+            if subtotal * int(disc.group(1)) != discount * 100:
+                rep.err(where, f"할인 {disc.group(1)}% of {subtotal} is not {discount}")
+        vat = int(re.search(r"- 부가세\(10%\): ([\d,]+)원", body).group(1).replace(",", ""))
+        total = int(re.search(r"- 합계: ([\d,]+)원", body).group(1).replace(",", ""))
+        if (subtotal - discount) != vat * 10 or subtotal - discount + vat != total:
+            rep.err(where, f"공급가액/부가세/합계 mismatch: {subtotal - discount}, {vat}, {total}")
+
+
+def _in(c: Corpus, doc: str, rev: int, quote: str) -> bool | None:
+    if doc not in c.docs or not 1 <= rev <= len(c.docs[doc].revisions):
+        return None
+    return quote in c.docs[doc].body(rev)
+
+
+def _derivable(gold: dict, quotes: list[str], q: dict) -> str | None:
+    """Return a problem description, or None when gold is supported by the quotes."""
+    t = gold["type"]
+    blob = "\n".join(quotes)
+    if t == "number":
+        if "calc" in q:
+            return None if same_number(safe_eval(q["calc"]), gold["value"]) else f"calc {q['calc']} != {gold['value']}"
+        nums = extract_numbers(blob)
+        return None if any(same_number(n, gold["value"]) for n in nums) else f"number {gold['value']} not in evidence {nums[:8]}"
+    if t == "date":
+        return None if gold["value"] in extract_dates(blob) else f"date {gold['value']} not in evidence"
+    if t == "text":
+        cands = [gold["value"], *gold.get("aliases", [])]
+        return None if any(squash(x) in squash(blob) for x in cands) else f"text {gold['value']!r} not in evidence"
+    if t == "set":
+        miss = [v for v in gold["values"] if squash(v) not in squash(blob)]
+        return None if not miss else f"set values not in evidence: {miss}"
+    if t == "all":
+        for p in gold["parts"]:
+            sub = _derivable(p, quotes, {k: v for k, v in q.items() if k != "calc"} if p["type"] != "number" else q)
+            if sub:
+                return sub
+        return None
+    return None
+
+
+def check_questions(c: Corpus, qs: list[dict], rep: Report) -> None:
+    ids = [q["id"] for q in qs]
+    for i, n in Counter(ids).items():
+        if n > 1:
+            rep.err(i, "duplicate id")
+    counts = Counter(q["cat"] for q in qs)
+    for cat, want in EXPECTED_COUNTS.items():
+        if counts[cat] != want:
+            rep.err("questions", f"category {cat}: {counts[cat]} questions, expected {want}")
+    all_text = "\n".join(r.body for d in c.docs.values() for r in d.revisions)
+    referenced: Counter[str] = Counter()
+    for q in qs:
+        qid, cat, gold = q["id"], q["cat"], q["gold"]
+        if not re.fullmatch(rf"Q-{cat}-\d{{3}}", qid):
+            rep.err(qid, "id does not match category")
+        wave = WAVE_RE.search(q["q"])
+        ev_quotes: list[str] = []
+        for doc, rev, quote in q.get("ev", []):
+            ok = _in(c, doc, rev, quote)
+            if ok is None:
+                rep.err(qid, f"evidence points to missing {doc}@{rev}")
+                continue
+            if not ok:
+                rep.err(qid, f"evidence quote not in {doc}@{rev}: {quote[:50]!r}")
+            ev_quotes.append(quote)
+            referenced[doc] += 1
+            latest = len(c.docs[doc].revisions)
+            tags = q.get("tags", [])
+            on_latest = quote in c.docs[doc].body(latest)
+            if (cat in "RMK" or LATEST_TAGS & set(tags)) and not on_latest:
+                rep.err(qid, f"{cat} evidence quote must hold in the latest revision of {doc} ({latest}): {quote[:40]!r}")
+            if cat == "V" and "v:first" in tags and rev != 1:
+                rep.err(qid, "v:first evidence must be rev 1")
+            if cat == "V" and "v:previous" in tags and rev != latest - 1:
+                rep.err(qid, f"v:previous evidence must be rev {latest - 1} of {doc}")
+            if cat == "V" and wave and rev != min(int(wave.group(1)), latest):
+                rep.err(qid, f"as-of wave {wave.group(1)} evidence must be rev {min(int(wave.group(1)), latest)}")
+        stale_quotes: list[str] = []
+        for doc, rev, quote in q.get("stale", []):
+            ok = _in(c, doc, rev, quote)
+            if not ok:
+                rep.err(qid, f"stale quote not in {doc}@{rev}: {quote[:50]!r}")
+            stale_quotes.append(quote)
+            for edoc, erev, _ in q.get("ev", []):
+                if edoc == doc and quote in c.docs[doc].body(erev):
+                    rep.err(qid, f"stale quote also present in target revision {doc}@{erev}: {quote[:40]!r}")
+        if "derived" in q:
+            d = q["derived"]
+            doc = c.docs[d["doc"]]
+            if d["field"] == "revision_count" and len(doc.revisions) != d["value"]:
+                rep.err(qid, f"revision_count is {len(doc.revisions)}")
+            if d["field"] == "removed_in_rev":
+                first_absent = next((r.rev for r in doc.revisions if d["text"] not in r.body), None)
+                if first_absent != d["value"]:
+                    rep.err(qid, f"text first absent in rev {first_absent}, expected {d['value']}")
+            if d["field"] == "added_in_rev":
+                first_present = next((r.rev for r in doc.revisions if d["text"] in r.body), None)
+                if first_present != d["value"]:
+                    rep.err(qid, f"text first present in rev {first_present}, expected {d['value']}")
+            if d["field"] == "table_count":
+                body = doc.body(d.get("rev", len(doc.revisions)))
+                got = _count_rows(body, d["col"], d["match"])
+                if got != d["value"]:
+                    rep.err(qid, f"table_count is {got}, expected {d['value']}")
+        elif cat in "RMKV" and gold["type"] != "abstain":
+            if not ev_quotes:
+                rep.err(qid, "no evidence")
+            problem = _derivable(gold, ev_quotes + stale_quotes, q)
+            if problem:
+                rep.err(qid, problem)
+        if cat in "RMKV" and (cat in "RMK" or LATEST_TAGS & set(q.get("tags", []))):
+            for doc, rev, quote in q.get("stale", []):
+                if quote in c.docs[doc].body(len(c.docs[doc].revisions)):
+                    rep.err(qid, f"stale quote is still present in the latest revision of {doc}: {quote[:40]!r}")
+        if cat == "N":
+            if q.get("ev"):
+                rep.err(qid, "N questions must have no evidence")
+            for a in q.get("absent", []):
+                hay = c.docs[a["doc"]] if "doc" in a else None
+                body = "\n".join(r.body for r in hay.revisions) if hay else all_text
+                if squash(a["text"]) in squash(body):
+                    rep.err(qid, f"'absent' text {a['text']!r} is present in corpus")
+            if not q.get("absent"):
+                rep.err(qid, "N question needs an 'absent' proof")
+            for dec in gold.get("decoys", []):
+                if squash(dec) not in squash(all_text):
+                    rep.warn(qid, f"decoy {dec!r} not found in corpus")
+        if cat == "A":
+            if gold["type"] != "state":
+                rep.err(qid, "A gold must be state")
+            for chk in gold["checks"]:
+                if chk["kind"] == "doc_equals_patched":
+                    from .corpus import apply_patches
+                    try:
+                        body = apply_patches(c.docs[chk["doc"]].latest.body, chk["patches"], qid)
+                        if body == c.docs[chk["doc"]].latest.body:
+                            rep.err(qid, "patch is a no-op")
+                    except ValueError as e:
+                        rep.err(qid, str(e))
+                if chk["kind"] == "doc_latest_equals_rev":
+                    d = c.docs[chk["doc"]]
+                    if not 1 <= chk["rev"] <= len(d.revisions):
+                        rep.err(qid, "restore target rev missing")
+                    elif d.body(chk["rev"]) == d.latest.body:
+                        rep.err(qid, "restore target equals latest (not a restore)")
+                if chk["kind"] == "new_doc":
+                    re.compile(chk["title_regex"])
+        # leak check
+        if "choice" not in q.get("tags", []):
+            leak = _leaks(q, gold)
+            if leak:
+                rep.err(qid, f"question text contains its answer: {leak}")
+        for f in gold.get("forbid_numbers", []):
+            if not any(same_number(n, f) for n in extract_numbers(all_text)):
+                rep.warn(qid, f"forbid_numbers {f} never appears in corpus")
+    unref = sorted(set(c.docs) - set(referenced))
+    if unref:
+        rep.warn("coverage", f"documents never used as evidence: {unref}")
+
+
+def _leaks(q: dict, gold: dict) -> str | None:
+    text = WAVE_RE.sub("", q["q"])
+    t = gold["type"]
+    if t == "text":
+        for cand in [gold["value"], *gold.get("aliases", [])]:
+            if len(squash(cand)) >= 3 and squash(cand) in squash(text):
+                return cand
+    elif t == "number" and gold["value"] >= 10:
+        if any(same_number(n, gold["value"]) for n in extract_numbers(text)):
+            return str(gold["value"])
+    elif t == "date":
+        if gold["value"] in extract_dates(text):
+            return gold["value"]
+    elif t in ("all",):
+        for p in gold["parts"]:
+            r = _leaks(q, p)
+            if r:
+                return r
+    elif t == "set":
+        # a diff question legitimately names nothing; require not all values to be pre-stated
+        stated = [v for v in gold["values"] if squash(v) in squash(text)]
+        if len(stated) == len(gold["values"]):
+            return str(stated)
+    return None
+
+
+def _count_rows(body: str, col: str, pattern: str) -> int:
+    for rows in _tables(body):
+        if col in rows[0]:
+            idx = rows[0].index(col)
+            return sum(1 for r in rows[1:] if idx < len(r) and re.search(pattern, r[idx]))
+    raise ValueError(f"no table with column {col!r}")
+
+
+_PLAN_FEE = {"스타터": (150_000, 5, 20_000), "프로": (450_000, 10, 25_000), "엔터프라이즈": (1_500_000, 50, 15_000)}
+
+
+def check_ledgers(c: Corpus, rep: Report) -> None:
+    dep = c.docs["KIC-DEV-030"]
+    reports = {
+        1: re.search(r"\| 프로덕션 배포 횟수 \| \d+회 \| (\d+)회", c.docs["KIC-BIZ-017"].latest.body),
+        2: re.search(r"\| 프로덕션 배포 횟수 \| \d+회 \| (\d+)회", c.docs["KIC-BIZ-003"].latest.body),
+        3: re.search(r"\| 프로덕션 배포 횟수 \| \d+회 \| (\d+)회", c.docs["KIC-BIZ-018"].latest.body),
+    }
+    for r in dep.revisions:
+        where = f"KIC-DEV-030@{r.rev}"
+        months = Counter()
+        for rows in _tables(r.body):
+            if rows[0][0] == "번호":
+                for row in rows[1:]:
+                    m = re.match(r"(\d{4})\. (\d{1,2})\. (\d{1,2})\.", row[1])
+                    months[int(m[2])] += 1
+        for mo in (1, 2, 3):
+            stated = re.search(rf"\| {mo}월 \| (\d+)건 \|", r.body)
+            if not stated or int(stated[1]) != months[mo]:
+                rep.err(where, f"{mo}월 summary {stated and stated[1]} != {months[mo]} rows")
+            if reports[mo] and int(reports[mo][1]) != months[mo]:
+                rep.err(where, f"{mo}월 monthly report says {reports[mo][1]}, ledger has {months[mo]} rows")
+    cus = c.docs["KIC-CUS-023"]
+    for r in cus.revisions:
+        where = f"KIC-CUS-023@{r.rev}"
+        rows = next(t for t in _tables(r.body) if t[0][0] == "번호")[1:-1]
+        stated = int(re.search(r"- 고객사 수: (\d+)곳", r.body)[1])
+        if stated != len(rows):
+            rep.err(where, f"고객사 수 {stated} != {len(rows)} rows")
+        for row in rows:
+            plan, users = row[2], int(row[3][:-1])
+            base, inc, per = _PLAN_FEE[plan]
+            want = base + max(0, users - inc) * per
+            if int(row[4][:-1].replace(",", "")) != want:
+                rep.err(where, f"{row[1]}: fee {row[4]} != formula {want:,}")
+            if row[1] == "가온식품㈜":
+                contract = c.docs["KIC-CUS-001"].body(min(r.rev, len(c.docs["KIC-CUS-001"].revisions)))
+                cu = int(re.search(r"- 사용자 수: (\d+)명", contract)[1])
+                cf = int(re.search(r"- 월 이용료: ([\d,]+)원", contract)[1].replace(",", ""))
+                if (cu, cf) != (users, int(row[4][:-1].replace(",", ""))):
+                    rep.err(where, f"가온식품㈜ row {users}명/{row[4]} disagrees with KIC-CUS-001@{r.rev} {cu}명/{cf:,}원")
+
+
+def validate(root: Path = ROOT) -> Report:
+    rep = Report()
+    c = load_corpus(root)
+    check_corpus(c, rep)
+    check_ledgers(c, rep)
+    qs = load_questions(root)
+    check_questions(c, qs, rep)
+    return rep
+
+
+def main() -> int:
+    rep = validate()
+    c = load_corpus()
+    qs = load_questions()
+    print(f"docs={len(c.docs)} revisions={c.total_revisions()} waves={c.waves()} questions={len(qs)}")
+    print("by category:", dict(Counter(q['cat'] for q in qs)))
+    print("by split:", dict(Counter(q['split'] for q in qs)))
+    for w in rep.warnings:
+        print("WARN ", w)
+    for e in rep.errors:
+        print("ERROR", e)
+    print(f"{len(rep.errors)} errors, {len(rep.warnings)} warnings")
+    return 1 if rep.errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
