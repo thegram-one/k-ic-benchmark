@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 runs/
+tmp/
+/my_harness.py
+/run.json

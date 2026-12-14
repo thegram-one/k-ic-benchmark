@@ -38,12 +38,12 @@
 
 ## 동작 방식
 
-1. **파동 쓰기.** `release/waves.json`의 파동 1~5를 순서대로 시스템에 씁니다. 파동 k는 문서마다 k번째 개정을 씁니다. 각 파동이 끝난 시각을 파동 기록(wave ledger)에 남깁니다.
-2. **질문.** 질문마다 새 세션을 열어 질문 문장만 줍니다(시점 질문은 파동 기록으로 시각을 채움). 정답·근거·태그는 에이전트에게 주지 않습니다.
-3. **채점.** R·M·K·N·V는 최종 답변을 `kicb.graders.grade_answer`로, A는 저장소 상태 전후 스냅샷을 `grade_state`로 채점합니다. 결과는 통과·실패·미정입니다.
-4. **보고.** 범주별 점수와 함께 시스템·모델 버전, 비용, 지연, 파동 기록을 남깁니다([보고 형식](docs/RUN_PROTOCOL.md#6-결과-보고)).
+1. **파동 쓰기.** 러너가 `release/waves.json`의 파동 1~5를 순서대로 에이전트에 보내 문서 시스템에 저장하게 합니다. 파동 k는 문서마다 k번째 개정을 씁니다. 각 파동이 끝난 시각을 파동 기록(wave ledger)에 남깁니다.
+2. **질문.** 질문마다 새 대화를 열어 질문 문장만 줍니다(시점 질문은 파동 기록으로 시각을 채움). 정답·근거·태그는 에이전트에게 주지 않습니다.
+3. **채점.** R·M·K·N·V는 최종 답변을 `kicb.graders.grade_answer`로, A는 시스템에서 읽은 문서 상태 전후를 `grade_state`로 채점합니다. 결과는 통과·실패·미정입니다.
+4. **보고.** `package`가 범주별 점수, 설정, 비용, 파동 기록과 전체 대화 기록을 `submission.zip`으로 묶습니다([보고 형식](docs/RUN_PROTOCOL.md#6-결과-보고)).
 
-이 저장소는 데이터, 채점기, 검증기를 제공하고, 시스템에 문서를 쓰고 에이전트를 돌리는 실행기(runner)는 포함하지 않습니다. 실행기는 각자의 에이전트와 시스템에 맞게 [실행 규약](docs/RUN_PROTOCOL.md)대로 만듭니다.
+DolphinBench와 같은 구조입니다. 러너(`harness/`)가 데이터 순회, 질문 제시, 채점, 패키징을 맡고, 참가자는 자기 에이전트와 문서 시스템을 잇는 어댑터 메서드만 구현합니다([연결 규약](docs/DRIVER_CONTRACT.md)). 시스템을 읽고 되돌리는 `snapshot()`과 `restore()`는 이 저장소에서 추가된 메서드입니다.
 
 ## 빠른 시작
 
@@ -78,17 +78,16 @@ print(render_question(q, {1: "2026-12-14T12:00:00+09:00"}))   # 시점 질문에
 
 ## 내 시스템 평가하기
 
-1. `release/manifest.json`의 `dataset_sha256`을 기록합니다.
-2. [실행 규약](docs/RUN_PROTOCOL.md)대로 파동 1~5를 시스템에 쓰고 파동 기록을 남깁니다.
-3. 질문마다 새 세션으로 에이전트를 돌려 최종 답변을 `answers.jsonl`로 모읍니다. 한 줄은 `{"id": "Q-R-001", "answer": "..."}` 형식입니다.
-4. 채점합니다.
+```bash
+python3 -m harness.runner init                           # my_harness.py와 run.json 생성
+# my_harness.py의 TODO 메서드를 구현 (에이전트와 문서 시스템 연결)
+python3 -m harness.runner prepare                        # 릴리스 검증, 어댑터 identity 저장
+python3 -m harness.runner ingest --confirm-paid-calls    # 파동 1~5, 쓰기 400회
+python3 -m harness.runner evaluate --confirm-paid-calls  # 질문 444개와 A 과업 56개
+python3 -m harness.runner package                        # tmp/my-agent/submission.zip
+```
 
-   ```bash
-   python3 examples/grade_answers.py answers.jsonl --out verdicts.jsonl
-   ```
-
-   A 과업은 문서 스냅샷 전후를 `kicb.graders.grade_state`에 넣어 채점합니다([예시](docs/RUN_PROTOCOL.md#4-a-과업-스냅샷과-채점)).
-5. 결과를 [보고 형식](docs/RUN_PROTOCOL.md#6-결과-보고)대로 정리해 공유합니다.
+어댑터가 구현할 메서드, 기록 형식, 비용 집계, 재개 규칙은 [연결 규약](docs/DRIVER_CONTRACT.md), 평가 규칙과 결과 보고는 [실행 규약](docs/RUN_PROTOCOL.md)에 있습니다. 모델 없이 러너 전체를 돌려 보려면 [오프라인 예제](examples/offline_adapter.py)를 쓰세요. 에이전트 답변만 오프라인으로 채점하려면 `python3 examples/grade_answers.py answers.jsonl`을 쓸 수 있습니다.
 
 dev 분할(101문항)로 프롬프트와 도구를 맞추고, 점수는 test 분할(399문항)로 보고하는 것을 권장합니다. test 정답도 공개되어 있으므로 이 데이터로 학습하거나 정답을 프롬프트에 넣지 마세요.
 
@@ -114,10 +113,11 @@ python3 -m kicb export              # 검증 통과 시 release/ 재생성 (결�
 | `corpus/series.py`, `corpus/ledgers.py` | 주간 회의록·계약 요약·장부 문서 생성기 |
 | `questions/*.jsonl` | 질문, 정답, 근거 인용 |
 | `kicb/` | 로더, 검증기, 채점기, 내보내기, `brief` 도구 |
+| `harness/` | 참가자 러너: 어댑터 계약, 재개 가능한 실행, 제출 패키징 |
 | `release/` | 내보낸 배포 파일과 `manifest.json` |
-| `examples/` | 오프라인 채점 예시 |
-| `tests/` | 채점기·릴리스 자체 점검 |
-| `docs/` | 데이터 형식, 실행 규약, 구성 방법 |
+| `examples/` | 하네스 템플릿, 오프라인 어댑터, 오프라인 채점 예시 |
+| `tests/` | 채점기·릴리스·러너 자체 점검 |
+| `docs/` | 데이터 형식, 연결 규약, 실행 규약, 구성 방법 |
 
 ## 한계
 
